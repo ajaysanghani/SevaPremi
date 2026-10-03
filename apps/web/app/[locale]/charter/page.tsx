@@ -1,7 +1,9 @@
 import type { Metadata } from 'next';
 import { setRequestLocale } from 'next-intl/server';
 import { PERSONA_KEYS } from '@sevapremi/validators';
+import { alternatesFor } from '@/lib/seo/canonical';
 import { buildOg } from '@/lib/seo/og';
+import { DEFAULT_OG_IMAGE } from '@/lib/seo/page';
 import { CHARTER } from './_content/charter-content';
 import { CharterCta } from './_components/charter-cta';
 
@@ -27,14 +29,7 @@ export async function generateMetadata({
   return {
     title: CHARTER.title,
     description: CHARTER.subtitle,
-    alternates: {
-      canonical: og.url,
-      languages: {
-        en: `${BASE_URL}/charter`,
-        hi: `${BASE_URL}/hi/charter`,
-        'x-default': `${BASE_URL}/charter`,
-      },
-    },
+    alternates: alternatesFor(locale, '/charter'),
     openGraph: {
       title: og.title,
       description: og.description,
@@ -42,6 +37,7 @@ export async function generateMetadata({
       type: 'website',
       siteName: 'SevaPremi',
       locale,
+      images: [DEFAULT_OG_IMAGE],
     },
   };
 }

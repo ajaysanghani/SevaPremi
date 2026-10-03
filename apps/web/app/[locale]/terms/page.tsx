@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { setRequestLocale, getTranslations } from 'next-intl/server';
 import { PERSONA_KEYS } from '@sevapremi/validators';
 import { alternatesFor, canonicalUrl } from '@/lib/seo/canonical';
+import { DEFAULT_OG_IMAGE } from '@/lib/seo/page';
 
 // Public legal page — relevant to every persona.
 export const personas = PERSONA_KEYS;
@@ -23,6 +24,7 @@ export async function generateMetadata({
       description: t('summary'),
       url: canonicalUrl(locale, '/terms'),
       type: 'article',
+      images: [DEFAULT_OG_IMAGE],
     },
   };
 }

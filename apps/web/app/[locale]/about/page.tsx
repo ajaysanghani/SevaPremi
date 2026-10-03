@@ -6,6 +6,7 @@ import { buttonVariants } from '@sevapremi/ui';
 import { Link } from '@/i18n/routing';
 import { CONTACT_EMAIL, WHATSAPP_CONTACT_DISPLAY, WHATSAPP_CONTACT_URL } from '@/lib/constants';
 import { SITE_URL, alternatesFor, canonicalUrl } from '@/lib/seo/canonical';
+import { DEFAULT_OG_IMAGE } from '@/lib/seo/page';
 
 export const personas = PERSONA_KEYS;
 
@@ -28,6 +29,7 @@ export async function generateMetadata({
       description: DESCRIPTION,
       url: canonicalUrl(locale, '/about'),
       type: 'website',
+      images: [DEFAULT_OG_IMAGE],
     },
   };
 }
