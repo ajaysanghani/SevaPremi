@@ -33,8 +33,8 @@ describe('canonicalUrl', () => {
   });
 
   it('resolves the www host by default (never the redirecting apex)', () => {
-    // In test/CI NEXT_PUBLIC_APP_URL is unset, so this exercises the fallback.
-    if (!process.env.NEXT_PUBLIC_APP_URL) {
+    // In test/CI NEXT_PUBLIC_SITE_URL is unset, so this exercises the fallback.
+    if (!process.env.NEXT_PUBLIC_SITE_URL) {
       expect(SITE_URL).toBe('https://www.sevapremi.com');
     }
     expect(SITE_URL).not.toBe('https://sevapremi.com');

@@ -827,10 +827,6 @@ export const smartManav = {
       ],
       closing:
         'स्कैमर बेवकूफ़ लोगों को नहीं चुनते। वे थके, डरे या उम्मीद में बैठे लोगों को चुनते हैं। धीमे चलिए, स्कैम नाकाम हो जाता है।',
-      link: {
-        href: '/solution-blueprints/digital-fraud-shield',
-        label: 'सॉल्यूशन ब्लूप्रिंट: Digital Fraud Shield',
-      },
     },
     {
       n: 34,

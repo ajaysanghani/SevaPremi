@@ -38,7 +38,7 @@ import { TrackedCta } from './_components/TrackedCta';
 // Personas this route serves — drives Smart Visibility / persona-aware UX (rule 11).
 export const personas: PersonaKey[] = ['expert', 'leader', 'connector'];
 
-const APP_URL = process.env.NEXT_PUBLIC_APP_URL ?? 'https://sevapremi.com';
+const APP_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.sevapremi.com';
 
 const ICONS: Record<string, LucideIcon> = {
   UserRound,

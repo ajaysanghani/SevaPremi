@@ -8,7 +8,7 @@ import { CharterCta } from './_components/charter-cta';
 // The Charter speaks to everyone the platform serves.
 export const personas = PERSONA_KEYS;
 
-const BASE_URL = process.env.NEXT_PUBLIC_APP_URL ?? 'https://sevapremi.com';
+const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.sevapremi.com';
 
 export async function generateMetadata({
   params,

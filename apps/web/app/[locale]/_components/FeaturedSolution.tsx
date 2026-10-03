@@ -1,16 +1,12 @@
-import { ArrowRight } from 'lucide-react';
 import { TrackedHomeLink } from './TrackedHomeLink';
 import {
-  FEATURED_SOLUTION_BLUEPRINT,
   FEATURED_SOLUTION_CARDS,
   FEATURED_SOLUTION_EYEBROW,
   FEATURED_SOLUTION_PROBLEM_STATEMENT,
-  FEATURED_SOLUTION_RELATED_BLUEPRINT,
 } from './featured-solution-content';
 
 /**
- * A live example of the Problem → Solution Blueprint model that `LoopStrip`
- * explains just above it (P4.23 Slice C). Fully static — no DB read, no
+ * Spotlight for the two priority programmes (P4.23 Slice C). Fully static — no DB read, no
  * ISR/cookie dependency — so it adds no LCP cost.
  *
  * Two audience cards route the visitor to the right side of the Smart Human /
@@ -35,17 +31,6 @@ export function FeaturedSolution({ locale }: { locale: string }) {
           >
             {FEATURED_SOLUTION_PROBLEM_STATEMENT}
           </h2>
-          <TrackedHomeLink
-            href={FEATURED_SOLUTION_BLUEPRINT.href}
-            event="home_featured_solution_click"
-            ctaId="blueprint-screen-dependency-reset"
-            locale={locale}
-            extra={{ section: 'featured_solution', target: 'blueprint' }}
-            className="text-brand-700 hover:text-brand-900 -mx-2 mt-3 inline-flex min-h-[44px] items-center gap-1 rounded px-2 text-sm font-semibold underline-offset-4 hover:underline"
-          >
-            {FEATURED_SOLUTION_BLUEPRINT.label}
-            <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
-          </TrackedHomeLink>
         </div>
 
         <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2" role="list">
@@ -114,19 +99,6 @@ export function FeaturedSolution({ locale }: { locale: string }) {
           ))}
         </ul>
 
-        <div className="mt-6 text-center">
-          <TrackedHomeLink
-            href={FEATURED_SOLUTION_RELATED_BLUEPRINT.href}
-            event="home_featured_solution_click"
-            ctaId="blueprint-digital-fraud-shield"
-            locale={locale}
-            extra={{ section: 'featured_solution', target: 'blueprint' }}
-            className="text-brand-700 hover:text-brand-900 inline-flex min-h-[44px] items-center gap-1 rounded px-2 text-sm font-semibold underline-offset-4 hover:underline"
-          >
-            {FEATURED_SOLUTION_RELATED_BLUEPRINT.label}
-            <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
-          </TrackedHomeLink>
-        </div>
       </div>
     </section>
   );

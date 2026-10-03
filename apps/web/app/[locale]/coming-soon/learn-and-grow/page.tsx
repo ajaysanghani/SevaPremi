@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { alternatesFor } from '@/lib/seo/canonical';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { PERSONA_KEYS } from '@sevapremi/validators';
 import { WaitlistForm } from '@/components/waitlist-form';
@@ -24,6 +25,7 @@ export async function generateMetadata({
   return {
     title: t('seoTitle'),
     description: t('seoDescription'),
+    alternates: alternatesFor(locale, '/coming-soon/learn-and-grow'),
   };
 }
 

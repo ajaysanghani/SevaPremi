@@ -7,6 +7,7 @@ import { notFound } from 'next/navigation';
 import { isRtl, hasTranslations } from '@sevapremi/i18n';
 import { routing, type Locale } from '@/i18n/routing';
 import { AppShell } from '@/components/app-shell';
+import { SITE_URL, canonicalUrl } from '@/lib/seo/canonical';
 import { PostHogProvider } from '@sevapremi/analytics';
 
 const inter = Inter({
@@ -30,18 +31,12 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const translated = hasTranslations(locale as Locale);
-  // Fall back to the canonical production URL, not localhost — when this
-  // resolves to localhost in a production build, every <link rel="canonical">
-  // and OG `url` resolves against http://localhost:3000 and Google indexes
-  // localhost as the canonical. Matches the pattern in sitemap.ts, robots.ts,
-  // og.ts, and the be-a-sevapremi page.
-  const appUrl = process.env.NEXT_PUBLIC_APP_URL ?? 'https://sevapremi.com';
   const title = 'SevaPremi — Meet, Learn & Solve Local Problems Across India';
   const description =
     'SevaPremi helps individuals and organizations across India to meet locally and online, learn together, volunteer and solve real community challenges by uniting the strengths of citizens, business owners, corporates, NGOs, Government, experts, academic institutes, youth and change leaders, NRIs, Donors, Researchers and others with time, money, expertise and resources.';
 
   return {
-    metadataBase: new URL(appUrl),
+    metadataBase: new URL(SITE_URL),
     title: {
       default: title,
       template: '%s · SevaPremi',
@@ -52,7 +47,7 @@ export async function generateMetadata({
       type: 'website',
       title,
       description,
-      url: `/${locale}`,
+      url: canonicalUrl(locale, '/'),
       locale,
       // Site-wide default card — resolves against metadataBase to the branded
       // root /opengraph-image. Routes that set their own openGraph.images override it.

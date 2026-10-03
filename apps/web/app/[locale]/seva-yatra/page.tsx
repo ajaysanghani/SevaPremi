@@ -4,7 +4,6 @@ import { PERSONA_KEYS } from '@sevapremi/validators';
 import { WaitlistForm } from '@/components/waitlist-form';
 import { SEVA_YATRA_CATEGORIES, yatraCount } from '@/lib/seva-yatra/taxonomy';
 import { SevaYatraTaxonomy } from './_components/Taxonomy';
-import { PageLocationBar } from '@/components/page-location-bar';
 import { FilterRail, type FilterGroup } from '@/components/filter-rail';
 
 // SevaYatra is the platform's "trip-as-learning" bet. Every persona can
@@ -81,9 +80,7 @@ export default async function SevaYatraPage({
       </header>
 
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <PageLocationBar />
-
-        <div className="mt-6 flex flex-col gap-6 lg:flex-row">
+        <div className="flex flex-col gap-6 lg:flex-row">
           <FilterRail
             basePath="/seva-yatra"
             groups={filterGroups}

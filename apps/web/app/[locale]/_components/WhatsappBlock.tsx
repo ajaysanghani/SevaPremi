@@ -4,15 +4,12 @@ import { useTranslations } from 'next-intl';
 import { ExternalLink, MessageCircle } from 'lucide-react';
 import { buttonVariants } from '@sevapremi/ui';
 import { useTrack } from '@sevapremi/analytics';
-import { Link } from '@/i18n/routing';
 import { WHATSAPP_COMMUNITY_URL } from '@/lib/constants';
 
-// Join strip — sits late on the homepage on plain surface (the two khadi
-// bands are spent on hero + proof, §5.1). Quiet outline CTA + a text link
-// to the Saathi path; never competes with the hero's solid primary.
+// Join strip — sits late on the homepage on plain surface. Quiet outline CTA;
+// never competes with the hero's solid primary.
 export function WhatsappBlock({ locale }: { locale: string }) {
   const t = useTranslations('home.whatsApp');
-  const tJoin = useTranslations('homeV3.joinStrip');
   const track = useTrack();
 
   function handleClick() {
@@ -51,12 +48,6 @@ export function WhatsappBlock({ locale }: { locale: string }) {
             {t('cta')}
             <ExternalLink className="h-4 w-4" aria-hidden="true" />
           </a>
-          <Link
-            href={'/be-a-sevapremi-saathi' as never}
-            className={buttonVariants({ variant: 'link', tone: 'primary' })}
-          >
-            {tJoin('saathiCta')}
-          </Link>
         </div>
       </div>
     </section>

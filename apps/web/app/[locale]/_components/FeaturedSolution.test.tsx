@@ -1,9 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import {
-  FEATURED_SOLUTION_BLUEPRINT,
-  FEATURED_SOLUTION_CARDS,
-  FEATURED_SOLUTION_RELATED_BLUEPRINT,
-} from './featured-solution-content';
+import { FEATURED_SOLUTION_CARDS } from './featured-solution-content';
 
 // Tests for the FeaturedSolution content data: hrefs and lang attributes.
 // Component rendering is not tested here (no React Testing Library in this
@@ -39,22 +35,12 @@ describe('FeaturedSolution content', () => {
     expect(kids?.languageLinks).toBeUndefined();
   });
 
-  it('links to the screen-dependency-reset blueprint', () => {
-    expect(FEATURED_SOLUTION_BLUEPRINT.href).toBe('/solution-blueprints/screen-dependency-reset');
-  });
 
-  it('links to the digital-fraud-shield blueprint', () => {
-    expect(FEATURED_SOLUTION_RELATED_BLUEPRINT.href).toBe(
-      '/solution-blueprints/digital-fraud-shield',
-    );
-  });
 
-  it('every card and blueprint href is an in-app path (no locale prefix, no external domain)', () => {
+  it('every card href is an in-app path (no locale prefix, no external domain)', () => {
     const hrefs = [
       ...FEATURED_SOLUTION_CARDS.map((c) => c.href),
       ...FEATURED_SOLUTION_CARDS.flatMap((c) => c.languageLinks?.map((l) => l.href) ?? []),
-      FEATURED_SOLUTION_BLUEPRINT.href,
-      FEATURED_SOLUTION_RELATED_BLUEPRINT.href,
     ];
     for (const href of hrefs) {
       expect(href.startsWith('/')).toBe(true);

@@ -835,10 +835,6 @@ export const smartManas = {
       ],
       closing:
         'સ્કૅમર મૂર્ખ લોકોને નથી પસંદ કરતા. તેઓ થાકેલા, ડરેલા કે આશામાં બેઠેલા લોકોને પસંદ કરે છે. ધીમા પડો, અને સ્કૅમ નિષ્ફળ જાય છે.',
-      link: {
-        href: '/solution-blueprints/digital-fraud-shield',
-        label: 'સોલ્યુશન બ્લૂપ્રિન્ટ: Digital Fraud Shield',
-      },
     },
     {
       n: 34,

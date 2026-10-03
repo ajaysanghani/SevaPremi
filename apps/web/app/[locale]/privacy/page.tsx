@@ -1,6 +1,7 @@
-﻿import type { Metadata } from 'next';
+import type { Metadata } from 'next';
 import { setRequestLocale, getTranslations } from 'next-intl/server';
 import { PERSONA_KEYS } from '@sevapremi/validators';
+import { alternatesFor, canonicalUrl } from '@/lib/seo/canonical';
 
 // Public legal page — relevant to every persona.
 export const personas = PERSONA_KEYS;
@@ -12,21 +13,17 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'privacy' });
-  const canonical = `/${locale}/privacy`;
   return {
     title: t('title'),
     description: t('summary'),
-    alternates: {
-      canonical,
-      languages: { 'en-IN': '/en/privacy' },
-    },
+    alternates: alternatesFor(locale, '/privacy'),
     // Skeleton page — content is placeholder until editorial fills the
     // real legal text. Don't index until then.
     robots: { index: false, follow: true },
     openGraph: {
       title: t('title'),
       description: t('summary'),
-      url: canonical,
+      url: canonicalUrl(locale, '/privacy'),
       type: 'article',
     },
   };

@@ -559,21 +559,6 @@ export default async function KidsZeroMobilePhonePage({
                 ))}
               </ol>
 
-              <p className="text-ink-muted mt-6 text-base">{c.levels.levelThreeLead}</p>
-              <ul className="mt-3 flex flex-wrap gap-3">
-                {c.levels.levelThreeLinks.map((link) => (
-                  <li key={link.href}>
-                    <Link
-                      href={link.href}
-                      className="text-terracotta-700 decoration-sevapremi-terracotta/40 hover:decoration-terracotta-700 focus-visible:outline-ring inline-flex min-h-[44px] items-center gap-1.5 text-base font-semibold underline underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
-                    >
-                      {link.label}
-                      <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-
               <div className="bg-surface-raised ring-border mt-10 rounded-3xl p-6 ring-1 sm:p-8">
                 <h3 className="font-display text-title text-ink font-bold">
                   {c.levels.paper.title}

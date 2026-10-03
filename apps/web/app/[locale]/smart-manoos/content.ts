@@ -838,10 +838,6 @@ export const smartManoos = {
       ],
       closing:
         'स्कॅमर मूर्ख लोकांना निवडत नाहीत. ते थकलेल्या, घाबरलेल्या किंवा आशेवर असलेल्या लोकांना निवडतात. सावकाश व्हा, म्हणजे स्कॅम फसतो.',
-      link: {
-        href: '/solution-blueprints/digital-fraud-shield',
-        label: 'सोल्यूशन ब्लूप्रिंट: Digital Fraud Shield',
-      },
     },
     {
       n: 34,

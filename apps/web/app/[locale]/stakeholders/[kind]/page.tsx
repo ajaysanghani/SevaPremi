@@ -29,7 +29,7 @@ export function generateStaticParams() {
   return STAKEHOLDER_SLUGS.map((slug) => ({ kind: slug }));
 }
 
-const BASE_URL = process.env.NEXT_PUBLIC_APP_URL ?? 'https://sevapremi.com';
+const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.sevapremi.com';
 
 function urlFor(locale: string, kind: string): string {
   const path = `/stakeholders/${kind}`;

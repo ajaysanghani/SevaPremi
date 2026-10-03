@@ -4,7 +4,7 @@ import { CONTACT_EMAIL, WHATSAPP_COMMUNITY_URL, waContactUrl } from '@/lib/const
 import type { StakeholderPage } from '../content/_schema';
 import { ACCENT_TEXT } from './accent';
 
-const BASE_URL = process.env.NEXT_PUBLIC_APP_URL ?? 'https://sevapremi.com';
+const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.sevapremi.com';
 
 export function StakeholderCta({ data }: { data: StakeholderPage }) {
   const shareUrl = `${BASE_URL}/stakeholders/${data.slug}`;

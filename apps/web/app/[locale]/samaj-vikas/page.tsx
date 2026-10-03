@@ -4,7 +4,6 @@ import { PERSONA_KEYS } from '@sevapremi/validators';
 import { WaitlistForm } from '@/components/waitlist-form';
 import { SWAVIKAS_CATEGORIES, programCount } from '@/lib/samaj-vikas/programs';
 import { SamajVikasCatalog } from './_components/Catalog';
-import { PageLocationBar } from '@/components/page-location-bar';
 import { FilterRail, type FilterGroup } from '@/components/filter-rail';
 
 // Samaj Vikas — the platform's life-skills learning shelf. Every persona
@@ -84,9 +83,7 @@ export default async function SamajVikasPage({
       </header>
 
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <PageLocationBar />
-
-        <div className="mt-6 flex flex-col gap-6 lg:flex-row">
+        <div className="flex flex-col gap-6 lg:flex-row">
           <FilterRail
             basePath="/samaj-vikas"
             groups={filterGroups}

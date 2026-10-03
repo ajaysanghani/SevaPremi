@@ -11,7 +11,7 @@ import { ACCENT_SOFT } from './_components/accent';
 
 export const personas = PERSONA_KEYS;
 
-const BASE_URL = process.env.NEXT_PUBLIC_APP_URL ?? 'https://sevapremi.com';
+const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.sevapremi.com';
 
 function urlFor(locale: string): string {
   return locale === 'en' ? `${BASE_URL}/stakeholders` : `${BASE_URL}/${locale}/stakeholders`;

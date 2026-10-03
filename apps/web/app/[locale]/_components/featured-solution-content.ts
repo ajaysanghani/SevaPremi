@@ -28,16 +28,6 @@ export const FEATURED_SOLUTION_EYEBROW = 'Featured Solution · Smart Human';
 
 export const FEATURED_SOLUTION_PROBLEM_STATEMENT = 'Is the phone yours, or are you the phone’s?';
 
-export const FEATURED_SOLUTION_BLUEPRINT = {
-  label: 'Solution Blueprint: Screen Dependency Reset',
-  href: '/solution-blueprints/screen-dependency-reset',
-};
-
-export const FEATURED_SOLUTION_RELATED_BLUEPRINT = {
-  label: 'Related blueprint: Digital Fraud Shield',
-  href: '/solution-blueprints/digital-fraud-shield',
-};
-
 export const FEATURED_SOLUTION_CARDS: AudienceCard[] = [
   {
     key: 'adult',

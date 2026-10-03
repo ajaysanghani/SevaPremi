@@ -2176,11 +2176,11 @@
     "placeholder": {
       "intro": "This page is a placeholder while editorial finalises the privacy policy. The principles below are the commitments we already operate under.",
       "section1Title": "What we collect",
-      "section1Body": "Only what's necessary to run the platform: account information you provide, content you publish, and minimal interaction signals to power the Matching and Trust engines. PII (phone, email, full address) is encrypted at column level.",
+      "section1Body": "Very little. The site has no accounts and no sign-up forms. We use privacy-friendly usage analytics (PostHog) to learn which pages help people; it records page visits and button clicks, never your name, phone number or email. If you message us on WhatsApp or by email, we see only what you choose to send.",
       "section2Title": "What we never do",
       "section2Body": "We do not sell your data. We do not use third-party advertising trackers. We do not custody donated funds. We do not share your information with political parties or government bodies without explicit consent or legal compulsion.",
       "section3Title": "Your rights",
-      "section3Body": "You can export your data, delete your account, and revoke consent at any time. Contact info@sevapremi.org for a data request.",
+      "section3Body": "Ask us what we hold about you, or ask us to delete it, at any time. Write to team@sevapremi.com.",
       "editorialNote": "This page is being finalised by our legal team. The full policy will replace this placeholder shortly."
     }
   },
@@ -2192,11 +2192,11 @@
     "placeholder": {
       "intro": "This page is a placeholder while editorial finalises the terms of use. The principles below are what we already operate under.",
       "section1Title": "What you can do",
-      "section1Body": "Browse the platform, join missions, fund verified work, author solution blueprints, and contribute to the public record of civic problems.",
+      "section1Body": "Read and share the pages on this site, and reach the SevaPremi team on WhatsApp or by email.",
       "section2Title": "What you must not do",
-      "section2Body": "Post false, misleading, or harmful content. Impersonate others. Use the platform to harass any individual or group. Attempt to circumvent verification systems. Use the platform for partisan political campaigning.",
+      "section2Body": "Impersonate SevaPremi or others. Use the site to harass any individual or group, or for partisan political campaigning.",
       "section3Title": "What we may do",
-      "section3Body": "Remove content that violates these terms, suspend accounts that abuse the platform, and update these terms with reasonable notice. We will not silently change rules in ways that surprise you.",
+      "section3Body": "Update these pages and terms with reasonable notice. We will not silently change rules in ways that surprise you.",
       "editorialNote": "This page is being finalised by our legal team. The full terms will replace this placeholder shortly."
     }
   },

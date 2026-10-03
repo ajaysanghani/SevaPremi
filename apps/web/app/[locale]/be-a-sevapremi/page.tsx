@@ -39,7 +39,7 @@ const LADDER = [
 
 const INTENT_KEYS = ['observe', 'report', 'group'] as const;
 
-const BASE_URL = process.env.NEXT_PUBLIC_APP_URL ?? 'https://sevapremi.com';
+const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.sevapremi.com';
 const PATH = '/be-a-sevapremi';
 
 function urlFor(locale: string): string {

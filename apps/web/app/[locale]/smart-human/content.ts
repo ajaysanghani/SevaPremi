@@ -860,10 +860,6 @@ export const smartHuman = {
       ],
       closing:
         "Scammers don't pick foolish people. They pick tired, scared or hopeful ones. Slow down and the scam fails.",
-      link: {
-        href: '/solution-blueprints/digital-fraud-shield',
-        label: 'Solution Blueprint: Digital Fraud Shield',
-      },
     },
     {
       n: 34,

@@ -372,11 +372,6 @@ export const kidsZeroMobilePhone = {
         icon: 'Sprout',
       },
     ],
-    levelThreeLead: 'Level 3 does not stay on paper. It runs on what SevaPremi already has:',
-    levelThreeLinks: [
-      { label: 'Problems people have raised', href: '/problems' },
-      { label: 'How Action Circles work', href: '/action-circles' },
-    ] as NamedLink[],
     paper: {
       title: 'Paper and people, not an app',
       lead: 'There is nothing to install, and nothing you need a screen to take part in.',

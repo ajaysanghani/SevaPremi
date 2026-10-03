@@ -5,7 +5,7 @@ import { Link } from '@/i18n/routing';
 import { FOOTER_GROUPS, type FooterColumn, type FooterLink } from '@/lib/nav/registry';
 import { FooterJoinStrip } from './footer-join-strip';
 
-function FooterLinkRow({ item, t }: { item: FooterLink; t: (k: string) => string }) {
+function FooterLinkRow({ item }: { item: FooterLink }) {
   const className =
     'text-sm text-[rgb(var(--muted-foreground))] hover:text-[rgb(var(--foreground))] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sevapremi-saffronRule';
 
@@ -18,7 +18,7 @@ function FooterLinkRow({ item, t }: { item: FooterLink; t: (k: string) => string
           rel="noopener noreferrer"
           className={`${className} inline-flex items-center gap-1`}
         >
-          {t(`footer.links.${item.key}`)}
+          {item.label}
           <ExternalLink className="h-3 w-3" aria-hidden="true" />
         </a>
       </li>
@@ -42,21 +42,21 @@ function FooterLinkRow({ item, t }: { item: FooterLink; t: (k: string) => string
   return (
     <li>
       <Link href={item.href} className={className}>
-        {t(`footer.links.${item.key}`)}
+        {item.label}
       </Link>
     </li>
   );
 }
 
-function FooterColumnView({ column, t }: { column: FooterColumn; t: (k: string) => string }) {
+function FooterColumnView({ column }: { column: FooterColumn }) {
   return (
     <div>
       <p className="mb-3 text-xs font-semibold uppercase tracking-widest text-[rgb(var(--foreground))]">
-        {t(column.titleKey)}
+        {column.title}
       </p>
       <ul className="space-y-2">
         {column.links.map((item) => (
-          <FooterLinkRow key={item.kind === 'mailto' ? item.address : item.key} item={item} t={t} />
+          <FooterLinkRow key={item.kind === 'mailto' ? item.address : item.href} item={item} />
         ))}
       </ul>
     </div>
@@ -89,9 +89,9 @@ export function SiteFooter() {
             {t('footer.description')}
           </p>
         </div>
-        <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-5">
+        <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-3">
           {FOOTER_GROUPS.map((column) => (
-            <FooterColumnView key={column.id} column={column} t={t} />
+            <FooterColumnView key={column.id} column={column} />
           ))}
         </div>
       </div>

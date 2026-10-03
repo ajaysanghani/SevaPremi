@@ -5,7 +5,7 @@ export const alt = 'Become a SevaMentor — guide future community leaders';
 export const size = { width: 1200, height: 630 };
 export const contentType = 'image/png';
 
-const APP_URL = process.env.NEXT_PUBLIC_APP_URL ?? 'https://sevapremi.com';
+const APP_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.sevapremi.com';
 const LOGO_URL = `${APP_URL}/brand/sevapremi-logo.png`;
 
 export default function OgImage() {

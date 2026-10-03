@@ -1,4 +1,6 @@
-﻿import { setRequestLocale } from 'next-intl/server';
+import type { Metadata } from 'next';
+import { alternatesFor } from '@/lib/seo/canonical';
+import { setRequestLocale } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { PERSONA_KEYS } from '@sevapremi/validators';
 import { ComingSoon } from '@/components/coming-soon';
@@ -66,6 +68,18 @@ const FEATURES: Record<string, { titleKey: string; bodyKey: string; topic: strin
     topic: 'validate-queue',
   },
 };
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string; feature: string }>;
+}): Promise<Metadata> {
+  const { locale, feature } = await params;
+  return {
+    alternates: alternatesFor(locale, `/coming-soon/${feature}`),
+    robots: { index: false, follow: true },
+  };
+}
 
 export function generateStaticParams() {
   return Object.keys(FEATURES).map((feature) => ({ feature }));

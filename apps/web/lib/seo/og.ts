@@ -1,6 +1,6 @@
 import { routing } from '@/i18n/routing';
 
-const BASE_URL = process.env.NEXT_PUBLIC_APP_URL ?? 'https://sevapremi.com';
+const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.sevapremi.com';
 
 // Default locale (en) renders at the unprefixed path; non-default locales
 // (hi) carry the /xx prefix. Matches the as-needed config in i18n/routing.ts

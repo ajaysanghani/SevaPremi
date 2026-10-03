@@ -10,7 +10,7 @@ import { DEFAULT_LOCALE, TRANSLATED_LOCALES } from '@sevapremi/i18n';
  * environment; the fallback must therefore also be `www` — pointing it at the
  * apex bakes a redirect hop into every canonical when the env var is missing.
  */
-export const SITE_URL = process.env.NEXT_PUBLIC_APP_URL ?? 'https://www.sevapremi.com';
+export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.sevapremi.com';
 
 /**
  * Apply the next-intl `localePrefix: 'as-needed'` rule (see `i18n/routing.ts`)
