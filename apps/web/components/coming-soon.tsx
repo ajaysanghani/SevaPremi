@@ -7,18 +7,25 @@ import { CONTACT_EMAIL, waContactUrl } from '@/lib/constants';
 export function ComingSoon({
   titleKey,
   bodyKey,
+  title,
+  body,
   waitlistTopic,
 }: {
-  titleKey: string;
-  bodyKey: string;
+  titleKey?: string;
+  bodyKey?: string;
+  /** Literal copy, used instead of the i18n keys. */
+  title?: string;
+  body?: string;
   waitlistTopic: string;
 }) {
   const t = useTranslations();
-  const message = `Please tell me when ${t(titleKey)} opens on SevaPremi.`;
+  const heading = title ?? (titleKey ? t(titleKey) : '');
+  const text = body ?? (bodyKey ? t(bodyKey) : '');
+  const message = `Please tell me when ${heading} opens on SevaPremi.`;
   return (
     <div className="mx-auto max-w-2xl px-6 py-20 text-center">
-      <h1 className="text-3xl font-semibold sm:text-4xl">{t(titleKey)}</h1>
-      <p className="mt-4 text-[rgb(var(--muted-foreground))]">{t(bodyKey)}</p>
+      <h1 className="text-3xl font-semibold sm:text-4xl">{heading}</h1>
+      <p className="mt-4 text-[rgb(var(--muted-foreground))]">{text}</p>
       <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
         <a
           href={waContactUrl(message)}

@@ -4,6 +4,7 @@ import { setRequestLocale } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { PERSONA_KEYS } from '@sevapremi/validators';
 import { ComingSoon } from '@/components/coming-soon';
+import { COMING_SOON_FEATURES } from '@/lib/coming-soon';
 
 // Generic stub reachable from any nav bucket — every persona may land here.
 export const personas = PERSONA_KEYS;
@@ -75,14 +76,18 @@ export async function generateMetadata({
   params: Promise<{ locale: string; feature: string }>;
 }): Promise<Metadata> {
   const { locale, feature } = await params;
+  const title = COMING_SOON_FEATURES[feature];
   return {
+    ...(title ? { title: `${title} — coming soon` } : {}),
     alternates: alternatesFor(locale, `/coming-soon/${feature}`),
     robots: { index: false, follow: true },
   };
 }
 
 export function generateStaticParams() {
-  return Object.keys(FEATURES).map((feature) => ({ feature }));
+  return [...Object.keys(FEATURES), ...Object.keys(COMING_SOON_FEATURES)].map((feature) => ({
+    feature,
+  }));
 }
 
 export default async function ComingSoonFeaturePage({
@@ -92,6 +97,17 @@ export default async function ComingSoonFeaturePage({
 }) {
   const { locale, feature } = await params;
   setRequestLocale(locale);
+
+  const liteTitle = COMING_SOON_FEATURES[feature];
+  if (liteTitle) {
+    return (
+      <ComingSoon
+        title={liteTitle}
+        body="This part of SevaPremi is not open yet. Tell us you are interested and we will message you when it launches."
+        waitlistTopic={feature}
+      />
+    );
+  }
 
   const config = FEATURES[feature];
   if (!config) notFound();

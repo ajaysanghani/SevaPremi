@@ -1,8 +1,9 @@
 import type { Metadata } from 'next';
-import { alternatesFor } from '@/lib/seo/canonical';
+import { JsonLd } from '@/components/json-ld';
+import { alternatesFor, canonicalUrl } from '@/lib/seo/canonical';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { PERSONA_KEYS } from '@sevapremi/validators';
-import { WaitlistForm } from '@/components/waitlist-form';
+import { WaitlistLinks } from '@/components/waitlist-links';
 import { learnTopicCount } from '@/lib/learn-and-grow/taxonomy';
 import { LearnAndGrowTaxonomy } from './_components/Taxonomy';
 
@@ -42,6 +43,16 @@ export default async function LearnAndGrowPage({
 
   return (
     <main className="bg-gradient-to-b from-emerald-50/60 via-white to-white pb-20">
+      <JsonLd
+        data={{
+          '@context': 'https://schema.org',
+          '@type': 'CollectionPage',
+          name: t('seoTitle'),
+          description: t('seoDescription'),
+          url: canonicalUrl(locale, '/coming-soon/learn-and-grow'),
+          isPartOf: { '@type': 'WebSite', name: 'SevaPremi' },
+        }}
+      />
       {/* ── Header ─────────────────────────────────────────────── */}
       <header className="mx-auto max-w-3xl px-6 pb-10 pt-16 text-center sm:pt-20">
         <span className="bg-brand-100 text-brand-700 dark:bg-brand-900 dark:text-brand-100 inline-flex rounded-full px-3 py-1 text-xs font-medium uppercase tracking-widest">
@@ -72,7 +83,7 @@ export default async function LearnAndGrowPage({
         </h2>
         <p className="mt-3 text-sm leading-relaxed text-gray-600">{t('waitlistBody')}</p>
         <div className="mt-6">
-          <WaitlistForm topic="learn-and-grow" />
+          <WaitlistLinks topic="learn-and-grow" label="Learn and Grow" />
         </div>
       </section>
     </main>

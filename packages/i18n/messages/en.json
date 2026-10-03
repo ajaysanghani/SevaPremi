@@ -73,7 +73,7 @@
       "roadmapTeaser": "{count} tracks across {categories} editorial categories — a map of what's coming.",
       "tracksPlanned": "{count, plural, one {# track planned} other {# tracks planned}}",
       "waitlistHeading": "Tell us what to build first",
-      "waitlistBody": "Drop your email and the category you care most about — we'll prioritise tracks where the audience is already waiting.",
+      "waitlistBody": "Message us the category you care most about — we'll prioritise tracks where the audience is already waiting.",
       "errorTitle": "We couldn't load the learning roadmap",
       "errorBody": "Something went wrong rendering the taxonomy. Try again, and if it keeps failing, drop us a line.",
       "errorRetry": "Try again"
@@ -89,7 +89,7 @@
       "samplesIntro": "Illustrative listings from the kinds of makers and services we're inviting first — handmade, repairable, locally-rooted, plastic-light. Real listings open as we onboard sellers.",
       "soonBadge": "Coming soon",
       "waitlistHeading": "Tell us what you want first",
-      "waitlistBody": "Drop your email and the category you'd shop from on day one — we'll onboard those sellers ahead of the rest.",
+      "waitlistBody": "Message us the category you'd shop from on day one — we'll onboard those sellers ahead of the rest.",
       "errorTitle": "We couldn't load the bazaar preview",
       "errorBody": "Something went wrong rendering the sample listings. Try again, and if it keeps failing, drop us a line.",
       "errorRetry": "Try again"
@@ -104,7 +104,7 @@
       "soonBadge": "Coming soon",
       "programsPlanned": "{count, plural, one {# program planned} other {# programs planned}}",
       "waitlistHeading": "Which program would you join first?",
-      "waitlistBody": "Drop your email and the category that matters most to you — we'll prioritise programs where learners are already waiting.",
+      "waitlistBody": "Message us the category that matters most to you — we'll prioritise programs where learners are already waiting.",
       "errorTitle": "We couldn't load the Samaj Vikas catalog",
       "errorBody": "Something went wrong rendering the sample programs. Try again, and if it keeps failing, drop us a line.",
       "errorRetry": "Try again"
@@ -117,7 +117,7 @@
       "roadmapTeaser": "{count} yatras across {categories} categories — a map of what's coming.",
       "yatrasPlanned": "{count, plural, one {# yatra planned} other {# yatras planned}}",
       "waitlistHeading": "Tell us where you want to go first",
-      "waitlistBody": "Drop your email and the category that calls to you — we'll prioritise yatras where travellers are already gathering.",
+      "waitlistBody": "Message us the category that calls to you — we'll prioritise yatras where travellers are already gathering.",
       "errorTitle": "We couldn't load the yatra roadmap",
       "errorBody": "Something went wrong rendering the taxonomy. Try again, and if it keeps failing, drop us a line.",
       "errorRetry": "Try again"
