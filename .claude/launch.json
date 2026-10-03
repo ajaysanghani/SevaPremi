@@ -4,34 +4,22 @@
     {
       "name": "Next.js dev (apps/web)",
       "runtimeExecutable": "pnpm",
-      "runtimeArgs": ["dev"],
+      "runtimeArgs": [
+        "dev"
+      ],
       "port": 3000,
       "autoPort": true
     },
     {
       "name": "Next.js prod build (apps/web)",
       "runtimeExecutable": "pnpm",
-      "runtimeArgs": ["--filter", "@sevapremi/web", "start"],
+      "runtimeArgs": [
+        "--filter",
+        "@sevapremi/web",
+        "start"
+      ],
       "port": 3000,
       "autoPort": true
-    },
-    {
-      "name": "Drizzle Studio",
-      "runtimeExecutable": "pnpm",
-      "runtimeArgs": ["db:studio"],
-      "port": 4983
-    },
-    {
-      "name": "Supabase local stack",
-      "runtimeExecutable": "pnpm",
-      "runtimeArgs": ["exec", "supabase", "start"],
-      "port": 54321
-    },
-    {
-      "name": "Supabase Studio (local)",
-      "runtimeExecutable": "pnpm",
-      "runtimeArgs": ["exec", "supabase", "studio"],
-      "port": 54323
     }
   ]
 }

@@ -33,14 +33,6 @@ process.stdin.on('end', () => {
       msg: 'Force push is banned. Use --force-with-lease or ask first.',
     },
     {
-      pattern: /supabase\s+(db\s+push|link).*twdjiobfandbrvhshkwb/,
-      msg: 'Direct live DB push from a laptop is banned. Use the GitHub Actions db-deploy workflow (workflow_dispatch, env=live).',
-    },
-    {
-      pattern: /supabase\s+db\s+push.*--linked.*live/i,
-      msg: 'Direct live DB push from a laptop is banned. Use the GitHub Actions db-deploy workflow.',
-    },
-    {
       pattern: /vercel\s+deploy\b/i,
       msg: 'Deploy via git push only — never the Vercel CLI (CLAUDE.md / memory).',
     },

@@ -1,26 +1,18 @@
-# SevaPremi.com
+# SevaPremi Lite
 
-India's hyperlocal problem-solving platform. A greenfield build in
-progress.
+The static, database-free version of [sevapremi.com](https://www.sevapremi.com): the Smart Human talk (EN / HI / MR / GU), Zero Mobile Phone for Kids, and the SevaPremi brand pages.
 
-- **[docs/approach.md](docs/approach.md)** — the shareable narrative for
-  team and investors. Start here.
-- **[docs/architecture.md](docs/architecture.md)** — system, stack,
-  security, SEO, AI.
-- **[docs/db-v2/tables.md](docs/db-v2/tables.md)** — entities and RLS (frozen v2 schema).
-- **[docs/roadmap.md](docs/roadmap.md)** — phased plan through launch
-  and beyond.
+- Rules for contributors and agents: [CLAUDE.md](CLAUDE.md)
+- Plan: [.claude/plans/lite-plan.md](.claude/plans/lite-plan.md)
 
-## Status
+## Run
 
-Phase 0 — Foundation. Docs drafted; repo scaffold next.
+```bash
+pnpm install
+pnpm build
+node scripts/smoke.mjs http://localhost:3000
+```
 
-## Stack (short)
+Env (all public, all optional): `NEXT_PUBLIC_SITE_URL` (defaults to `https://www.sevapremi.com`), `NEXT_PUBLIC_POSTHOG_KEY`, `NEXT_PUBLIC_POSTHOG_HOST`. See [.env.example](.env.example).
 
-Next.js 15 · TypeScript · Supabase (Postgres + Auth + Storage +
-Realtime) · Drizzle · Tailwind + shadcn/ui · next-intl · Anthropic
-Claude · Bhashini · Razorpay · Vercel · Cloudflare.
-
-## Contact
-
-ajay@10xgrowth.com
+Contact: team@sevapremi.com

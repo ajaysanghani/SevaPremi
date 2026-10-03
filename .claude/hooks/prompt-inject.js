@@ -27,8 +27,8 @@ if (phase && existsSync('.claude/plans')) {
 
 const lines = [
   `[Session context — branch: ${branch}${phase ? `, phase: ${phase}` : ''}.${planNote}]`,
-  '[Rules: pnpm only · deploy via git push · no live DB from laptop · no npm/yarn/force-push]',
-  '[Architecture: apps/web (Next.js) · packages/db (Drizzle) · packages/ai (all LLM calls) · packages/ui · packages/i18n · packages/validators · packages/analytics]',
+  '[Rules: pnpm only · deploy via git push · no DB/auth/payments/AI/server secrets · no npm/yarn/force-push]',
+  '[Architecture: apps/web (Next.js, static) · packages/ui · packages/i18n · packages/validators · packages/analytics]',
 ];
 
 process.stdout.write(lines.join('\n') + '\n');

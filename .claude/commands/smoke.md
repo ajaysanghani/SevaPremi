@@ -1,24 +1,10 @@
-# Run Playwright smoke tests against the current Vercel preview
+# Smoke-test a running SevaPremi Lite server
 
-1. Get the Vercel preview URL for the current branch:
-
-   ```
-   gh pr checks --repo ajaysanghani/sevapremi 2>&1 | grep "Vercel" | grep -v "Comments" | grep -oP 'https://sevapremi-[^ ]+vercel\.app'
-   ```
-
-   If that returns nothing, use: `gh pr view --repo ajaysanghani/sevapremi --json url` to find the PR, then get the URL from the Vercel check.
-
-2. Read `VERCEL_AUTOMATION_BYPASS_SECRET` from `apps/web/.env.local`. If the line is missing from that file, tell the user to add it:
-
-   ```
-   VERCEL_AUTOMATION_BYPASS_SECRET=<value from Vercel Project Settings → Deployment Protection>
-   ```
-
-3. Run the tests using the Bash tool:
+1. Build and start the production server (use the preview tools, config "Next.js prod build (apps/web)") after `pnpm build`.
+2. Run, with the server's base URL:
 
    ```bash
-   cd <repo-root>
-   BASE_URL=<preview-url> VERCEL_AUTOMATION_BYPASS_SECRET=<secret> pnpm exec playwright test tests/e2e/ --reporter=list
+   node scripts/smoke.mjs http://localhost:3000
    ```
 
-4. Report which tests passed and which failed. If any failed, show the error message and the line in the test file.
+3. Report only failures. Exit code 0 = every path returned its expected status, and every 200 HTML page had a canonical link and the security headers.

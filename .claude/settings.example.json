@@ -4,7 +4,9 @@
     "allow": []
   },
   "worktree": {
-    "symlinkDirectories": ["node_modules"]
+    "symlinkDirectories": [
+      "node_modules"
+    ]
   },
   "hooks": {
     "PreToolUse": [
@@ -35,10 +37,6 @@
           {
             "type": "command",
             "command": "node .claude/hooks/stop-typecheck.js"
-          },
-          {
-            "type": "command",
-            "command": "node .claude/hooks/stop-rls-on-migration.js"
           }
         ]
       }
