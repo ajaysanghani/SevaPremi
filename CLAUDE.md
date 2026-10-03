@@ -35,6 +35,7 @@ A DB-free, static, secure, SEO-complete version of sevapremi.com. Plan: [.claude
 - Don't run `pnpm dev` / `pnpm start` from Bash — use the preview tools (`.claude/launch.json`).
 - Long-running commands → `run_in_background`.
 - CI (`.github/workflows/ci.yml`): install, typecheck, lint, build.
+- Every push to `main` deploys to production on Vercel (no marker commits, no ignoreCommand).
 
 ## Working style
 
