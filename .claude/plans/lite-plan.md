@@ -10,7 +10,7 @@ Remotes: `origin` = this repo. `old` = original repo, **fetch-only** (push disab
 - **Fewer pages, links intact.** Every URL that exists today either renders a kept page, a concept page, or permanently redirects (308) to the closest one. No 404s for real old URLs.
 - **SEO intact:** canonical (via `apps/web/lib/seo/canonical.ts`), hreflang for the 4-language Smart Human group, JSON-LD, sitemap, robots, `llms.txt`, OG images.
 - **Analytics intact:** `packages/analytics` (PostHog) stays; existing events keep firing; no-op without keys.
-- **Block traffic:** allowlist middleware (unknown/probe paths 404 fast), no writable endpoints, security headers, optional pre-launch lock (`SITE_LOCK=on` → basic auth + `noindex`), Vercel Firewall bot protection + rate limit at launch.
+- **Block traffic:** allowlist middleware (unknown/probe paths 404 fast), no writable endpoints, security headers, Vercel Firewall bot protection + rate limit at launch.
 
 ## Page tiers
 
