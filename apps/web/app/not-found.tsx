@@ -1,13 +1,16 @@
 import Link from 'next/link';
 
+// Root fallback (outside the [locale] layout) — renders its own document.
 export default function NotFound() {
   return (
     <html lang="en">
-      <body style={{ fontFamily: 'system-ui', padding: '3rem', textAlign: 'center' }}>
-        <h1 style={{ fontSize: '2rem' }}>Page not found</h1>
-        <p>We could not find the page you were looking for.</p>
-        <p>
-          <Link href="/">Go home</Link>
+      <body className="bg-[rgb(var(--background))] px-4 py-12 text-center text-[rgb(var(--foreground))] antialiased">
+        <h1 className="text-3xl font-bold">Page not found</h1>
+        <p className="mt-3">We could not find the page you were looking for.</p>
+        <p className="mt-6">
+          <Link href="/" className="text-brand-700 font-semibold underline underline-offset-4">
+            Go to SevaPremi home
+          </Link>
         </p>
       </body>
     </html>

@@ -1,27 +1,29 @@
-﻿import type { NextConfig } from 'next';
+import type { NextConfig } from 'next';
 import createNextIntlPlugin from 'next-intl/plugin';
 
 const withNextIntl = createNextIntlPlugin('./i18n/request.ts');
 
-// 'unsafe-eval' is only needed in dev (React Fast Refresh / DevTools). Dropping it
-// in production removes an XSS amplifier — Next, PostHog and the app run without it.
+// 'unsafe-eval' is only needed in dev (React Fast Refresh). 'unsafe-inline' stays
+// for scripts because Next's inline bootstrap scripts carry no nonce on static pages.
 const isDev = process.env.NODE_ENV !== 'production';
+
+// PostHog ingest + asset hosts (us.i.posthog.com, us-assets.i.posthog.com, …).
+const POSTHOG = 'https://*.posthog.com';
 
 const csp = [
   "default-src 'self'",
-  // Razorpay Checkout (Sahayog Bazaar + membership) loads checkout.razorpay.com.
-  `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ''} https://*.i.posthog.com https://app.posthog.com https://checkout.razorpay.com https://*.razorpay.com`,
+  `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ''} ${POSTHOG}`,
   "style-src 'self' 'unsafe-inline'",
-  "img-src 'self' data: blob: https://*.supabase.co https://images.sevapremi.com https://lh3.googleusercontent.com https://picsum.photos https://fastly.picsum.photos https://*.razorpay.com",
+  "img-src 'self' data: blob:",
+  // next/font self-hosts every font under /_next/static.
   "font-src 'self' data:",
-  // Supabase REST + Realtime (wss) + PostHog ingest + Razorpay API/analytics.
-  "connect-src 'self' https://*.supabase.co wss://*.supabase.co https://*.i.posthog.com https://app.posthog.com https://*.razorpay.com https://lumberjack.razorpay.com",
-  // Razorpay opens its payment + 3DS/OTP flow in an iframe.
-  "frame-src 'self' https://api.razorpay.com https://checkout.razorpay.com https://*.razorpay.com",
+  `connect-src 'self' ${POSTHOG}`,
+  "frame-src 'none'",
   "frame-ancestors 'none'",
   "base-uri 'self'",
-  "form-action 'self' https://*.razorpay.com",
+  "form-action 'self'",
   "object-src 'none'",
+  ...(isDev ? [] : ['upgrade-insecure-requests']),
 ].join('; ');
 
 const securityHeaders = [
@@ -29,39 +31,80 @@ const securityHeaders = [
   { key: 'X-Frame-Options', value: 'DENY' },
   { key: 'X-Content-Type-Options', value: 'nosniff' },
   { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
-  { key: 'Permissions-Policy', value: 'camera=(), microphone=(self), geolocation=(self)' },
+  {
+    key: 'Permissions-Policy',
+    value: 'camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()',
+  },
   {
     key: 'Strict-Transport-Security',
     value: 'max-age=63072000; includeSubDomains; preload',
   },
 ];
 
+/**
+ * Old public routes with no DB-free page yet. Temporary (307) to home so no
+ * real old URL 404s; Part 3 swaps these for permanent redirects to concept pages.
+ */
+const PARKED_ROUTES = [
+  'action-circles',
+  'actions',
+  'archive',
+  'be-a-sevapremi-saathi',
+  'categories',
+  'cocreation-hub',
+  'crisis',
+  'dashboard',
+  'experts',
+  'explore',
+  'help',
+  'inspiration',
+  'intro',
+  'join',
+  'limit-reached',
+  'local-circles',
+  'localities',
+  'locality-digest',
+  'login',
+  'members',
+  'membership',
+  'missions',
+  'organizations',
+  'problem-categories',
+  'problems',
+  'providers',
+  'reset-password',
+  'saathi',
+  'sahayog-bazaar',
+  'solution-blueprints',
+  'solution-experts',
+  'solution-innovators',
+  'solution-marketplace',
+  'sneh-milan',
+  'solvers',
+  'stories',
+  'tags',
+  'trending',
+  'u',
+  'welcome',
+];
+
+/** Dynamic children of kept pages whose detail view needed the DB. */
+const PARKED_DETAIL_ROUTES = ['/samaj-vikas/circles/:path*', '/stakeholders/:kind/:slug'];
+
+const parkedRedirects = [
+  ...PARKED_ROUTES.map((r) => `/${r}/:path*`),
+  ...PARKED_DETAIL_ROUTES,
+].flatMap((source) => [
+  { source, destination: '/', permanent: false },
+  { source: `/en${source}`, destination: '/', permanent: false },
+]);
+
 const nextConfig: NextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
-  // Workspace packages use TS ESM `.js` extension imports.
-  // transpilePackages: bundle from source (not as external).
-  // webpack extensionAlias: when webpack sees `.js`, also try `.ts`/`.tsx`.
-  // Both are required — transpilePackages alone does not remap extensions.
-  transpilePackages: ['@sevapremi/db', '@sevapremi/ai'],
-  webpack(config) {
-    if (config.resolve) {
-      config.resolve.extensionAlias = {
-        '.js': ['.ts', '.tsx', '.js'],
-        '.mjs': ['.mts', '.mjs'],
-      };
-    }
-    return config;
-  },
-  images: {
-    remotePatterns: [
-      { protocol: 'https', hostname: '*.supabase.co' },
-      { protocol: 'https', hostname: 'images.sevapremi.com' },
-      { protocol: 'https', hostname: 'lh3.googleusercontent.com' },
-      { protocol: 'https', hostname: 'picsum.photos' },
-      { protocol: 'https', hostname: 'fastly.picsum.photos' },
-    ],
-  },
+  productionBrowserSourceMaps: false,
+  // middleware.ts strips trailing slashes after blocking probe paths.
+  skipTrailingSlashRedirect: true,
   typedRoutes: true,
   async headers() {
     return [
@@ -244,8 +287,7 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       // Sahayog Bazaar (was SevaShop, P4.8 rebrand). /sevashop → /sahayog-bazaar,
-      // and the older /eco-bazaar aliases point straight at the new slug. The admin
-      // tree (/sevashop/... incl. /admin/sevashop) is covered by the :path* rule.
+      // and the older /eco-bazaar aliases point straight at the new slug. 
       // All 301 / permanent.
       { source: '/sevashop', destination: '/sahayog-bazaar', permanent: true },
       { source: '/sevashop/:path*', destination: '/sahayog-bazaar/:path*', permanent: true },
@@ -257,24 +299,6 @@ const nextConfig: NextConfig = {
       {
         source: '/:locale(en)/sevashop/:path*',
         destination: '/:locale/sahayog-bazaar/:path*',
-        permanent: true,
-      },
-      // Admin tree (/admin/sevashop/...) — separate rule since /sevashop/:path*
-      // does not match the /admin prefix.
-      {
-        source: '/admin/sevashop/:path*',
-        destination: '/admin/sahayog-bazaar/:path*',
-        permanent: true,
-      },
-      { source: '/admin/sevashop', destination: '/admin/sahayog-bazaar', permanent: true },
-      {
-        source: '/:locale(en)/admin/sevashop/:path*',
-        destination: '/:locale/admin/sahayog-bazaar/:path*',
-        permanent: true,
-      },
-      {
-        source: '/:locale(en)/admin/sevashop',
-        destination: '/:locale/admin/sahayog-bazaar',
         permanent: true,
       },
       // coming-soon/* → top-level (drop the coming-soon prefix).
@@ -303,6 +327,7 @@ const nextConfig: NextConfig = {
         destination: '/:locale/samaj-vikas',
         permanent: true,
       },
+      ...parkedRedirects,
     ];
   },
 };

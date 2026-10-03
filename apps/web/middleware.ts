@@ -1,147 +1,50 @@
 import { type NextRequest, NextResponse } from 'next/server';
 import createMiddleware from 'next-intl/middleware';
-import { createServerClient } from '@supabase/ssr';
 import { routing } from './i18n/routing';
-import {
-  METER_COOKIE,
-  METER_COOKIE_MAX_AGE,
-  TIER_COOKIE,
-  meterCookieOptions,
-} from './lib/meter/cookie';
-import { evaluateMeter } from './lib/meter/evaluate';
+import { isAllowedPath, isBlockedPath, isRootMetadataPath } from './lib/routes';
 
 const intlMiddleware = createMiddleware(routing);
 
-/**
- * Apply page metering to a pass-through response (plan §5.2). Either rewrites
- * to the limit-reached wall or stamps the updated sp_m cookie. No-op (returns
- * `passResponse` untouched) when metering is disabled / exempt / a bot / under
- * limit with no change. ZERO DB calls — evaluateMeter is edge-pure.
- */
-async function withMeter(
-  request: NextRequest,
-  locale: string,
-  passResponse: NextResponse,
-): Promise<NextResponse> {
-  const decision = await evaluateMeter({
-    pathname: request.nextUrl.pathname,
-    userAgent: request.headers.get('user-agent') ?? '',
-    meterCookie: request.cookies.get(METER_COOKIE)?.value,
-    tierCookie: request.cookies.get(TIER_COOKIE)?.value,
+const LOCALE_PREFIX = new RegExp(`^/(${(routing.locales as readonly string[]).join('|')})(?=/|$)`);
+
+const NOT_FOUND_HTML =
+  '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Page not found · SevaPremi</title></head><body><h1>Page not found</h1><p><a href="/">Go to SevaPremi home</a></p></body></html>';
+
+function notFound(): NextResponse {
+  return new NextResponse(NOT_FOUND_HTML, {
+    status: 404,
+    headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=3600' },
   });
-
-  if (!decision.setMeterCookie) return passResponse;
-
-  if (decision.rewrite) {
-    const wallUrl = request.nextUrl.clone();
-    wallUrl.pathname = `/${locale}/limit-reached`;
-    wallUrl.search = '';
-    if (decision.pageClass) wallUrl.searchParams.set('c', decision.pageClass);
-    const res = NextResponse.rewrite(wallUrl, { request });
-    res.cookies.set(
-      METER_COOKIE,
-      decision.setMeterCookie,
-      meterCookieOptions(METER_COOKIE_MAX_AGE),
-    );
-    return res;
-  }
-
-  passResponse.cookies.set(
-    METER_COOKIE,
-    decision.setMeterCookie,
-    meterCookieOptions(METER_COOKIE_MAX_AGE),
-  );
-  return passResponse;
 }
 
-export async function middleware(request: NextRequest) {
-  // Run i18n middleware first so locale is resolved
-  const intlResponse = intlMiddleware(request);
+/**
+ * Allowlist edge gate. Blocked paths (admin/auth/api/probes) and unknown paths
+ * 404 without rendering the app; known routes pass to next-intl.
+ */
+export function middleware(request: NextRequest) {
+  const pathname = request.nextUrl.pathname;
+  const bare = pathname.replace(LOCALE_PREFIX, '') || '/';
 
-  const { pathname } = request.nextUrl;
+  if (isBlockedPath(bare)) return notFound();
 
-  // Resolve the current locale prefix from the full supported-locales list.
-  // Hardcoding just "en|hi" would silently send Gujarati/Bengali/… users to /en/welcome.
-  const localePattern = new RegExp(
-    `^\\/(${(routing.locales as readonly string[]).join('|')})(\\/|$)`,
-  );
-  const localeMatch = pathname.match(localePattern);
-  const locale = localeMatch?.[1] ?? routing.defaultLocale;
-
-  // Paths that must never redirect to /welcome
-  const isWelcome = pathname.includes('/welcome');
-  const isAuth =
-    pathname.includes('/login') ||
-    pathname.includes('/join') ||
-    pathname.includes('/reset-password') ||
-    pathname.includes('/auth');
-  const isApi = pathname.startsWith('/api/') || pathname.startsWith('/_next/');
-  const isAdmin = pathname.includes('/admin/') || pathname.endsWith('/admin');
-
-  // Auth/welcome/api routes are meter-exempt and skip the persona gate.
-  if (isWelcome || isAuth || isApi) {
-    return intlResponse;
+  // skipTrailingSlashRedirect is on so probes 404 before this redirect.
+  if (pathname.length > 1 && pathname.endsWith('/')) {
+    const url = request.nextUrl.clone();
+    url.pathname = pathname.replace(/\/+$/, '') || '/';
+    return NextResponse.redirect(url, 308);
   }
 
-  // Check for signed-in user with no personas set → redirect to welcome
-  const supabase = createServerClient(
-    process.env.NEXT_PUBLIC_SUPABASE_URL!,
-    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!,
-    {
-      cookies: {
-        getAll() {
-          return request.cookies.getAll();
-        },
-        setAll() {
-          // Middleware can only set response cookies, handled below if needed
-        },
-      },
-    },
-  );
-
-  const {
-    data: { user },
-  } = await supabase.auth.getUser();
-
-  // Defense-in-depth: RLS already blocks data access, but anon users should never
-  // land on /admin/* pages at all. Redirect to login with returnTo preserved.
-  if (isAdmin && !user) {
-    const loginUrl = request.nextUrl.clone();
-    loginUrl.pathname = `/${locale}/login`;
-    loginUrl.searchParams.set('returnTo', pathname);
-    return NextResponse.redirect(loginUrl);
+  // Public files, root metadata routes and the two API routes we keep.
+  if (bare.startsWith('/api/') || /\.[a-z0-9]+$/i.test(bare) || isRootMetadataPath(pathname)) {
+    return NextResponse.next();
   }
 
-  // Guests are metered too (the nudge target is "register").
-  if (!user) return withMeter(request, locale, intlResponse);
+  if (!isAllowedPath(bare)) return notFound();
 
-  const { data: profile, error: profileErr } = await supabase
-    .from('profiles')
-    .select('personas')
-    .eq('id', user.id)
-    .single();
-
-  // Fail open: if the DB query errors (e.g. schema not yet migrated on Live),
-  // let the request through rather than redirect-looping every signed-in user.
-  if (profileErr) return withMeter(request, locale, intlResponse);
-
-  const hasPersonas = Array.isArray(profile?.personas) && profile.personas.length > 0;
-
-  if (!hasPersonas) {
-    const welcomeUrl = request.nextUrl.clone();
-    welcomeUrl.pathname = `/${locale}/welcome`;
-    return NextResponse.redirect(welcomeUrl);
-  }
-
-  return withMeter(request, locale, intlResponse);
+  return intlMiddleware(request);
 }
 
 export const config = {
-  // Exclude API + auth + Next.js internals + Vercel + asset routes (anything with a dot)
-  // and the App Router metadata files generated by /icon, /apple-icon, /opengraph-image,
-  // /twitter-image, /manifest, /robots, /sitemap. These all live at root and must not be
-  // rewritten by next-intl, otherwise sharing previews + favicons break.
-  matcher: [
-    '/((?!api|auth|verify|_next|_vercel|icon|apple-icon|opengraph-image|twitter-image|manifest|robots|sitemap|.*\\..*).*)',
-  ],
+  // Everything except Next internals; probe paths with dots must reach the gate.
+  matcher: ['/((?!_next/static|_next/image|_vercel).*)'],
 };
