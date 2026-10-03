@@ -1,0 +1,13 @@
+{
+  "seed": "stakeholders-cleanliness",
+  "env": "test",
+  "git_sha": "0b5f238b252668bac596afbf5855379f52d0cacd",
+  "ran_at": "2026-05-07T05:45:46.783Z",
+  "parsed": 139,
+  "placeholder_dropped": 7,
+  "pii_rejected": 1,
+  "unresolved": 32,
+  "dead_urls": 64,
+  "inserted": 0,
+  "skipped_existing": 35
+}

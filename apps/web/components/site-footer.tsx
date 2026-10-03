@@ -1,0 +1,107 @@
+import Image from 'next/image';
+import { useTranslations } from 'next-intl';
+import { ExternalLink, Mail } from 'lucide-react';
+import { Link } from '@/i18n/routing';
+import { FOOTER_GROUPS, type FooterColumn, type FooterLink } from '@/lib/nav/registry';
+import { FooterJoinStrip } from './footer-join-strip';
+
+function FooterLinkRow({ item, t }: { item: FooterLink; t: (k: string) => string }) {
+  const className =
+    'text-sm text-[rgb(var(--muted-foreground))] hover:text-[rgb(var(--foreground))] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sevapremi-saffronRule';
+
+  if (item.kind === 'external') {
+    return (
+      <li>
+        <a
+          href={item.href}
+          target="_blank"
+          rel="noopener noreferrer"
+          className={`${className} inline-flex items-center gap-1`}
+        >
+          {t(`footer.links.${item.key}`)}
+          <ExternalLink className="h-3 w-3" aria-hidden="true" />
+        </a>
+      </li>
+    );
+  }
+
+  if (item.kind === 'mailto') {
+    return (
+      <li>
+        <a
+          href={`mailto:${item.address}`}
+          className={`${className} inline-flex items-center gap-1`}
+        >
+          <Mail className="h-3 w-3" aria-hidden="true" />
+          {item.address}
+        </a>
+      </li>
+    );
+  }
+
+  return (
+    <li>
+      <Link href={item.href} className={className}>
+        {t(`footer.links.${item.key}`)}
+      </Link>
+    </li>
+  );
+}
+
+function FooterColumnView({ column, t }: { column: FooterColumn; t: (k: string) => string }) {
+  return (
+    <div>
+      <p className="mb-3 text-xs font-semibold uppercase tracking-widest text-[rgb(var(--foreground))]">
+        {t(column.titleKey)}
+      </p>
+      <ul className="space-y-2">
+        {column.links.map((item) => (
+          <FooterLinkRow key={item.kind === 'mailto' ? item.address : item.key} item={item} t={t} />
+        ))}
+      </ul>
+    </div>
+  );
+}
+
+export function SiteFooter() {
+  const t = useTranslations();
+  const year = new Date().getFullYear();
+
+  return (
+    <footer
+      className="border-saffron-300 mt-16 border-t-2 bg-[rgb(var(--background))]"
+      role="contentinfo"
+    >
+      <FooterJoinStrip />
+      <div className="mx-auto max-w-6xl px-6 py-12">
+        <div className="mb-10 flex flex-col items-start gap-3 border-b border-[rgb(var(--border))] pb-8">
+          <Image
+            src="/brand/sevapremi-logo.png"
+            alt="SevaPremi"
+            width={400}
+            height={100}
+            className="h-9 w-auto"
+          />
+          <p className="font-display text-lg font-bold text-[rgb(var(--foreground))] sm:text-xl">
+            {t('footer.title')}
+          </p>
+          <p className="max-w-xl text-sm leading-relaxed text-[rgb(var(--muted-foreground))]">
+            {t('footer.description')}
+          </p>
+        </div>
+        <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-5">
+          {FOOTER_GROUPS.map((column) => (
+            <FooterColumnView key={column.id} column={column} t={t} />
+          ))}
+        </div>
+      </div>
+
+      <div className="border-t border-[rgb(var(--border))]">
+        <div className="mx-auto flex max-w-6xl flex-col gap-3 px-6 py-5 sm:flex-row sm:items-center sm:justify-between">
+          <p className="text-xs text-[rgb(var(--muted-foreground))]">© {year} SevaPremi</p>
+          <p className="text-xs text-[rgb(var(--muted-foreground))]">{t('footer.openSource')}</p>
+        </div>
+      </div>
+    </footer>
+  );
+}

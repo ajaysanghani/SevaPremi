@@ -1,0 +1,26 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`kids-zero-mobile-phone content > keeps the role → CTA label map stable 1`] = `
+{
+  "community_leader": {
+    "primary": "Host a workshop in my village",
+    "sticky": "Host it in my village",
+  },
+  "ngo": {
+    "primary": "Partner on the pilot",
+    "sticky": "Partner on the pilot",
+  },
+  "parent": {
+    "primary": "Join the co-creation workshop",
+    "sticky": "Join the workshop",
+  },
+  "teacher": {
+    "primary": "Bring the workshop to my school",
+    "sticky": "Bring it to my school",
+  },
+  "youth_mentor": {
+    "primary": "Run a session with my youth group",
+    "sticky": "Run a youth session",
+  },
+}
+`;

@@ -1,0 +1,50 @@
+name: Schema parity
+
+# Checks that every column present in the Test DB also exists in Live.
+# Fails loudly (GitHub sends an email) when Live is behind Test — i.e.
+# when a migration was merged but the Live deploy was never run.
+#
+# Required secrets (already defined for db-deploy.yml):
+#   SUPABASE_TEST_DB_URL   — postgres:// URL for Test
+#   SUPABASE_LIVE_DB_URL   — postgres:// URL for Live
+
+on:
+  # Weekly backstop (Mon 02:00 UTC). The real-time check is the workflow_run
+  # trigger below (fires after every DB deploy), so a daily schedule just
+  # burns Actions minutes — weekly is enough to catch a forgotten Live deploy.
+  schedule:
+    - cron: '0 2 * * 1'
+
+  # Run automatically after a successful DB deploy (the immediate drift check).
+  workflow_run:
+    workflows: ['DB deploy']
+    types: [completed]
+
+  # Always available manually.
+  workflow_dispatch:
+
+jobs:
+  check:
+    # For workflow_run, only proceed if the triggering workflow succeeded.
+    if: >
+      github.event_name != 'workflow_run' ||
+      github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: pnpm/action-setup@v6
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Check schema parity (Test vs Live)
+        env:
+          SUPABASE_TEST_DB_URL: ${{ secrets.SUPABASE_TEST_DB_URL }}
+          SUPABASE_LIVE_DB_URL: ${{ secrets.SUPABASE_LIVE_DB_URL }}
+        run: pnpm --filter @sevapremi/db db:diff

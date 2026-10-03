@@ -1,0 +1,151 @@
+name: Guardrails
+
+# The SevaPremi self-policing pipeline.
+# Catches type errors, lint, tests, schema drift, hardcoded English,
+# missing HelpAnchor, missing personas, missing loading/error.tsx,
+# banned SDK imports, fresh secrets.
+#
+# Heavy + low-signal-per-PR checks (pnpm audit, Semgrep) run on a
+# weekly schedule in .github/workflows/weekly-audit.yml instead of
+# blocking every PR.
+#
+# Local equivalent of the baseline job: `pnpm verify`.
+
+# pull_request only: main receives nothing but squash merges of already-green PRs,
+# so re-running the identical checks on the main push doubled Actions time per merge.
+# workflow_dispatch remains as the escape hatch for rare direct pushes.
+on:
+  pull_request:
+  workflow_dispatch:
+
+# Cancel older in-flight runs on the same ref when a new push lands.
+# Saves minutes when iterating quickly on a single PR.
+concurrency:
+  group: guardrails-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  # -------------------------------------------------------------------------
+  # 1. Baseline — typecheck + lint + test + format
+  #    Mirrors `pnpm verify` locally. One runner, one install.
+  #    Skips install + verify on docs-only / image-only PRs.
+  # -------------------------------------------------------------------------
+  baseline:
+    name: Baseline (type · lint · test · format)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      - name: Detect docs-only change
+        id: detect
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            base="$BASE_SHA"
+          else
+            base="HEAD~1"
+          fi
+          changed=$(git diff --name-only "$base" HEAD || true)
+          echo "Changed files:"
+          echo "$changed"
+          non_docs=$(echo "$changed" | grep -vE '\.md$|^docs/|\.png$|\.jpe?g$|\.gif$|\.webp$|\.svg$|^LICENSE$|^CODEOWNERS$' || true)
+          if [ -n "$changed" ] && [ -z "$non_docs" ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "→ Docs/image-only change — skipping install + verify."
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+            echo "→ Code change — running full verify."
+          fi
+
+      - uses: pnpm/action-setup@v6
+        if: steps.detect.outputs.skip != 'true'
+
+      - uses: actions/setup-node@v5
+        if: steps.detect.outputs.skip != 'true'
+        with:
+          node-version: 24
+          cache: pnpm
+
+      - name: Install dependencies
+        if: steps.detect.outputs.skip != 'true'
+        run: pnpm install --frozen-lockfile
+
+      - name: Verify (format · lint · typecheck · test)
+        if: steps.detect.outputs.skip != 'true'
+        run: pnpm verify
+
+  # -------------------------------------------------------------------------
+  # 2. Policies — cheap shell-script checks consolidated onto one runner
+  #    Was previously 4 separate jobs (rls-coverage, banned-imports,
+  #    governance, docs-index). They all just run bash scripts on the
+  #    checkout, so collapsing saves ~75% of runner-minutes on this layer.
+  # -------------------------------------------------------------------------
+  policies:
+    name: Policies (RLS · banned imports · governance · docs index)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0 # governance check needs base-branch diff
+
+      - name: RLS coverage (every CREATE TABLE has RLS)
+        run: |
+          chmod +x .github/scripts/check-rls-coverage.sh
+          bash .github/scripts/check-rls-coverage.sh
+
+      - name: Grant coverage (DROP+CREATE must re-issue grants)
+        run: |
+          chmod +x .github/scripts/check-grant-coverage.sh
+          bash .github/scripts/check-grant-coverage.sh
+
+      - name: Banned imports (no LLM SDKs outside packages/ai)
+        run: |
+          chmod +x .github/scripts/check-banned-imports.sh
+          bash .github/scripts/check-banned-imports.sh
+
+      - name: Docs index covers all docs/ files
+        run: |
+          chmod +x .github/scripts/check-docs-index.sh
+          bash .github/scripts/check-docs-index.sh
+
+      - name: Governance (personas · loading/error · HelpAnchor · i18n)
+        run: |
+          chmod +x .github/scripts/check-governance.sh
+          BASE_SHA="${{ github.event.pull_request.base.sha || 'HEAD~1' }}" \
+            bash .github/scripts/check-governance.sh
+
+  # NOTE: schema-parity (Test vs repo) is intentionally NOT a Guardrails job —
+  # it's redundant here (Guardrails ignores migration paths) and duplicates the
+  # scheduled schema-parity.yml + db-deploy's classify step. Saves a runner +
+  # an install on every push.
+
+  # -------------------------------------------------------------------------
+  # 3. Secrets scan — gitleaks on every PR (fast, fresh-secret detection)
+  #    pnpm audit + Semgrep moved to weekly-audit.yml — they're slow and
+  #    rarely actionable per-PR.
+  # -------------------------------------------------------------------------
+  secrets-scan:
+    name: Secrets scan (gitleaks)
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: read
+      security-events: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      - name: Gitleaks — scan for secrets
+        uses: gitleaks/gitleaks-action@v3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITLEAKS_LICENSE: ${{ secrets.GITLEAKS_LICENSE }}
+          # Don't upload the SARIF report as an Actions artifact: the upload
+          # fails hard when the account's artifact-storage quota is full, even
+          # though the scan itself passed. The scan still blocks real secrets
+          # via --exit-code=2; we only skip persisting the report file.
+          GITLEAKS_ENABLE_UPLOAD_ARTIFACT: false

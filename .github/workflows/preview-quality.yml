@@ -1,0 +1,95 @@
+name: Preview quality (manual)
+
+# Playwright smoke + axe a11y + Lighthouse LCP (India 4G profile).
+#
+# Manual-only. Run before significant releases:
+#   Actions -> Preview quality (manual) -> Run workflow -> paste a URL.
+# Defaults to production; pass a VPS staging URL to test a deploy before
+# the Cloudflare DNS cutover.
+
+on:
+  workflow_dispatch:
+    inputs:
+      target_url:
+        description: 'URL to test'
+        required: true
+        default: 'https://sevapremi.com'
+        type: string
+
+concurrency:
+  group: preview-quality-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  TARGET_URL: ${{ github.event.inputs.target_url }}
+
+jobs:
+  # -------------------------------------------------------------------------
+  # Job 1 — Playwright smoke + axe a11y
+  # -------------------------------------------------------------------------
+  playwright:
+    name: Smoke - a11y
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: pnpm/action-setup@v6
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Install Playwright browsers
+        run: pnpm exec playwright install --with-deps chromium
+
+      - name: Playwright smoke + axe
+        run: pnpm exec playwright test tests/e2e/
+        env:
+          BASE_URL: ${{ env.TARGET_URL }}
+
+      - name: Upload Playwright report
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: playwright-report-${{ github.sha }}
+          path: playwright-report/
+          retention-days: 14
+
+      - name: Upload screenshots (visual diff reference)
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: screenshots-${{ github.sha }}
+          path: test-results/
+          retention-days: 14
+
+  # -------------------------------------------------------------------------
+  # Job 2 — Lighthouse LCP < 2.5s on India 4G profile
+  # Only runs if Playwright passed — avoids wasting 10 min on a broken build.
+  # -------------------------------------------------------------------------
+  lighthouse:
+    name: Lighthouse
+    runs-on: ubuntu-latest
+    needs: playwright
+
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Lighthouse CI
+        uses: treosh/lighthouse-ci-action@v12
+        with:
+          urls: |
+            ${{ env.TARGET_URL }}/en
+            ${{ env.TARGET_URL }}/en/problems
+            ${{ env.TARGET_URL }}/en/help
+            ${{ env.TARGET_URL }}/en/crisis/mental-health-helplines-india
+          configPath: .lighthouserc.js
+          uploadArtifacts: true
+          temporaryPublicStorage: true
+        env:
+          LHCI_GITHUB_APP_TOKEN: ${{ secrets.LHCI_GITHUB_APP_TOKEN }}

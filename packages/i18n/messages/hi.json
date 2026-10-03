@@ -1,0 +1,2895 @@
+{
+  "stakeholderSection": {
+    "title": "हितधारक",
+    "add": "+ हितधारक जोड़ें",
+    "cancel": "रद्द करें",
+    "signInToAdd": "जोड़ने के लिए साइन इन करें",
+    "empty": "अभी तक कोई हितधारक नहीं जोड़ा गया।",
+    "verified": "सत्यापित",
+    "notify": "सूचित करें",
+    "notified": "सूचित किया गया",
+    "notifiedOn": "{date} को सूचित किया गया",
+    "recordNotification": "सूचना दर्ज करें",
+    "remove": "हटाएँ",
+    "searchTitle": "हितधारक खोजें",
+    "searchPlaceholder": "नाम लिखें…",
+    "noMatches": "कोई मिलान नहीं।",
+    "createNew": "नया हितधारक बनाएँ",
+    "link": "लिंक करें",
+    "linking": "लिंक हो रहा है…",
+    "notificationRecorded": "सूचना दर्ज की गई। डिलीवरी पाइपलाइन P2 में आएगी।",
+    "relevance": {
+      "owner": "स्वामी",
+      "notified": "सूचित",
+      "follower": "अनुसरण कर रहे"
+    },
+    "relevanceOption": {
+      "owner": "स्वामी (जवाबदेह)",
+      "notified": "सूचित (जानकारी हेतु)",
+      "follower": "अनुसरण कर रहे"
+    },
+    "role": {
+      "govt_body": "सरकारी",
+      "ngo": "एनजीओ",
+      "rwa": "आरडब्ल्यूए",
+      "individual": "व्यक्ति",
+      "media": "मीडिया",
+      "corporate": "कॉर्पोरेट",
+      "school": "स्कूल",
+      "other": "अन्य"
+    }
+  },
+  "common": {
+    "comingSoon": "जल्द आ रहा है",
+    "locationBar": {
+      "label": "आपकी लोकेशन",
+      "none": "इस पेज को स्कोप करने के लिए लोकेशन चुनें"
+    }
+  },
+  "comingSoon": {
+    "ideaNew": {
+      "title": "एक विचार त्वरित जोड़ें",
+      "body": "किसी समस्या पर शुरुआती विचार साझा करने के लिए एक-टैप सुविधा — टेम्पलेट की ज़रूरत नहीं। फिलहाल यह हर समस्या पेज पर मौजूद है; यह शॉर्टकट P2.5 में आएगा। ईमेल छोड़िए, हम बताएँगे।"
+    },
+    "templateNew": {
+      "title": "Solution Blueprint लिखें",
+      "body": "Solution Blueprints विशेषज्ञ-समीक्षित कार्य-योजनाएँ हैं जो एक स्थान से दूसरे स्थान पर ले जाई जा सकती हैं। लेखन सुविधा P2.5 में आएगी — तब तक एक Inspiration साझा करें या समस्या खोलें।"
+    },
+    "polls": {
+      "title": "आपकी लोकैलिटी में खुले पोल",
+      "body": "हल्के समुदाय-पोल — एक उपयोगकर्ता एक वोट, क्लस्टर-स्तर पर। P4.5 में आएगा। पहले किस पर पोल चाहेंगे, बताएँ।"
+    },
+    "eventNew": {
+      "title": "एक सेवा मिलन आयोजित करें",
+      "body": "मेज़बान जल्द ही अपने सेवा मिलन प्रकाशित कर पाएँगे — पॉटलक, अध्ययन मंडल, सफ़ाई अभियान, कुछ भी जो पड़ोसियों को साथ लाए। वेटलिस्ट से जुड़ें और हम आपको सूचित करेंगे।"
+    },
+    "learnAndGrow": {
+      "title": "सीखें और बढ़ें",
+      "body": "सेवा मिलन से निकलने वाली नागरिक सीख — क्यूरेटेड ट्यूटोरियल, कौशल साझा करने के सत्र, और उन पड़ोसियों के मेंटर-नेतृत्व वाले मॉड्यूल जो पहले से काम कर चुके हैं। खुलने पर हम आपको सूचित करेंगे।",
+      "seoTitle": "सीखें और बढ़ें — जल्द आ रहा है · SevaPremi",
+      "seoDescription": "SevaPremi द्वारा प्रस्तुत किए जाने वाले 10 आजीवन-सीख ट्रैक का पूर्वावलोकन: स्वास्थ्य, स्थिरता, प्रकृति, टिकाऊ जीवन, खेती, शिक्षा, समुदाय, आजीविका, सद्भाव-तकनीक और कला।",
+      "roadmapTeaser": "{categories} संपादकीय श्रेणियों में {count} ट्रैक — आगे क्या आ रहा है, इसका नक्शा।",
+      "tracksPlanned": "{count, plural, one {# ट्रैक नियोजित} other {# ट्रैक नियोजित}}",
+      "waitlistHeading": "बताइए हमें पहले क्या बनाना चाहिए",
+      "waitlistBody": "अपना ईमेल और वह श्रेणी साझा करें जिसकी आपको सबसे ज़्यादा परवाह है — हम वहीं से शुरू करेंगे जहाँ श्रोता पहले से तैयार हैं।",
+      "errorTitle": "हम सीख-नक्शा लोड नहीं कर सके",
+      "errorBody": "टैक्सोनॉमी प्रस्तुत करते समय कुछ गड़बड़ हुई। फिर से कोशिश करें, और यदि बार-बार विफल हो रही है तो हमें संपर्क करें।",
+      "errorRetry": "फिर से कोशिश करें"
+    },
+    "sevashop": {
+      "title": "Sahayog Bazaar",
+      "body": "इको-फ्रेंडली सामान, नैतिक विक्रेताओं और जागरूक उपभोग के लिए बाज़ार — हस्तनिर्मित, मरम्मत-योग्य, कम-कचरा। Sahayog Bazaar खुलने पर सबसे पहले शामिल होने के लिए वेटलिस्ट से जुड़ें।",
+      "seoTitle": "Sahayog Bazaar — जल्द आ रहा है · SevaPremi",
+      "seoDescription": "Sahayog Bazaar की झलक — छोटे भारतीय निर्माताओं के इको-फ्रेंडली सामान, मरम्मत सेवाएँ, रिफिल स्वैप और सामुदायिक बाज़ार। वेटलिस्ट से जुड़ें।",
+      "roadmapTeaser": "{categories} श्रेणियों में {count} नमूना उत्पाद — आने वाले की एक झलक।",
+      "samplesEyebrow": "नमूना उत्पाद",
+      "samplesHeading": "Sahayog Bazaar पर क्या मिलेगा",
+      "samplesIntro": "उन निर्माताओं और सेवाओं की मिसाल सूचियाँ जिन्हें हम पहले जोड़ रहे हैं — हस्तनिर्मित, मरम्मत-योग्य, स्थानीय जड़ों वाले, प्लास्टिक-कम। असली सूचियाँ विक्रेताओं के जुड़ने के साथ खुलेंगी।",
+      "soonBadge": "जल्द आ रहा है",
+      "waitlistHeading": "बताइए पहले क्या चाहिए",
+      "waitlistBody": "अपना ईमेल और वह श्रेणी भेजें जिससे आप पहले दिन ख़रीदेंगे — हम वे विक्रेता पहले जोड़ेंगे।",
+      "errorTitle": "हम बाज़ार झलक लोड नहीं कर पाए",
+      "errorBody": "नमूना सूचियाँ रेंडर करते वक़्त कुछ ग़लत हुआ। फिर कोशिश करें, और अगर फिर भी न चले तो हमें बताइए।",
+      "errorRetry": "फिर कोशिश करें"
+    },
+    "swaVikas": {
+      "title": "Samaj Vikas",
+      "body": "देशभर के लर्निंग पार्टनरों से जीवन-कौशल कार्यक्रम — पोषण, पैरेंटिंग, मानसिक स्वास्थ्य, टिकाऊ जीवन, नागरिक नेतृत्व और पैसे का प्रबंधन। मुफ़्त, परखे हुए पार्टनरों के साथ।",
+      "seoTitle": "Samaj Vikas — जल्द आ रहा है · SevaPremi",
+      "seoDescription": "Samaj Vikas की झलक — स्वस्थ भोजन, बच्चों की शिक्षा, पैरेंटिंग, मानसिक स्वास्थ्य, टिकाऊ जीवन, नागरिक नेतृत्व और पैसे पर पार्टनर संस्थाओं के जीवन-कौशल कार्यक्रम।",
+      "roadmapTeaser": "{categories} श्रेणियों में {count} नमूना कार्यक्रम — शेल्फ़ की एक झलक।",
+      "byPartner": "{partner} के साथ",
+      "soonBadge": "जल्द आ रहा है",
+      "programsPlanned": "{count, plural, one {# कार्यक्रम नियोजित} other {# कार्यक्रम नियोजित}}",
+      "waitlistHeading": "पहले कौन-सा कार्यक्रम आप जुड़ना चाहेंगे?",
+      "waitlistBody": "अपना ईमेल और सबसे ज़रूरी श्रेणी भेजिए — हम वे कार्यक्रम पहले शुरू करेंगे जहाँ शिक्षार्थी इंतज़ार में हैं।",
+      "errorTitle": "हम Samaj Vikas कैटलॉग लोड नहीं कर पाए",
+      "errorBody": "नमूना कार्यक्रम रेंडर करते वक़्त कुछ ग़लत हुआ। फिर कोशिश करें, और अगर फिर भी न चले तो हमें बताइए।",
+      "errorRetry": "फिर कोशिश करें"
+    },
+    "sevaYatra": {
+      "title": "SevaYatra",
+      "body": "नागरिक यात्राएँ — स्वयंसेवी यात्रा, ग्रामीण अनुभव, फेलोशिप कार्यक्रम, युवा शिविर और प्रकृति विश्राम — जहाँ यात्रा ही सीख है। पहली यात्राएँ खुलने पर हम आपको सूचित करेंगे।",
+      "seoTitle": "SevaYatra — जल्द आ रहा है · SevaPremi",
+      "seoDescription": "SevaYatra की 8 श्रेणियों का पूर्वावलोकन — स्वयंसेवी यात्रा, ग्रामीण अनुभव, फेलोशिप, सीख-यात्राएँ, इम्पैक्ट पर्यटन, सामुदायिक प्रवास, युवा शिविर और प्रकृति विश्राम।",
+      "roadmapTeaser": "{categories} श्रेणियों में {count} यात्राएँ — आगे क्या आ रहा है, इसका नक्शा।",
+      "yatrasPlanned": "{count, plural, one {# यात्रा नियोजित} other {# यात्राएँ नियोजित}}",
+      "waitlistHeading": "बताइए हमें पहले कहाँ ले जाएँ",
+      "waitlistBody": "अपना ईमेल और वह श्रेणी साझा करें जो आपको पुकारती है — हम वहीं से शुरू करेंगे जहाँ यात्री पहले से तैयार हैं।",
+      "errorTitle": "हम यात्रा-नक्शा लोड नहीं कर सके",
+      "errorBody": "टैक्सोनॉमी प्रस्तुत करते समय कुछ गड़बड़ हुई। फिर से कोशिश करें, और यदि बार-बार विफल हो रही है तो हमें संपर्क करें।",
+      "errorRetry": "फिर से कोशिश करें"
+    },
+    "amplifyQueue": {
+      "title": "Amplify कतार",
+      "body": "सार्वजनिक चेहरों, मीडिया घरानों और सत्यापित पत्रकारों के लिए कार्य-सतह — उच्च-प्राथमिकता समस्याओं को अपनी पहुँच में बढ़ाने हेतु। Authority Badges P3.0 में आएँगे।"
+    },
+    "impact": {
+      "title": "प्रभाव डैशबोर्ड",
+      "body": "हर Action Circle की लाइव प्रगति, वचनबद्ध धनराशि, मील के पत्थर और प्रकाशित परिणाम। P3.0 में Mission Circles के साथ आएगा।"
+    },
+    "myContributions": {
+      "title": "आपका योगदान",
+      "body": "जो भी आपने लिखा, जॉइन किया, सत्यापित किया, समर्थन दिया या फ़ंड किया — एक टाइमलाइन में। P3.0 में पर्सोना-होम के साथ।"
+    },
+    "schemes": {
+      "title": "सरकार और योजना सूची",
+      "body": "केंद्रीय, राज्य और स्थानीय सरकारी योजनाओं की खोज-योग्य निर्देशिका — पात्रता, आवेदन लिंक और लोकैलिटी ओवरले के साथ। संपादकीय-संपादित। P4.0 में।"
+    },
+    "validateQueue": {
+      "title": "Validate कतार",
+      "body": "विशेषज्ञ कार्य-सतह — डोमेन सत्यापन की प्रतीक्षा में समस्याएँ और Solution Blueprints। केवल सत्यापित डोमेन-बैज वाले उपयोगकर्ताओं को दिखती है। Authority Badges P3.0 में।"
+    }
+  },
+  "nav": {
+    "problems": "समस्याएँ",
+    "localities": "स्थान",
+    "stakeholders": "हितधारक",
+    "solutions": "समाधान",
+    "missions": "मिशन",
+    "help": "सहायता केंद्र",
+    "home": "होम",
+    "soon": "जल्द",
+    "adminSection": "सत्यापनकर्ता और संपादक",
+    "top": {
+      "problems": "समस्याएँ",
+      "solvers": "सॉल्वर्स",
+      "solutions": "समाधान",
+      "members": "सदस्य",
+      "actionCircles": "क्रिया",
+      "missions": "मिशन",
+      "stories": "कहानियाँ",
+      "crisis": "संकट"
+    },
+    "tab": {
+      "home": "होम",
+      "search": "खोज",
+      "new": "नया",
+      "settings": "सेटिंग्स",
+      "profile": "प्रोफ़ाइल"
+    },
+    "settings": {
+      "title": "सेटिंग्स",
+      "language": "भाषा",
+      "locality": "आपकी लोकलिटी",
+      "theme": "दिखावट",
+      "themeLight": "लाइट",
+      "themeDark": "डार्क",
+      "themeSystem": "सिस्टम",
+      "signedOutHint": "सूचनाएँ, सेव की गई समस्याएँ और अपने योगदान अनलॉक करने के लिए साइन इन करें।"
+    },
+    "profile": {
+      "title": "प्रोफ़ाइल",
+      "signOut": "साइन आउट",
+      "dashboard": "डैशबोर्ड",
+      "editorialInbox": "संपादकीय इनबॉक्स",
+      "signedOutLead": "SevaPremi समुदाय में शामिल हों",
+      "signedOutBody": "अपनी लोकलिटी में समस्याएँ रिपोर्ट करें, मिशनों का समर्थन करें और चेंजलीडर्स का साथ दें।",
+      "continueBrowsing": "ब्राउज़िंग जारी रखें"
+    },
+    "search": {
+      "placeholder": "समस्याएँ, लोकलिटी, मिशन खोजें…",
+      "close": "खोज बंद करें",
+      "submit": "खोजें"
+    },
+    "bucket": {
+      "discover": "खोजें",
+      "coCreate": "मिलकर बनाएँ",
+      "act": "कार्य करें",
+      "track": "ट्रैक करें",
+      "connect": "जुड़ें",
+      "learn": "सीखें"
+    },
+    "entry": {
+      "issuesNearYou": "आपके आसपास की समस्याएँ",
+      "problemCategories": "समस्या श्रेणियाँ",
+      "tags": "टैग",
+      "stories": "कहानियाँ",
+      "inspirations": "प्रेरणाएँ",
+      "crisis": "आपात अलर्ट",
+      "addIdea": "एक विचार जोड़ें",
+      "authorTemplate": "Solution Blueprint लिखें",
+      "pollsOpen": "खुले पोल",
+      "volunteerJoin": "वालंटियर बनें",
+      "becomeASaathi": "साथी बनें",
+      "rsvpEvents": "कार्यक्रमों के लिए RSVP",
+      "pledgeFunding": "फ़ंडिंग का वचन",
+      "amplifyQueue": "Amplify कतार",
+      "actionCircles": "Action Circles",
+      "impactDashboard": "प्रभाव डैशबोर्ड",
+      "yourContributions": "आपका योगदान",
+      "stakeholders": "हितधारक",
+      "badgeHolders": "विषय विशेषज्ञ",
+      "organizations": "संगठन",
+      "media": "मीडिया",
+      "serviceProviders": "सेवा प्रदाता",
+      "localSaathi": "Local Saathi",
+      "toolkits": "टूलकिट और गाइड",
+      "glossary": "शब्दावली अ-ज्ञ",
+      "schemes": "सरकारी योजनाएँ",
+      "whatsNew": "नया क्या है",
+      "trending": "ट्रेंडिंग",
+      "about": "SevaPremi के बारे में",
+      "whyJoinSevapremi": "SevaPremi क्यों जॉइन करें",
+      "featureRequests": "फ़ीचर अनुरोध",
+      "validateQueue": "Validate कतार",
+      "editorialInbox": "संपादकीय इनबॉक्स"
+    }
+  },
+  "help": {
+    "title": "सहायता केंद्र",
+    "description": "SevaPremi पर हर पर्सोना के लिए गाइड, शब्दावली और कैसे-करें।",
+    "metaDescription": "Understand how SevaPremi works, learn the platform vocabulary, and find the best first step for your role.",
+    "glossary": "शब्दावली A–Z",
+    "featureRequests": "फीचर अनुरोध",
+    "readMore": "पूरा लेख पढ़ें",
+    "relatedTerms": "संबंधित शब्द",
+    "backToHelp": "सहायता केंद्र",
+    "openHelp": "सहायता खोलें",
+    "notFound": "लेख नहीं मिला।",
+    "requestFeature": "फीचर का अनुरोध करें",
+    "hero": {
+      "eyebrow": "Help Centre",
+      "title": "Understand SevaPremi before you take action.",
+      "body": "SevaPremi is a problem-resolution system for civic work. Problems create visibility, personas shape the next action, trust signals set priority, and missions turn reusable plans into measurable outcomes.",
+      "browseGlossary": "Browse glossary",
+      "browseProblems": "Browse problems",
+      "flowEyebrow": "North-star flow",
+      "flowTitle": "Problem to story, with trust at every step.",
+      "flowSteps": {
+        "problem": "Problem",
+        "idea": "Idea",
+        "template": "Template",
+        "mission": "Mission",
+        "impact": "Impact",
+        "story": "Story"
+      }
+    },
+    "startPoints": {
+      "understand": {
+        "title": "Understand the platform",
+        "body": "Start with the north-star flow, then open the glossary when a term feels unfamiliar.",
+        "cta": "Open glossary"
+      },
+      "nearby": {
+        "title": "Find what is near you",
+        "body": "Localities shape what you see first: nearby Problems, relevant Stakeholders, and future missions.",
+        "cta": "Explore localities"
+      },
+      "action": {
+        "title": "Move from concern to action",
+        "body": "Use reactions for signal, Ideas for possible fixes, and templates or missions when the work is ready.",
+        "cta": "Read about Problems"
+      }
+    },
+    "flow": {
+      "title": "How work moves through SevaPremi",
+      "body": "Users can enter from many places, but the core path stays simple: make the problem visible, shape possible solutions, organise trusted action, then publish what changed.",
+      "learnMore": "Learn where it fits",
+      "stateLive": "Live now",
+      "stateComingSoon": "Coming soon",
+      "steps": {
+        "problem": {
+          "term": "Problem",
+          "body": "A public record of what needs to be fixed, grounded in a Locality and community signals."
+        },
+        "idea": {
+          "term": "Idea",
+          "body": "Early suggestions that keep the solution space open before a reusable plan exists."
+        },
+        "solution": {
+          "term": "Solution Blueprint",
+          "body": "A reviewed action plan that can be reused across similar Localities."
+        },
+        "mission": {
+          "term": "Mission Circle",
+          "body": "A small leadership group that turns a verified plan into real execution."
+        },
+        "stakeholders": {
+          "term": "Stakeholders",
+          "body": "The people or institutions who can approve, fund, execute, verify, or unblock the work."
+        },
+        "impact": {
+          "term": "Impact Story",
+          "body": "Success, failure, or interim learning captured so the next locality starts smarter."
+        }
+      }
+    },
+    "personas": {
+      "sectionTitle": "Use SevaPremi by your role",
+      "sectionBody": "A single person can hold more than one persona. Pick the card that matches what you want to do today, then follow the first action.",
+      "openSurface": "अपनी गाइड पढ़ें",
+      "items": {
+        "citizen": {
+          "label": "Concerned Citizen",
+          "first": "Report or verify a Problem near you.",
+          "sees": "Problems, Localities, reactions, and safety flags."
+        },
+        "activist": {
+          "label": "Activist / Volunteer",
+          "first": "Find a mission or subproject that needs hands-on help.",
+          "sees": "Mission Circles, Subprojects, events, and updates."
+        },
+        "connector": {
+          "label": "Connector / Mobiliser",
+          "first": "Share the right Problem with residents, groups, and local networks.",
+          "sees": "Share links, Localities, Stakeholders, and outreach needs."
+        },
+        "changeleader": {
+          "label": "Changeleader",
+          "first": "Study a Solution Blueprint and form a Mission Circle.",
+          "sees": "Templates, Stakeholders, milestones, and mission progress."
+        },
+        "expert": {
+          "label": "Domain Expert",
+          "first": "Verify methods, review templates, and add expert evidence.",
+          "sees": "Categories, authority signals, templates, and endorsement queues."
+        },
+        "stakeholderRep": {
+          "label": "Stakeholder Representative",
+          "first": "Claim your organisation context and respond to tagged Problems.",
+          "sees": "Stakeholder pages, invites, evidence, and institutional commitments."
+        },
+        "donor": {
+          "label": "Donor / Funder / CSR Head",
+          "first": "Shortlist credible missions and fund directly through the NGO.",
+          "sees": "Verified missions, impact metrics, and donation referrals."
+        },
+        "inspirationCurator": {
+          "label": "Inspiration Curator",
+          "first": "Share proven examples that can become Ideas or templates.",
+          "sees": "Inspirations, stories, templates, and replication paths."
+        },
+        "researcher": {
+          "label": "Researcher / Journalist",
+          "first": "Follow patterns across Localities, Categories, and outcomes.",
+          "sees": "Saved cases, view signals, retrospectives, and story leads."
+        },
+        "beneficiary": {
+          "label": "Beneficiary",
+          "first": "Find Problems and missions that affect people like you.",
+          "sees": "Nearby Problems, support events, mission updates, and outcomes."
+        },
+        "sevapremi": {
+          "label": "सेवाप्रेमी",
+          "first": "अपने आस-पास की समस्याएँ देखें, प्रतिक्रिया दें और सत्यापित करें।",
+          "sees": "समस्याएँ, क्षेत्र, प्रतिक्रियाएँ और सुरक्षा फ़्लैग।"
+        },
+        "leader": {
+          "label": "लीडर",
+          "first": "किसी मिशन या एक्शन सर्कल का नेतृत्व करें।",
+          "sees": "मिशन, एक्शन सर्कल और समाधान टेम्पलेट।"
+        },
+        "influencer": {
+          "label": "इन्फ़्लुएंसर",
+          "first": "किसी सत्यापित समस्या या मिशन को बढ़ावा दें।",
+          "sees": "ट्रेंडिंग समस्याएँ, मिशन और कहानियाँ।"
+        },
+        "innovator": {
+          "label": "इनोवेटर",
+          "first": "कोई विचार या पुन: प्रयोज्य समाधान टेम्पलेट दें।",
+          "sees": "विचार, समाधान टेम्पलेट और खुली समस्याएँ।"
+        }
+      },
+      "tagLabels": {
+        "citizen": "Citizen",
+        "activist": "Activist",
+        "connector": "Connector",
+        "changeleader": "Changeleader",
+        "expert": "Expert",
+        "stakeholder": "Stakeholder",
+        "donor": "Donor",
+        "researcher": "Researcher",
+        "editorial": "Editorial"
+      }
+    },
+    "glossarySection": {
+      "title": "Glossary essentials",
+      "body": "The glossary sorts by term, not question title, and includes key platform terms even when the full article is still coming.",
+      "viewAll": "View all terms"
+    },
+    "glossaryPage": {
+      "metaTitle": "Glossary · SevaPremi Help",
+      "metaDescription": "All SevaPremi platform terms, A–Z.",
+      "title": "Glossary",
+      "body": "SevaPremi has its own vocabulary because the platform is built for problem resolution, not posting. Terms are sorted by the actual word, and coming-soon concepts are included so the full platform map is visible.",
+      "stageArticle": "Article",
+      "stageComingSoon": "Coming soon",
+      "readArticle": "Read article",
+      "empty": "No glossary terms available yet."
+    },
+    "featureRequestsPage": {
+      "metaTitle": "फीचर अनुरोध · SevaPremi सहायता",
+      "metaDescription": "SevaPremi प्लेटफ़ॉर्म को आकार देने के लिए विचारों पर वोट करें या फीचर अनुरोध सबमिट करें।",
+      "title": "फीचर अनुरोध",
+      "body": "प्लेटफ़ॉर्म को आकार दें। विचारों पर वोट करें, अनुरोध सबमिट करें, या जानें क्या आने वाला है।",
+      "submit": "अनुरोध सबमिट करें",
+      "filters": {
+        "all": "सभी",
+        "new": "नया",
+        "triaged": "समीक्षित",
+        "planned": "योजनाबद्ध",
+        "shipped": "जारी",
+        "declined": "अस्वीकृत"
+      },
+      "sort": {
+        "votes": "सर्वाधिक वोट",
+        "recent": "सबसे हाल का"
+      },
+      "status": {
+        "new": "नया",
+        "triaged": "समीक्षित",
+        "planned": "योजनाबद्ध",
+        "shipped": "जारी",
+        "declined": "अस्वीकृत"
+      },
+      "votes": "{count} वोट",
+      "empty": "इस फ़िल्टर से कोई अनुरोध नहीं मिला।",
+      "newPage": {
+        "metaTitle": "फीचर अनुरोध सबमिट करें · SevaPremi सहायता",
+        "title": "फीचर अनुरोध सबमिट करें",
+        "body": "बताएं आपको क्या चाहिए और क्यों। स्पष्ट अनुरोधों को प्राथमिकता मिलती है।",
+        "titleLabel": "शीर्षक",
+        "titlePlaceholder": "उदा. स्थान त्रिज्या से समस्याएँ फ़िल्टर करें",
+        "titleHint": "3–120 अक्षर",
+        "bodyLabel": "विवरण",
+        "bodyPlaceholder": "आज आप क्या नहीं कर पा रहे जो करना चाहते हैं? और किसे लाभ होगा?",
+        "bodyHint": "10–4000 अक्षर",
+        "submit": "अनुरोध सबमिट करें",
+        "cancel": "रद्द करें",
+        "successTitle": "अनुरोध सबमिट हो गया — धन्यवाद!",
+        "successBody": "हमारी टीम की समीक्षा के बाद यह बोर्ड पर दिखेगा।",
+        "backToBoard": "फीचर अनुरोधों पर वापस जाएं"
+      },
+      "detailPage": {
+        "backToBoard": "फीचर अनुरोध",
+        "vote": "वोट करें",
+        "voted": "वोट किया",
+        "commentsTitle": "टिप्पणियाँ",
+        "commentsComingSoon": "टिप्पणियाँ जल्द आ रही हैं।"
+      },
+      "errorBoard": {
+        "message": "फीचर अनुरोध लोड नहीं हो सके।",
+        "retry": "पुनः प्रयास करें",
+        "backToHelp": "सहायता पर वापस जाएं"
+      },
+      "errorDetail": {
+        "message": "यह फीचर अनुरोध लोड नहीं हो सका।",
+        "retry": "पुनः प्रयास करें",
+        "backToBoard": "फीचर अनुरोधों पर वापस जाएं"
+      },
+      "errorNew": {
+        "message": "सबमिशन फ़ॉर्म लोड नहीं हो सका।",
+        "retry": "पुनः प्रयास करें",
+        "backToBoard": "फीचर अनुरोधों पर वापस जाएं"
+      }
+    },
+    "terms": {
+      "actionCircle": {
+        "label": "Action Circle",
+        "summary": "The execution group that forms around a mission, with people contributing time, skill, money, influence, or services."
+      },
+      "authorityBadge": {
+        "label": "Authority Badge",
+        "summary": "A verified credential that changes how much weight a user has when validating, endorsing, or amplifying civic work."
+      },
+      "beneficiary": {
+        "label": "Beneficiary",
+        "summary": "The person or community directly affected by a Problem or helped by a mission outcome."
+      },
+      "category": {
+        "label": "Category",
+        "summary": "The structured civic domain that routes a Problem to the right people and reports."
+      },
+      "changeleader": {
+        "label": "Changeleader",
+        "summary": "A person who takes responsibility for leading a Mission Circle from a verified plan into real execution."
+      },
+      "ctaEngine": {
+        "label": "CTA Engine",
+        "summary": "The rules that decide which next action each persona should see on a Problem, mission, template, or inspiration."
+      },
+      "domainExpert": {
+        "label": "Domain Expert",
+        "summary": "A credentialed contributor who can verify evidence, review methods, and author stronger Solution Blueprints."
+      },
+      "donationReferral": {
+        "label": "Donation Referral",
+        "summary": "A non-custody donation record: money flows directly from donor to NGO, while SevaPremi tracks the referral."
+      },
+      "editorial": {
+        "label": "Editorial",
+        "summary": "The human trust and quality function for review, verification, moderation, and help content upkeep."
+      },
+      "endorse": {
+        "label": "Endorse",
+        "summary": "A heavier, evidence-bearing trust action such as validate, verify-local, amplify, or fund-committed."
+      },
+      "failureStory": {
+        "label": "Failure Story",
+        "summary": "A structured reflection that captures what blocked a mission so future communities can avoid the same trap."
+      },
+      "flag": {
+        "label": "Flag",
+        "summary": "A private safety action that sends risky content for moderation."
+      },
+      "idea": {
+        "label": "Idea",
+        "summary": "An early suggestion for solving a Problem before it becomes a reusable plan."
+      },
+      "inspiration": {
+        "label": "Inspiration",
+        "summary": "A proven external example, story, video, or case that can inspire Ideas, templates, or missions on SevaPremi."
+      },
+      "like": {
+        "label": "Like",
+        "summary": "A lightweight public reaction that says an issue matters to you."
+      },
+      "locality": {
+        "label": "Locality",
+        "summary": "The place context that anchors Problems, Stakeholders, feeds, missions, and evidence."
+      },
+      "matchingEngine": {
+        "label": "Matching Engine",
+        "summary": "The personalised ranking system that matches people to Problems, missions, inspirations, and Localities."
+      },
+      "missionCircle": {
+        "label": "Mission Circle",
+        "summary": "A small leadership group, up to three Changeleaders, that anchors real execution to a Solution Blueprint."
+      },
+      "moderation": {
+        "label": "Moderation",
+        "summary": "The safety and quality process for flags, AI suggestions, disputed claims, and risky content."
+      },
+      "nonCustody": {
+        "label": "Non-custody",
+        "summary": "SevaPremi does not hold donated funds; donations go directly to the receiving NGO or partner."
+      },
+      "problem": {
+        "label": "Problem",
+        "summary": "A community-reported civic issue tracked from first signal through outcomes."
+      },
+      "save": {
+        "label": "Save",
+        "summary": "A private bookmark for returning to important records without making a public signal."
+      },
+      "share": {
+        "label": "Share",
+        "summary": "A way to help a Problem, mission, or article travel beyond the app with reach signals."
+      },
+      "solutionBlueprint": {
+        "label": "Solution Blueprint",
+        "summary": "A reviewed, reusable action plan for solving similar Problems across Localities."
+      },
+      "stakeholder": {
+        "label": "Stakeholder",
+        "summary": "An organisation or role with responsibility, authority, resources, or influence around a Problem."
+      },
+      "stakeholderRep": {
+        "label": "Stakeholder Representative",
+        "summary": "A person responding on behalf of an NGO, government body, panchayat, RWA, school, hospital, or institution."
+      },
+      "subproject": {
+        "label": "Subproject",
+        "summary": "A focused workstream inside a Mission Circle, such as research, funding, outreach, advocacy, or monitoring."
+      },
+      "successStory": {
+        "label": "Success Story",
+        "summary": "A public account of what changed, what evidence proves it, and how another Locality can learn from it."
+      },
+      "tag": {
+        "label": "Tag",
+        "summary": "A flexible keyword that captures details a broader Category may miss."
+      },
+      "trustEngine": {
+        "label": "Trust Engine",
+        "summary": "The scoring layer that combines reactions, verification, endorsements, authority, recency, and outcomes."
+      },
+      "verify": {
+        "label": "Verify",
+        "summary": "A public ground-truth signal that says you can confirm the Problem or claim."
+      },
+      "viewCount": {
+        "label": "View Count",
+        "summary": "A reach signal showing how often a public page has been opened."
+      }
+    }
+  },
+  "welcome": {
+    "meta": {
+      "title": "SevaPremi में आपका स्वागत है",
+      "description": "वह भूमिकाएँ चुनें जो मंच पर आपकी पहचान बनाती हैं।"
+    },
+    "stepOf": "चरण {current} / {total}",
+    "step1": {
+      "heading": "आप किस रूप में योगदान करना चाहते हैं?",
+      "body": "वे भूमिकाएँ चुनें जो आप पर सबसे अच्छी तरह लागू होती हैं। आप एक से अधिक चुन सकते हैं, और बाद में बदल सकते हैं।",
+      "minHint": "कम से कम एक चुनें",
+      "maxHint": "अधिकतम चार",
+      "next": "आगे बढ़ें"
+    },
+    "step2": {
+      "heading": "SevaPremi कैसे काम करती है — 60 सेकंड में",
+      "body": "समस्या से कहानी तक के रास्ते की एक झलक, ताकि आप जान सकें कि आपका अगला कदम कहाँ फिट होता है।",
+      "skip": "टूर छोड़ें",
+      "next": "आगे बढ़ें",
+      "slides": {
+        "problem": {
+          "title": "समस्याएँ दृश्यता बनाती हैं",
+          "body": "कोई भी नागरिक समस्या रिपोर्ट कर सकता है। सामुदायिक प्रतिक्रियाएँ — like, verify, save — दिखाती हैं कि आस-पास के लोगों के लिए क्या मायने रखता है।"
+        },
+        "idea": {
+          "title": "Ideas समाधान का रास्ता खुला रखती हैं",
+          "body": "कोई भी सुझाव दे सकता है। सर्वश्रेष्ठ Ideas Solution Blueprint में बदल जाती हैं।"
+        },
+        "template": {
+          "title": "Templates Ideas को योजनाओं में बदलते हैं",
+          "body": "विशेषज्ञ-सत्यापित Solution Blueprint कई क्षेत्रों में पुन: उपयोग होते हैं।"
+        },
+        "mission": {
+          "title": "Mission Circle क्रियान्वयन करती है",
+          "body": "तीन Changeleader तक एक Mission को एक सत्यापित Template से जोड़कर Stakeholders को आमंत्रित करते हैं।"
+        },
+        "story": {
+          "title": "Stories सीख को बढ़ाती हैं",
+          "body": "सफलता और विफलता की कहानियाँ Trust Score को प्रभावित करती हैं और अगले क्षेत्र को स्मार्ट शुरुआत देती हैं।"
+        }
+      }
+    },
+    "step3": {
+      "heading": "आप कहाँ से हैं?",
+      "body": "आपका क्षेत्र तय करता है कि आप पहले क्या देखते हैं — पास की समस्याएँ, प्रासंगिक Stakeholders और बनते मिशन।",
+      "back": "वापस",
+      "skip": "अभी छोड़ें",
+      "next": "आगे बढ़ें"
+    },
+    "step4": {
+      "heading": "आप तैयार हैं",
+      "body": "आपकी भूमिका और क्षेत्र सेव हो गए। पास की समस्याएँ खोजें, या Help Centre में अधिक जानें।",
+      "cta": "SevaPremi पर जाएँ",
+      "saving": "सेव हो रहा है…"
+    }
+  },
+  "charter": {
+    "cta": {
+      "join": "अभी जॉइन करें",
+      "whatsapp": "WhatsApp समुदाय जॉइन करें"
+    }
+  },
+  "footer": {
+    "tagline": "भारत का हाइपरलोकल समस्या-समाधान मंच।",
+    "openSource": "स्क्रॉल करना बंद करें, समाधान शुरू करें : सेवाप्रेमी बनें और रेफर करें।",
+    "title": "सेवाप्रेमी — भारत भर में मिलें, सीखें और स्थानीय समस्याएँ सुलझाएँ",
+    "description": "सेवाप्रेमी पूरे भारत में लोगों को स्थानीय रूप से मिलने, साथ सीखने, स्वयंसेवा करने और नागरिकों, एनजीओ, विशेषज्ञों, युवाओं तथा चेंजलीडर्स के साथ असल सामुदायिक चुनौतियाँ सुलझाने में मदद करता है।",
+    "col": {
+      "discover": "खोजें",
+      "takeAction": "कार्रवाई करें",
+      "about": "हमारे बारे में",
+      "help": "सहायता",
+      "legal": "क़ानूनी"
+    },
+    "links": {
+      "browseProblems": "समस्याएँ देखें",
+      "solutionBlueprints": "समाधान ब्लूप्रिंट",
+      "solvers": "सॉल्वर्स",
+      "browseLocalities": "स्थान खोजें",
+      "tags": "टैग",
+      "inspirations": "प्रेरणाएँ",
+      "trending": "ट्रेंडिंग",
+      "sevaMilan": "सेवा मिलन",
+      "swaVikas": "Samaj Vikas",
+      "sevashop": "सेवा शॉप",
+      "sevaYatra": "सेवा यात्रा",
+      "pledgeFunding": "फ़ंडिंग का वचन",
+      "whatsNew": "नया क्या है",
+      "crisis": "संकट (SOS)",
+      "cocreationHub": "CoCreation Hub शुरू करें",
+      "becomeSaathi": "साथी फ़ेलोशिप",
+      "whatsApp": "WhatsApp समुदाय जॉइन करें",
+      "localityDigest": "स्थान डाइजेस्ट",
+      "about": "सेवाप्रेमी के बारे में",
+      "charter": "सेवाप्रेमी चार्टर",
+      "whyJoin": "सेवाप्रेमी क्यों जॉइन करें",
+      "helpCentre": "Help Centre",
+      "glossary": "शब्दकोश A–Z",
+      "featureRequests": "फ़ीचर रिक्वेस्ट",
+      "contact": "संपर्क",
+      "privacy": "गोपनीयता",
+      "terms": "शर्तें"
+    }
+  },
+  "home": {
+    "eyebrow": "भारत का हाइपरलोकल समस्या-समाधान मंच",
+    "headline": {
+      "line1": "मिलकर भारत का भविष्य बनाएँ।",
+      "line2": "एक स्थान, एक समय में।"
+    },
+    "subheadline": "अपना क्षेत्र चुनें और जो मुद्दे आपको सबसे ज़रूरी लगते हैं वो चुनें। हम बताएँगे कहाँ आप वास्तव में मदद कर सकते/सकती हैं।",
+    "hero": {
+      "modeAria": "समस्याएँ खोजने का तरीक़ा चुनें",
+      "mode": {
+        "browse": "क्षेत्र से ब्राउज़ करें",
+        "search": "त्वरित खोज"
+      },
+      "whereLabel": "कहाँ?",
+      "whereHelper": "अपना क्षेत्र चुनें — आपकी स्थानीयता तय करती है आप पहले क्या देखेंगे/देखेंगी।",
+      "whatProblemLabel": "आपको कौन-सा मुद्दा सबसे ज़रूरी लगता है?",
+      "whatProblemPlaceholder": "एक श्रेणी चुनें…",
+      "browseCta": "मिलती-जुलती समस्याएँ देखें",
+      "reportCta": "समस्या दर्ज करें",
+      "secondary": {
+        "inspiration": "प्रेरणा साझा करें",
+        "saathi": "साथी बनें"
+      },
+      "dynamicCta": {
+        "none": "सभी समस्याएँ देखें",
+        "localityOnly": "{locality} में समस्याएँ देखें",
+        "categoryOnly": "{category} समस्याएँ देखें",
+        "both": "{locality} में {category} समस्याएँ देखें"
+      },
+      "problemCategories": {
+        "waste": "कचरा",
+        "water": "पानी",
+        "sanitation": "स्वच्छता",
+        "health": "स्वास्थ्य",
+        "education": "शिक्षा",
+        "public_safety": "सार्वजनिक सुरक्षा",
+        "transport": "परिवहन",
+        "energy": "ऊर्जा",
+        "housing": "आवास",
+        "livelihood": "आजीविका",
+        "environment": "पर्यावरण",
+        "women_safety": "महिला सुरक्षा",
+        "child_welfare": "बाल कल्याण",
+        "governance": "शासन",
+        "other": "अन्य"
+      }
+    },
+    "askBox": {
+      "label": "त्वरित खोज",
+      "placeholder": "जैसे — Bommanahalli स्कूल के पास कचरा",
+      "helper": "समस्या या जगह टाइप करें। आवाज़ इनपुट जल्द आ रहा है।",
+      "submit": "खोजें",
+      "submitting": "खोज रहे हैं…",
+      "mic": {
+        "aria": "आवाज़ इनपुट (जल्द आ रहा है)",
+        "tooltip": "आवाज़ इनपुट जल्द आ रहा है — अभी टाइप करें"
+      }
+    },
+    "liveNearYou": {
+      "eyebrowAllIndia": "पूरे भारत में",
+      "title": "अभी लाइव — जिन समस्याओं पर लोग नज़र रखे हुए हैं",
+      "titleWithLocality": "{locality} में अभी लाइव",
+      "subtitle": "समुदायों द्वारा दर्ज वास्तविक समस्याएँ। किसी भी कार्ड पर टैप करें और साक्ष्य पढ़ें या जुड़ें।",
+      "browseAll": "सभी समस्याएँ देखें",
+      "noImage": "अभी कोई तस्वीर नहीं",
+      "emptyTitle": "अभी दिखाने के लिए कोई समस्या नहीं",
+      "emptyBody": "जैसे ही आपके क्षेत्र के लोग किसी <problem>समस्या</problem> को दर्ज करेंगे, वो यहाँ दिखेगी। आप पहले हो सकते/सकती हैं।",
+      "emptyPrimaryCta": "सभी समस्याएँ देखें",
+      "emptySecondaryCta": "समस्या दर्ज करें"
+    },
+    "personaGrid": {
+      "eyebrow": "अपना प्रवेश चुनें",
+      "title": "आज आप यहाँ क्यों आए/आईं?",
+      "subtitle": "हर रास्ता आपको असली, लाइव पेज पर ले जाता है — मार्केटिंग ब्रोशर नहीं।",
+      "cards": {
+        "iSaw": {
+          "title": "मैंने एक समस्या देखी",
+          "body": "पाँच मिनट का समय है? <help>समस्या</help> को तस्वीर, जगह और श्रेणी के साथ दर्ज करें। आगे का काम संपादक और स्थानीय लोग संभालेंगे।",
+          "cta": "समस्या दर्ज करें"
+        },
+        "iWantToHelp": {
+          "title": "मैं मदद करना चाहता/चाहती हूँ",
+          "body": "अपने पास कुछ हाथ-से-हाथ काम खोजें। समय दें, कौशल दें, या किसी आने वाले <help>Mission Circle</help> में जुड़ें।",
+          "cta": "सक्रिय समस्याएँ देखें"
+        },
+        "iCanVerify": {
+          "title": "मैं सत्यापित कर सकता/सकती हूँ",
+          "body": "ज़मीन पर वही देखा? रिपोर्ट को <help>सत्यापित</help> करें ताकि वो फ़ीड में ऊपर उठे और सही हितधारक तक पहुँचे।",
+          "cta": "जिनको सत्यापन चाहिए वो देखें"
+        },
+        "iCanFund": {
+          "title": "मैं फ़ंडिंग या सहयोग दे सकता/सकती हूँ",
+          "body": "ज़मीन पर काम करने वाली NGOs और हितधारक ब्राउज़ करें। दान सीधे उन्हीं को जाता है — सेवाप्रेमी पैसा कभी अपने पास नहीं रखती। <help>Solution Blueprints</help> आ रहे हैं।",
+          "cta": "हितधारक ब्राउज़ करें"
+        }
+      }
+    },
+    "comingNext": {
+      "eyebrow": "रोडमैप पर",
+      "title": "आगे क्या आ रहा है",
+      "subtitle": "ये सरफ़ेस अभी लाइव नहीं हैं। प्रतीक्षा-सूची में जुड़ें — जिस दिन शुरू होंगे, बता देंगे।",
+      "phases": {
+        "phase3": "चरण 3",
+        "phase4": "चरण 4",
+        "phase5": "चरण 5"
+      },
+      "cards": {
+        "missionCircles": {
+          "label": "Mission Circles",
+          "body": "तीन तक चेंजलीडर सत्यापित कार्य को सब-प्रोजेक्ट्स में मिलकर चलाते हैं।"
+        },
+        "funding": {
+          "label": "फ़ंडिंग रेफ़रल",
+          "body": "दानदाता से NGO तक दान को ट्रैक करें — पैसा सेवाप्रेमी के पास कभी नहीं रहता।"
+        },
+        "solutionBlueprints": {
+          "label": "Solution Blueprints",
+          "body": "विषय विशेषज्ञों द्वारा रचित पुनः-उपयोग्य योजनाएँ। जो Pune में काम किया, अपने क्षेत्र में अपनाएँ।"
+        }
+      },
+      "cta": "मुझे सूचित करें"
+    },
+    "mobileBar": {
+      "browse": "समस्याएँ देखें",
+      "report": "समस्या दर्ज करें"
+    },
+    "whyJoin": {
+      "eyebrow": "सेवाप्रेमी क्यों",
+      "title": "हम केवल पोस्टिंग प्लेटफ़ॉर्म नहीं हैं।",
+      "body": "सेवाप्रेमी एक समस्या-समाधान प्रणाली है। नागरिक स्थानीय समस्याएँ दर्ज करते हैं, Mission Circles सत्यापित समाधानों के साथ आगे बढ़ाते हैं, और परिणाम सार्वजनिक रूप से प्रकाशित होते हैं। विश्वास सत्यापित कार्य से बनता है, ऊँची आवाज़ से नहीं।",
+      "cta": "सेवाप्रेमी क्यों जॉइन करें",
+      "points": {
+        "realChange": "अपने क्षेत्र में वास्तविक बदलाव देखें, सिर्फ़ हेडलाइन्स नहीं",
+        "verifiedMissions": "ऐसे मिशन जिन्हें विशेषज्ञों ने पहले से जाँचा है",
+        "trust": "अपने योगदान से एक सार्वजनिक, सत्यापन-योग्य ट्रैक रिकॉर्ड बनाएँ",
+        "noFees": "मुफ़्त। सेवाप्रेमी दान की गई राशि को कभी अपने पास नहीं रखती।"
+      }
+    },
+    "loopTitle": "सेवाप्रेमी कैसे काम करता है",
+    "loopLead": "हर समस्या छह स्पष्ट चरणों से गुज़रती है — अदृश्य से सुलझे तक, हर क़दम पर साक्ष्य के साथ।",
+    "loop": {
+      "discover": {
+        "title": "खोजें",
+        "body": "समस्याओं, स्थानों, हितधारकों, समाधानों और योजनाओं की खोज-योग्य निर्देशिका — सार्वजनिक डेटा से समृद्ध।"
+      },
+      "adopt": {
+        "title": "अपनाएँ",
+        "body": "एक चेंज लीडर एक क्षेत्र या एक मुद्दे को अपनाकर मिशन की घोषणा करता है।"
+      },
+      "assemble": {
+        "title": "जुटें",
+        "body": "एक एक्शन सर्कल बनता है। लोग अपने समय, कौशल, धन, प्रभाव या सेवाओं के अनुसार जुड़ते हैं।"
+      },
+      "execute": {
+        "title": "क्रियान्वयन",
+        "body": "विशेषज्ञों द्वारा रचित Solution Blueprint से क्लोन किए गए प्रोजेक्ट, मील के पत्थर और कार्य।"
+      },
+      "evidence": {
+        "title": "पारदर्शिता",
+        "body": "सार्वजनिक गतिविधि, दान संदर्भ, तस्वीरें और परिणाम। पारदर्शिता ही विकास का इंजन है।"
+      },
+      "compound": {
+        "title": "विस्तार",
+        "body": "सफल मिशन टेम्पलेट बनते हैं। स्थान एक-दूसरे से सीखते हैं। हर सुलझी समस्या के साथ मूल्य बढ़ता है।"
+      },
+      "problem": {
+        "title": "समस्या",
+        "body": "कोई भी स्थानीय नागरिक समस्या दर्ज कर सकता है। प्रतिक्रियाएँ महत्वपूर्ण बातें उजागर करती हैं।"
+      },
+      "idea": {
+        "title": "विचार",
+        "body": "कोई भी समाधान का तरीक़ा सुझा सकता है। सर्वोत्तम विचार Solution Blueprints में परिणत होते हैं।"
+      },
+      "solutionBlueprint": {
+        "title": "Solution Blueprint",
+        "body": "कोई भी लिख सकता है, विशेषज्ञ सत्यापित करते हैं, कई क्षेत्रों में पुन: उपयोग होता है।"
+      },
+      "missionCircle": {
+        "title": "Mission Circle",
+        "body": "तीन तक Changeleaders एक सत्यापित Template से जुड़कर क्रियान्वयन करते हैं।"
+      },
+      "stakeholders": {
+        "title": "Stakeholders",
+        "body": "NGO, पंचायत, स्कूल, अस्पताल — आमंत्रित और जवाबदेह।"
+      },
+      "progress": {
+        "title": "प्रगति",
+        "body": "मील के पत्थर और बाधाएँ सार्वजनिक रूप से दर्ज। कोई दिखावा नहीं।"
+      },
+      "impact": {
+        "title": "प्रभाव",
+        "body": "Template के मेट्रिक्स के अनुसार मापे गए परिणाम। संख्याएँ, अनुभव नहीं।"
+      },
+      "story": {
+        "title": "कहानी",
+        "body": "सफलता या विफलता — दोनों सार्वजनिक, अगले क्षेत्र के लिए अनुक्रमित।"
+      },
+      "phases": {
+        "live": "लाइव",
+        "inflight": "चल रहा है",
+        "coming": "आ रहा है"
+      },
+      "compoundLine": "सफल मिशन टेम्पलेट बनते हैं। स्थान एक-दूसरे से सीखते हैं। मूल्य बढ़ता जाता है।"
+    },
+    "whatsApp": {
+      "eyebrow": "बातचीत में जुड़ें",
+      "title": "सेवाप्रेमी WhatsApp समुदाय का हिस्सा बनें",
+      "body": "स्थान की सक्रियता, मदद की पुकार, मासिक डाइजेस्ट और टीम से बातचीत — सीधे आपके फ़ोन पर।",
+      "cta": "WhatsApp खोलें"
+    },
+    "saathiPromo": {
+      "eyebrow": "अपने क्षेत्र में नेतृत्व करें",
+      "title": "सेवाप्रेमी साथी बनें",
+      "body": "500 घंटे की अनुभव-आधारित लर्निंग और सामुदायिक नेतृत्व फेलोशिप। हाइब्रिड, प्रति कोहॉर्ट अधिकतम 15 फेलो, हर फेलो को एक सेवामेंटर का मार्गदर्शन।",
+      "cta": "फेलोशिप के लिए आवेदन करें",
+      "commitment": "500 घंटे · हाइब्रिड · अधिकतम 15 फेलो · ₹1,200/माह",
+      "exploreCta": "साथी भूमिका जानें"
+    },
+    "heroProof": {
+      "eyebrow": "इस सप्ताह दर्ज",
+      "recentlyReported": "{locality} में {daysAgo, plural, one {# दिन} other {# दिन}} पहले"
+    },
+    "trust": {
+      "eyebrow": "यह एक सुरक्षित ज़मीन क्यों है",
+      "title": "बना है ताकि आप जो देखें उस पर भरोसा कर सकें",
+      "subtitle": "चार बातें जिनसे सेवाप्रेमी कभी समझौता नहीं करेगी।",
+      "row1": {
+        "title": "हम दान की राशि कभी नहीं रखते",
+        "body": "दान सीधे दानदाता से NGO को जाता है। सेवाप्रेमी एक खोज मंच है, संरक्षक नहीं।",
+        "cta": "गैर-अभिरक्षा कैसे काम करती है"
+      },
+      "row2": {
+        "title": "विशेषज्ञों और स्थानीयों द्वारा सत्यापित",
+        "body": "विषय विशेषज्ञ योजनाओं की पुष्टि करते हैं। स्थानीय लोग ज़मीनी सच्चाई बताते हैं। सत्यापन प्राथमिकता तय करता है।",
+        "cta": "सत्यापन का अर्थ जानें"
+      },
+      "row3": {
+        "title": "परिणाम सार्वजनिक हैं",
+        "body": "हर कहानी — सफलता या विफलता — एक सार्वजनिक पृष्ठ पर है, अनुक्रमित और उद्धरण-योग्य।",
+        "cta": "समस्याएँ निर्देशिका देखें"
+      },
+      "row4": {
+        "title": "AI सहायता करती है। इंसान निर्णय लेते हैं।",
+        "body": "AI सुझाव समीक्षा क्यू में जाते हैं। किसी व्यक्ति के बिना कुछ प्रकाशित नहीं होता।",
+        "cta": "AI नीति पढ़ें"
+      }
+    },
+    "loopV3Title": "सेवाप्रेमी कैसे काम करता है",
+    "loopV3Lead": "समुदायिक संकेत से सार्वजनिक कहानी तक आठ चरण — हर स्तर पर विश्वास के साथ।"
+  },
+  "problems": {
+    "title": "समस्याएँ",
+    "comingSoon": "राष्ट्रीय समस्या निर्देशिका Phase 1 में शुरू होगी। अपने क्षेत्र की सूचना के लिए प्रतीक्षा-सूची में जुड़ें।",
+    "meta": {
+      "title": "समस्याएँ",
+      "description": "भारत भर की अनसुलझी नागरिक और सामाजिक समस्याओं को देखें — क्षेत्र, श्रेणी और हितधारक के अनुसार।",
+      "ogTitle": "नागरिक समस्याएँ — SevaPremi",
+      "ogDescription": "भारत भर की अनसुलझी नागरिक समस्याओं को देखें और अपनाएँ।"
+    },
+    "reportCta": "समस्या रिपोर्ट करें",
+    "summary": "{count, plural, =0 {समुदायों द्वारा भारत भर में रिपोर्ट की गई नागरिक और सामाजिक समस्याएँ} one {भारत भर में # नागरिक समस्या रिपोर्ट की गई} other {भारत भर में # नागरिक समस्याएँ रिपोर्ट की गईं}}",
+    "summaryFallback": "समुदायों द्वारा भारत भर में रिपोर्ट की गई नागरिक और सामाजिक समस्याएँ",
+    "search": "समस्याएँ खोजें…",
+    "sort": {
+      "label": "क्रमबद्ध करें",
+      "newest": "नई पहले",
+      "severity": "सबसे जरूरी"
+    },
+    "view": {
+      "cards": "कार्ड",
+      "list": "सूची"
+    },
+    "sidebar": {
+      "category": "श्रेणी",
+      "status": "स्थिति",
+      "all": "सभी",
+      "heading": "फ़िल्टर",
+      "mobileSummary": "फ़िल्टर",
+      "ariaLabel": "समस्या फ़िल्टर"
+    },
+    "mobile": {
+      "category": "श्रेणी:",
+      "status": "स्थिति:"
+    },
+    "error": "समस्याएँ लोड नहीं हो सकीं। कृपया रिफ्रेश करें।",
+    "empty": {
+      "filteredTitle": "इन फ़िल्टरों से कोई समस्या मेल नहीं खाती",
+      "filteredBody": "फ़िल्टर या खोज शब्द बदलकर देखें।",
+      "noneTitle": "अभी कोई समस्या नहीं",
+      "noneBody": "अपने समुदाय में पहली समस्या रिपोर्ट करने वाले बनें।"
+    },
+    "editorial": "संपादकीय",
+    "funnel": {
+      "solutions": "{count, plural, =0 {Add a solution} one {# Solution Blueprint} other {# Solution Blueprints}}",
+      "circles": "{count, plural, =0 {Start a circle} one {# Action Circle} other {# Action Circles}}",
+      "solutionsAria": "Solution blueprints for this problem",
+      "circlesAria": "Action circles for this problem"
+    },
+    "engagement": {
+      "likes": "पसंद",
+      "comments": "टिप्पणियाँ",
+      "shares": "शेयर",
+      "views": "देखे गए"
+    },
+    "severity": {
+      "minor": "मामूली",
+      "low": "कम",
+      "moderate": "मध्यम",
+      "high": "ज़्यादा",
+      "critical": "गंभीर"
+    },
+    "category": {
+      "waste": "कचरा",
+      "water": "पानी",
+      "sanitation": "स्वच्छता",
+      "health": "स्वास्थ्य",
+      "education": "शिक्षा",
+      "public_safety": "सार्वजनिक सुरक्षा",
+      "transport": "परिवहन",
+      "energy": "ऊर्जा",
+      "housing": "आवास",
+      "livelihood": "आजीविका",
+      "environment": "पर्यावरण",
+      "women_safety": "महिला सुरक्षा",
+      "child_welfare": "बाल कल्याण",
+      "governance": "शासन",
+      "other": "अन्य"
+    },
+    "status": {
+      "reported": "रिपोर्ट किया गया",
+      "acknowledged": "स्वीकृत",
+      "in_progress": "प्रगति पर",
+      "resolved": "हल हो गया",
+      "archived": "संग्रहीत"
+    },
+    "activeFilters": {
+      "label": "सक्रिय फ़िल्टर",
+      "clearAll": "सभी हटाएँ",
+      "remove": "फ़िल्टर हटाएँ",
+      "chip": {
+        "category": "श्रेणी: {value}",
+        "status": "स्थिति: {value}",
+        "search": "खोज: \"{value}\"",
+        "locality": "क्षेत्र में शामिल: {value}",
+        "localityFromNav": "क्षेत्र: {value} (नेविगेशन से)",
+        "needsVerification": "सत्यापन चाहिए",
+        "tag": "टैग: #{value}"
+      }
+    },
+    "tagsSidebar": "टैग",
+    "tagsMobile": "टैग:",
+    "tag": {
+      "urban": "शहरी",
+      "rural": "ग्रामीण",
+      "health": "स्वास्थ्य",
+      "water": "पानी",
+      "waste": "कचरा",
+      "education": "शिक्षा",
+      "women": "महिलाएँ",
+      "children": "बच्चे",
+      "infra": "बुनियादी ढांचा",
+      "gov-gap": "सरकारी कमी",
+      "tourism": "पर्यटन",
+      "air": "हवा"
+    },
+    "catalogue": {
+      "badge": "आम",
+      "commonIn": "{layer} में आम समस्या",
+      "tapToReport": "अपने क्षेत्र की यह समस्या रिपोर्ट करें →",
+      "layer": {
+        "nearby": "आपके आस-पास",
+        "locality": "आपकी बस्ती",
+        "area_cluster": "आपके इलाक़े",
+        "region": "आपके क्षेत्र",
+        "city": "आपके शहर",
+        "district": "आपके ज़िले",
+        "state": "आपके राज्य",
+        "zone": "आपके ज़ोन",
+        "country": "भारत"
+      }
+    }
+  },
+  "tags": {
+    "meta": {
+      "title": "टैग — विषय के अनुसार समस्याएँ ब्राउज़ करें",
+      "description": "थीम के अनुसार समूहीकृत हैशटैग-स्टाइल टैग। किसी भी टैग पर टैप करें भारत भर में उसके तहत दर्ज समस्याएँ देखने के लिए।"
+    },
+    "eyebrow": "टैग के अनुसार ब्राउज़ करें",
+    "title": "जो टैग लोग ट्रैक कर रहे हैं",
+    "lead": "टैग समस्याओं और कहानियों में जोड़े गए छोटे, मुक्त-रूप लेबल हैं — water, food, addiction, noise, women-safety, transparency। उसके तहत क्या दर्ज है देखने के लिए किसी एक पर टैप करें।",
+    "sourceFromDb": "रजिस्ट्री से {count} सक्रिय टैग दिखाए जा रहे हैं।",
+    "sourceFallback": "{count} क्यूरेट किए गए लोकप्रिय टैग दिखाए जा रहे हैं। इस प्रिव्यू में लाइव रजिस्ट्री खाली या अनुपलब्ध है।",
+    "categories": {
+      "environment": "पर्यावरण",
+      "food": "भोजन और आजीविका",
+      "health": "स्वास्थ्य",
+      "education": "शिक्षा",
+      "safety": "सुरक्षा",
+      "infra": "अवसंरचना",
+      "governance": "शासन",
+      "people": "लोग",
+      "area": "क्षेत्र",
+      "other": "अन्य"
+    },
+    "cta": {
+      "title": "नया टैग जोड़ना चाहते/चाहती हैं?",
+      "body": "टैग तब जुड़ते हैं जब आप समस्या दर्ज करते हैं या कहानी साझा करते हैं। नए टैग संपादकीय कतार में जाते हैं समीक्षा के लिए, फिर रजिस्ट्री में आते हैं।",
+      "browseCategories": "श्रेणियाँ ब्राउज़ करें",
+      "reportProblem": "समस्या दर्ज करें"
+    }
+  },
+  "tagHub": {
+    "meta": {
+      "title": "#{slug} — भारत में {label} से जुड़ी नागरिक समस्याएँ | SevaPremi",
+      "ogTitle": "SevaPremi पर #{slug}",
+      "fallbackDescription": "SevaPremi पर #{slug} से चिह्नित नागरिक समस्याएँ, विचार और मिशन।",
+      "notFoundTitle": "टैग नहीं मिला — SevaPremi"
+    },
+    "header": {
+      "reportCta": "#{slug} के साथ समस्या दर्ज करें",
+      "browseAll": "सभी टैग देखें",
+      "activeCount": "रजिस्ट्री में {count} पोस्ट।",
+      "curatedFallback": "क्यूरेट टैग — पोस्ट आते ही गिनती दिखेगी।"
+    },
+    "about": {
+      "heading": "इस टैग के बारे में",
+      "autoPopulated": "स्वचालित रूप से भरा गया विवरण। Tag Editor जल्द आ रहा है।"
+    },
+    "challenges": {
+      "heading": "शीर्ष 3 नागरिक चुनौतियाँ"
+    },
+    "tabs": {
+      "cluster": "क्षेत्र क्लस्टर",
+      "district": "ज़िला",
+      "panIndia": "पूरा भारत",
+      "viewAll": "सभी {count} देखें →"
+    },
+    "subFilters": {
+      "myArea": "मेरा इलाक़ा",
+      "locality": "इलाक़ा",
+      "region": "प्रदेश",
+      "city": "शहर",
+      "state": "राज्य",
+      "zone": "क्षेत्र"
+    },
+    "empty": {
+      "setLocality": "अपना इलाक़ा सेट करें — आसपास क्या हो रहा है देखने के लिए।",
+      "setLocalityCta": "इलाक़ा सेट करें",
+      "cta": "#{slug} के साथ समस्या दर्ज करें",
+      "cluster": {
+        "my-area": "आपके 5 किमी क्षेत्र में #{slug} से कुछ भी नहीं। पहले बनें।",
+        "locality": "आपके इलाक़े में #{slug} पर कोई पोस्ट नहीं। शुरुआत करें।"
+      },
+      "district": {
+        "region": "आपके प्रदेश में #{slug} पर कोई पोस्ट नहीं।",
+        "city": "आपके शहर में #{slug} पर कोई पोस्ट नहीं।"
+      },
+      "pan-india": {
+        "state": "अब तक भारत में #{slug} पर कोई पोस्ट नहीं। पहले बनें।",
+        "zone": "अब तक भारत के किसी क्षेत्र में #{slug} पर कोई पोस्ट नहीं।"
+      }
+    },
+    "related": {
+      "heading": "संबंधित टैग"
+    },
+    "tagEditor": {
+      "title": "यहाँ का विवरण आकार देना चाहते/चाहती हैं?",
+      "body": "Tag Editor विवरण और चुनौतियाँ क्यूरेट करते हैं। यह भूमिका विकास में है — अपनी रुचि साझा करें।",
+      "cta": "#{slug} के लिए Tag Editor बनें"
+    },
+    "og": {
+      "eyebrow": "SevaPremi · {category}",
+      "tagline": "भारत में नागरिक समस्याएँ और मिशन"
+    }
+  },
+  "localityHub": {
+    "meta": {
+      "title": "{label} — नागरिक समस्याएँ, मिशन और स्टेकहोल्डर | SevaPremi",
+      "ogTitle": "SevaPremi पर {label}",
+      "notFoundTitle": "यह क्षेत्र अभी कवर नहीं — SevaPremi"
+    },
+    "aria": {
+      "breadcrumb": "ब्रेडक्रंब",
+      "tabs": "क्षेत्र हब दृश्य"
+    },
+    "error": {
+      "loadFailed": "इस क्षेत्र का पेज लोड नहीं हो सका।",
+      "retry": "फिर कोशिश करें",
+      "browseAll": "सभी क्षेत्र देखें"
+    },
+    "notFound": {
+      "eyebrow": "404",
+      "title": "यह क्षेत्र अभी कवर नहीं",
+      "body": "इस क्षेत्र का क्यूरेटेड पेज अभी नहीं है। SevaPremi एक-एक करके पायलट क्षेत्रों में आगे बढ़ रहा है। कैटलॉग देखें या हमें बताएँ अगला कौन-सा क्षेत्र चाहिए।",
+      "browseCta": "पायलट क्षेत्र देखें",
+      "saathiCta": "अपने क्षेत्र में SevaPremi लाएँ"
+    },
+    "og": {
+      "eyebrow": "SevaPremi · {layer}",
+      "tagline": "भारत में नागरिक समस्याएँ और मिशन"
+    },
+    "header": {
+      "browseAll": "क्षेत्र",
+      "reportCta": "{label} में समस्या दर्ज करें",
+      "saathiCta": "{label} के लिए साथी बनें"
+    },
+    "about": {
+      "heading": "इस क्षेत्र के बारे में",
+      "editorial": "संपादकीय टीम द्वारा हाथ से तैयार। कुछ छूट गया? हमें बताएँ।"
+    },
+    "challenges": {
+      "heading": "तीन प्रमुख नागरिक चुनौतियाँ"
+    },
+    "tabs": {
+      "topics": "विषय",
+      "recent": "हाल की समस्याएँ",
+      "stakeholders": "स्टेकहोल्डर",
+      "viewAllPosts": "सभी {count} देखें →",
+      "viewAllStakeholders": "सभी स्टेकहोल्डर देखें →",
+      "topicCount": "{count}"
+    },
+    "empty": {
+      "topics": "{label} में अभी कोई विषय दर्ज नहीं। पहली समस्या आप बताएँ।",
+      "recent": "{label} में अभी कोई समस्या नहीं। बातचीत शुरू करें।",
+      "stakeholders": "{label} से जुड़े सत्यापित स्टेकहोल्डर अभी जोड़े जा रहे हैं।"
+    },
+    "saathiPanel": {
+      "title": "{label} में बातचीत का नेतृत्व करें",
+      "body": "साथी अपने क्षेत्र में SevaPremi के ज़मीनी मेज़बान हैं — वे समस्या दर्ज होने से समाधान तक साथ चलते हैं। आगे आइए, हम आपसे संपर्क करेंगे।",
+      "cta": "{label} के लिए साथी आवेदन"
+    },
+    "layers": {
+      "nearby": "नज़दीकी",
+      "locality": "क्षेत्र",
+      "area_cluster": "एरिया क्लस्टर",
+      "region": "रीजन",
+      "city": "शहर",
+      "district": "ज़िला",
+      "state": "राज्य",
+      "zone": "ज़ोन",
+      "country": "देश"
+    }
+  },
+  "problemCategories": {
+    "meta": {
+      "title": "समस्या श्रेणियाँ",
+      "description": "श्रेणी और उप-श्रेणी के अनुसार समस्याएँ ब्राउज़ करें। अपने क़रीब की समस्या चुनें — हम दिखाएँगे क्या पहले से दर्ज है और कहाँ आप मदद कर सकते/सकती हैं।"
+    },
+    "eyebrow": "क्या ठीक करना है",
+    "title": "खोजने के लिए श्रेणी चुनें",
+    "lead": "सामाजिक समस्याएँ श्रेणियों में संगठित हैं। श्रेणी का शीर्षक टैप करें पूरी श्रेणी देखने के लिए, या उप-श्रेणी चुनें विशिष्ट देखने के लिए।",
+    "noSubsYet": "इस श्रेणी में वे समस्याएँ हैं जो किसी और में फिट नहीं होतीं।",
+    "viewAllInCategory": "{category} की सभी समस्याएँ देखें",
+    "cantFind": {
+      "title": "अपनी समस्या नहीं दिख रही?",
+      "body": "कोई भी दो मिनट में नई समस्या जोड़ सकता है। बुनियादी जानकारी के लिए खाते की ज़रूरत नहीं।",
+      "cta": "नई समस्या दर्ज करें"
+    },
+    "subs": {
+      "solidWaste": "ठोस कचरा",
+      "plastic": "प्लास्टिक",
+      "eWaste": "ई-कचरा",
+      "sewageSolids": "सीवेज ठोस",
+      "organic": "जैविक / गीला",
+      "drinking": "पीने का पानी",
+      "drainage": "नालियाँ",
+      "waterBodies": "जल निकाय",
+      "groundwater": "भूजल",
+      "supply": "जल आपूर्ति",
+      "toilets": "सार्वजनिक शौचालय",
+      "hygiene": "स्वच्छता",
+      "sewerage": "सीवरेज",
+      "publicCleanliness": "सार्वजनिक स्वच्छता",
+      "clinics": "क्लिनिक और PHCs",
+      "ambulance": "एम्बुलेंस",
+      "medicines": "दवाइयाँ",
+      "mentalHealth": "मानसिक स्वास्थ्य",
+      "maternalChild": "मातृ और शिशु",
+      "schools": "स्कूल",
+      "teachers": "शिक्षक",
+      "midDayMeal": "मध्याह्न भोजन",
+      "infrastructure": "अवसंरचना",
+      "scholarships": "छात्रवृत्ति",
+      "police": "पुलिस प्रतिक्रिया",
+      "streetLighting": "स्ट्रीट लाइट",
+      "emergency": "आपातकालीन प्रतिक्रिया",
+      "firstResponder": "प्रथम प्रतिक्रियादाता",
+      "roads": "सड़कें और गड्ढे",
+      "publicTransport": "सार्वजनिक परिवहन",
+      "signals": "ट्रैफ़िक सिग्नल",
+      "parking": "पार्किंग",
+      "pedestrian": "पैदल यात्री सुरक्षा",
+      "electricity": "बिजली आपूर्ति",
+      "solar": "सौर ऊर्जा",
+      "gas": "रसोई गैस",
+      "slumRedevelopment": "मलिन बस्ती पुनर्विकास",
+      "rental": "किराये का मकान",
+      "ownership": "स्वामित्व विवाद",
+      "repair": "मरम्मत और रखरखाव",
+      "jobs": "नौकरियाँ",
+      "training": "प्रशिक्षण",
+      "msmes": "MSMEs",
+      "agri": "कृषि और मंडी",
+      "trees": "पेड़ और हरियाली",
+      "airQuality": "वायु गुणवत्ता",
+      "parks": "पार्क",
+      "biodiversity": "जैव विविधता",
+      "noise": "ध्वनि प्रदूषण",
+      "harassment": "उत्पीड़न",
+      "helplines": "हेल्पलाइन",
+      "shelter": "आश्रय",
+      "awareness": "जागरूकता",
+      "anganwadi": "आँगनवाड़ी",
+      "abuseHelplines": "दुर्व्यवहार हेल्पलाइन",
+      "malnutrition": "कुपोषण",
+      "pocso": "POCSO चिंताएँ",
+      "services": "सार्वजनिक सेवाएँ",
+      "grievances": "शिकायत निवारण",
+      "transparency": "पारदर्शिता",
+      "rti": "RTI"
+    }
+  },
+  "localities": {
+    "title": "स्थान",
+    "comingSoon": "हर राज्य, ज़िला, तालुका, वार्ड और पिनकोड — जुड़ी समस्याओं, योजनाओं और मिशनों के साथ। Phase 1 में सक्रिय।",
+    "meta": {
+      "title": "स्थान — राज्य और ज़िले के अनुसार भारत ब्राउज़ करें",
+      "description": "सभी राज्य और केंद्र शासित प्रदेश, साथ ही वे ज़िले और वार्ड जहाँ SevaPremi सक्रिय है। राज्य पर टैप करें विस्तार के लिए।"
+    },
+    "eyebrow": "भारत यहाँ रहता है",
+    "lead": "राज्य, ज़िले और वार्ड के अनुसार SevaPremi ब्राउज़ करें। पायलट राज्यों में आज ज़मीन पर कम से कम एक साथी या सक्रिय समुदाय है; बाकी प्रतीक्षा-सूची में हैं जब तक हम सक्रिय नहीं करते।",
+    "counts": "{states} राज्य व UT · {pilots} सक्रिय पायलट के साथ",
+    "pilotPill": "सक्रिय",
+    "districtsComingSoon": "ज़िले यहाँ दिखेंगे जैसे ही पहला साथी इस राज्य को सक्रिय करता है। क्या आप वो साथी बनना चाहते/चाहती हैं?",
+    "wardsComingSoon": "वार्ड्स तब आएँगे जब कोहर्ट इस ज़िले को सक्रिय करती है।",
+    "regions": {
+      "north": "उत्तर",
+      "south": "दक्षिण",
+      "west": "पश्चिम",
+      "central": "मध्य",
+      "east": "पूर्व",
+      "northeast": "उत्तर-पूर्व"
+    },
+    "cta": {
+      "title": "अपना क्षेत्र अभी सक्रिय नहीं दिख रहा?",
+      "body": "साथी अपनी ज़मीन लाकर स्थान सक्रिय करते हैं। अपने राज्य में नेतृत्व करें।",
+      "button": "अपने क्षेत्र के साथी बनें"
+    }
+  },
+  "stakeholders": {
+    "title": "हितधारक",
+    "comingSoon": "व्यक्ति, परिवार, युवा, क्लब, स्कूल, दानदाता, स्टार्टअप, निवेशक और सरकार — हर प्रकार के हितधारक की अपनी भूमिका।"
+  },
+  "solutions": {
+    "title": "Solution Blueprint",
+    "directory": {
+      "title": "Solution Blueprint",
+      "description": "नागरिक समस्याओं के लिए सत्यापित, पुन: उपयोग योग्य कार्यप्रणालियाँ — डोमेन विशेषज्ञों द्वारा रचित और संपादकीय रूप से समीक्षित, आपकी Locality में Mission Circle के लिए तैयार।",
+      "metaDescription": "SevaPremi पर सत्यापित Solution Blueprint देखें — पुन: उपयोग योग्य कार्यप्रणालियाँ जिन्हें Mission Circle अपना सकते हैं।",
+      "authorNew": "टेम्पलेट लिखें",
+      "filters": {
+        "allCategories": "सभी श्रेणियाँ",
+        "allLocalityTypes": "सभी Locality प्रकार",
+        "sortLabel": "क्रम",
+        "sortRecent": "हाल ही में सत्यापित",
+        "sortAdopted": "सबसे अधिक अपनाए गए",
+        "apply": "फ़िल्टर"
+      },
+      "emptyTitle": "अभी तक कोई सत्यापित Solution Blueprint नहीं है।",
+      "emptyBody": "सिद्ध उदाहरणों के लिए Inspirations देखें — उनमें से कई यहाँ टेम्पलेट बनेंगे।",
+      "emptyBrowseInspiration": "Inspirations देखें",
+      "emptyLearnMore": "Solution Blueprint के बारे में जानें"
+    },
+    "card": {
+      "verifiedBadge": "सत्यापित",
+      "adoptedCount": "{count, plural, one {# मिशन ने अपनाया} other {# मिशनों ने अपनाया}}"
+    },
+    "detail": {
+      "backToList": "Solution Blueprint",
+      "methodology": "कार्यप्रणाली",
+      "materials": "आवश्यक सामग्री",
+      "duration": "अनुमानित अवधि",
+      "durationValue": "{days, plural, one {# दिन} other {# दिन}}",
+      "cost": "अनुमानित लागत (INR)",
+      "volunteers": "न्यूनतम स्वयंसेवक",
+      "volunteersValue": "{n, plural, one {# व्यक्ति} other {# व्यक्ति}}",
+      "applicableCategories": "लागू श्रेणियाँ",
+      "applicableLocalityTypes": "इस प्रकार की Locality के लिए",
+      "inspiredByLabel": "इससे प्रेरित",
+      "inspiredByLink": "स्रोत Inspiration देखें",
+      "adoptionEmpty": "अभी तक किसी Mission Circle ने नहीं अपनाया।",
+      "adoptionSummary": "{count, plural, one {# Mission Circle ने अपनाया।} other {# Mission Circles ने अपनाया।}}",
+      "authorAnother": "एक और टेम्पलेट लिखें",
+      "adoptIntoCircle": "अपनाएँ — Mission Circle बनाएँ",
+      "statusDraft": "ड्राफ़्ट",
+      "statusInReview": "समीक्षा में",
+      "statusRejected": "बदलाव की ज़रूरत",
+      "statusRetired": "रिटायर",
+      "author": {
+        "panelTitle": "आपका ड्राफ़्ट",
+        "draftHint": "जब कार्यप्रणाली तैयार हो तो समीक्षा के लिए भेजें। एक Verifier या संपादकीय टीम सदस्य अनुमोदित करेगा, बदलाव माँगेगा, या अस्वीकृत करेगा।",
+        "edit": "संपादित करें",
+        "editComingInPR3plus": "संपादन समर्थन अगले अपडेट में आएगा।",
+        "submitForReview": "समीक्षा के लिए भेजें",
+        "inReviewHint": "भेज दिया गया। एक Verifier जवाब देगा। स्थिति बदलने पर आपको सूचित किया जाएगा।",
+        "rejectedHint": "समीक्षक ने बदलाव माँगे हैं। प्रतिक्रिया के अनुसार अपना ड्राफ़्ट संपादित करें, फिर पुनः भेजें।"
+      }
+    },
+    "new": {
+      "title": "Solution Blueprint लिखें",
+      "description": "एक सिद्ध कार्यप्रणाली को पुन: उपयोग योग्य टेम्पलेट में बदलें जिसे भारत का कोई भी Mission Circle अपना सकता है। तैयार होने पर समीक्षा के लिए भेजें — सार्वजनिक निर्देशिका में दिखने से पहले Verifier या संपादकीय टीम अनुमोदित करेगा।",
+      "inspiredByNotice": "यह टेम्पलेट किसी मौजूदा Inspiration से लिखा जा रहा है। लिंक स्वचालित रूप से संरक्षित है।",
+      "inspiredByNoticeWithTitle": "\"{title}\" से प्रेरित Solution Blueprint लिखा जा रहा है। स्रोत Inspiration का लिंक स्वचालित रूप से संरक्षित है।",
+      "prefilledHint": "लागू श्रेणियाँ और Locality प्रकार Inspiration से पहले से भरे गए हैं। भेजने से पहले इन्हें अपनी कार्यप्रणाली के वास्तविक दायरे के अनुसार समायोजित करें।",
+      "section": {
+        "identity": "यह क्या है",
+        "methodology": "इसे कैसे लागू करें",
+        "materials": "क्या चाहिए",
+        "estimates": "प्रयास और लागत",
+        "applicability": "कहाँ लागू है"
+      },
+      "field": {
+        "title": "शीर्षक",
+        "titlePlaceholder": "संक्षिप्त, क्रिया-केंद्रित नाम (5-300 अक्षर)",
+        "summary": "संक्षिप्त सारांश",
+        "summaryPlaceholder": "1-2 पैराग्राफ जो कार्यप्रणाली खोलने से पहले पाठक देखता है। सरल भाषा; 20-1000 अक्षर।",
+        "methodology": "कार्यप्रणाली (Markdown)",
+        "methodologyPlaceholder": "चरण-दर-चरण। हेडिंग, सूचियाँ और इनलाइन लिंक ठीक हैं। न्यूनतम 50 अक्षर।",
+        "methodologyHint": "किसी अलग Locality में Changeleader के लिए लिखें। पूर्व-आवश्यकताओं, क्रम और संभावित चुनौतियों के बारे में विशिष्ट रहें।",
+        "materialAddLabel": "आवश्यक सामग्री जोड़ें",
+        "materialPlaceholder": "जैसे ईंटें, सीमेंट, PVC पाइप",
+        "materialAdd": "जोड़ें",
+        "materialRemove": "{material} हटाएँ",
+        "duration": "अनुमानित अवधि (दिन)",
+        "volunteers": "न्यूनतम स्वयंसेवक",
+        "costMin": "न्यूनतम लागत (INR)",
+        "costMax": "अधिकतम लागत (INR)",
+        "categories": "लागू समस्या श्रेणियाँ",
+        "categoriesHint": "कम से कम एक चुनें। टॉगल करने के लिए टैप करें।",
+        "localityTypes": "लागू Locality प्रकार",
+        "localityTypesHint": "कम से कम एक चुनें। टॉगल करने के लिए टैप करें।"
+      },
+      "action": {
+        "saveDraft": "ड्राफ़्ट के रूप में सहेजें",
+        "submitForReview": "समीक्षा के लिए भेजें",
+        "submitHint": "ड्राफ़्ट के रूप में सहेजना टेम्पलेट को आपके लिए निजी रखता है। समीक्षा के लिए भेजना इसे Verifier कतार में डालता है — सार्वजनिक रूप से दिखने से पहले AI स्क्रीन + मानव अनुमोदन।"
+      },
+      "success": {
+        "title": "समीक्षा के लिए भेज दिया गया",
+        "description": "आपका टेम्पलेट Verifier कतार में है। जब कोई Verifier या संपादकीय टीम सदस्य कार्य करेगा, आपको सूचित किया जाएगा। तब तक, आपका ड्राफ़्ट नीचे दिए लिंक पर दिखाई देगा।",
+        "next": {
+          "aiScreen": "AI स्पैम, सुरक्षा और मौजूदा टेम्पलेट से समानता के लिए जाँच करता है।",
+          "verifierReview": "एक Verifier (या संपादकीय) अनुमोदित करता है, बदलाव माँगता है, या अस्वीकृत करता है।",
+          "publish": "सत्यापित होने के बाद, आपका टेम्पलेट सार्वजनिक निर्देशिका में दिखाई देता है और Mission Circle इसे अपना सकते हैं।"
+        },
+        "viewMyDraft": "मेरा ड्राफ़्ट देखें",
+        "browseDirectory": "सत्यापित टेम्पलेट देखें"
+      }
+    },
+    "error": {
+      "loadFailed": "हम अभी Solution Blueprint लोड नहीं कर पाए। कृपया थोड़ी देर बाद पुनः प्रयास करें।",
+      "retry": "पुनः प्रयास"
+    },
+    "adminQueue": {
+      "title": "Verification कतार",
+      "description": "Solution Blueprint जो Verifier या संपादकीय समीक्षा की प्रतीक्षा कर रहे हैं। पुराने पहले। प्रकाशित करने के लिए अनुमोदित करें, या लेखक को संशोधित करने के लिए प्रतिक्रिया के साथ अस्वीकृत करें।",
+      "filterByCategory": "श्रेणी के अनुसार फ़िल्टर करें",
+      "filterAll": "सभी श्रेणियाँ",
+      "filterApply": "फ़िल्टर",
+      "countLabel": "{count, plural, one {# टेम्पलेट प्रतीक्षा में} other {# टेम्पलेट प्रतीक्षा में}}",
+      "emptyTitle": "समीक्षा के लिए कुछ भी प्रतीक्षा में नहीं।",
+      "emptyBody": "जब लेखक टेम्पलेट भेजते हैं, तो वे यहाँ पुराने-पहले दिखाई देते हैं। लेखकों को ड्राफ़्ट तैयार करने का समय देने के बाद वापस देखें।",
+      "inReviewBadge": "समीक्षा में",
+      "submittedAt": "{when} को भेजा गया",
+      "approve": "अनुमोदित करें",
+      "reject": "अस्वीकृत करें",
+      "cancel": "रद्द करें",
+      "approvePanelTitle": "इस टेम्पलेट को अनुमोदित करें",
+      "rejectPanelTitle": "प्रतिक्रिया के साथ अस्वीकृत करें",
+      "approveNotesPlaceholder": "लेखक के लिए वैकल्पिक नोट (धन्यवाद, छोटी सावधानियाँ, छोटे फॉलो-अप)। 500 अक्षर तक।",
+      "rejectNotesPlaceholder": "आवश्यक। लेखक को बताएँ कि क्या संशोधित करना है। विशिष्ट और कार्रवाई योग्य रहें। 500 अक्षर तक।",
+      "notesHelp": "{remaining} अक्षर शेष।",
+      "rejectNotesRequired": "कृपया एक संक्षिप्त कारण लिखें (कम से कम 10 अक्षर) ताकि लेखक को पता चले कि क्या संशोधित करना है।",
+      "confirmApprove": "अनुमोदन की पुष्टि करें",
+      "confirmReject": "अस्वीकृति की पुष्टि करें"
+    },
+    "comingSoon": "डोमेन-विशेषज्ञों द्वारा रचित Solution Blueprint, जिन्हें वास्तविक मिशनों में क्लोन किया जा सकता है। Phase 5 में खुलेंगे।"
+  },
+  "intro": {
+    "meta": {
+      "title": "एक गाइडेड परिचय",
+      "description": "SevaPremi का एंड-टू-एंड परिचय — सहयोगियों, स्टेकहोल्डर्स और शुरुआती टीम के लिए। हम क्या बना रहे हैं, क्यों, और यह जमीनी स्तर पर कैसे काम करता है।"
+    }
+  },
+  "missions": {
+    "title": "मिशन",
+    "comingSoon": "चेंज लीडर यहाँ मिशन घोषित करेंगे। एक्शन सर्कल बनेंगे, प्रोजेक्ट चलेंगे, परिणाम प्रकाशित होंगे। Phase 3 में सक्रिय।"
+  },
+  "stories": {
+    "title": "कहानियाँ",
+    "comingSoon": "समुदायों की असली कहानियाँ — जीती हुई जीतें और अभी भी खड़ी समस्याएँ। Phase 1 में आएगा।",
+    "eyebrow": "मिशन क्या बनते हैं",
+    "tagline": "भारत भर से सफलता और विफलता की कहानियाँ — दोनों ही अगली कोशिश को आगे बढ़ाती हैं।",
+    "intro": "नागरिक कार्यों की कहानियाँ — क्या हुआ, कौन आगे आया, क्या बदला, और कहाँ रुक गया। सफलताएँ अनुकरण के लिए प्रेरित करती हैं; छोड़े गए प्रयास अगली लोकेलिटी को यह बताते हैं कि किस बात पर ध्यान रखें।",
+    "outcome": {
+      "label": "परिणाम",
+      "success": "सफलता",
+      "in_progress": "जारी है",
+      "abandoned": "छोड़ दिया"
+    },
+    "categoryFilter": {
+      "label": "श्रेणी",
+      "all": "सभी श्रेणियाँ"
+    },
+    "filter": {
+      "ariaLabel": "कहानी फ़िल्टर",
+      "heading": "फ़िल्टर"
+    },
+    "empty": "इन फ़िल्टर से कोई कहानी नहीं मिली। एक पिल हटाएँ।",
+    "soonBadge": "नमूना",
+    "error": {
+      "heading": "कहानियाँ लोड नहीं हो सकीं।",
+      "body": "स्टोरीज़ इंडेक्स लोड करते समय कुछ ग़लत हुआ। फिर से कोशिश करें; अगर बार-बार विफल हो तो हमें बताएँ।",
+      "retry": "फिर से कोशिश करें"
+    }
+  },
+  "circles": {
+    "title": "सर्कल",
+    "comingSoon": "एक्शन सर्कल मिशनों के इर्द-गिर्द बनते हैं। अपने राज्य, ज़िले या तालुके में सर्कल खोजें। Phase 3 में सक्रिय।",
+    "eyebrow": "लोकल सर्कल",
+    "tagline": "आस-पड़ोस के छोटे समूह जिनसे आप जुड़ सकते हैं — और आपके पास होने वाले आयोजन।",
+    "intro": "लोकल सर्कल पड़ोसियों का एक छोटा, निरंतर समूह है जो किसी साझा रुचि के इर्द-गिर्द मिलता है — पढ़ना, फ़िटनेस, ध्यान, राइडशेयरिंग और बहुत कुछ। अपनी गली में अपने लोगों को खोजने के लिए किसी एक से जुड़ें।",
+    "upcomingHeading": "आगामी आयोजन",
+    "noEvents": "अभी कोई आयोजन निर्धारित नहीं है — जल्द ही फिर देखें।",
+    "circlesHeading": "इलाक़े के अनुसार सर्कल",
+    "members": "{count, plural, one {# सदस्य} other {# सदस्य}}",
+    "going": "{count, plural, one {# जा रहे} other {# जा रहे}}",
+    "cadenceLabel": "मिलते हैं",
+    "cadence": {
+      "weekly": "साप्ताहिक",
+      "fortnightly": "पाक्षिक",
+      "monthly": "मासिक",
+      "ongoing": "निरंतर"
+    },
+    "error": {
+      "heading": "Circles लोड नहीं हो सके।",
+      "body": "पेज में कुछ गड़बड़ी हुई। कृपया पुनः प्रयास करें।",
+      "retry": "पुनः प्रयास करें"
+    },
+    "empty": "आपके इलाक़े में अभी कोई सर्कल नहीं — एक शुरू करना अपने पड़ोसियों को खोजने का सबसे तेज़ तरीका है।",
+    "footerPrompt": "अपना इलाक़ा नहीं दिख रहा? लोकल सर्कल इलाक़े-दर-इलाक़े शुरू हो रहे हैं — जुड़ने की सुविधा जल्द आ रही है।",
+    "meta": {
+      "title": "लोकल सर्कल — आस-पड़ोस के समूह और आयोजन | SevaPremi",
+      "description": "अपने पास के लोकल सर्कल खोजें — पढ़ना, फ़िटनेस, ध्यान, पॉटलक, राइडशेयरिंग और बहुत कुछ — साथ ही आगामी स्थानीय आयोजन।",
+      "ogTitle": "SevaPremi पर लोकल सर्कल",
+      "ogDescription": "आस-पड़ोस के छोटे समूह जिनसे आप जुड़ सकते हैं, और आपके पास होने वाले आयोजन।"
+    }
+  },
+  "events": {
+    "eyebrow": "सेवा मिलन",
+    "title": "आगामी सेवा मिलन",
+    "tagline": "हमारी पायलट लोकेलिटीज़ में हो रहे सेवा मिलन — पड़ोसियों के लिए खुले, मुफ़्त।",
+    "intro": "सेवा मिलन SevaPremi का एक मीटअप है — पॉटलक, ओपन माइक, सफ़ाई अभियान, अध्ययन मंडल। किसी मिशन सर्कल से स्वतंत्र, कोई भी RSVP कर सकता है।",
+    "upcomingHeading": "आगामी",
+    "byLocalityHeading": "लोकेलिटी अनुसार",
+    "noEvents": "अभी कोई आगामी सेवा मिलन नहीं — कुछ देर में फिर देखें, या अपना ख़ुद का आयोजित करें।",
+    "going": "{count, plural, one {# जा रहा है} other {# जा रहे हैं}}",
+    "capacityLeft": "{remaining, plural, one {# जगह बची है} other {# जगहें बची हैं}}",
+    "capacityFull": "जगह पूरी भर चुकी है",
+    "venueLine": "{venue}, {locality}",
+    "empty": "आपकी लोकेलिटी में अभी कोई सेवा मिलन नहीं — जैसे-जैसे हम विस्तार करते हैं, फिर देखें।",
+    "footerPrompt": "सेवा मिलन होस्ट कर रहे हैं? जल्द ही आप यहाँ से अपना प्रकाशित कर पाएँगे।",
+    "samples": {
+      "eyebrow": "नमूना कहानियाँ",
+      "heading": "सेवा मिलन से क्या होता है",
+      "intro": "इलाक़े की मुलाक़ातों से उपजी मिसाल कहानियाँ — पहली सफ़ाई, स्कूल का बगीचा, बच्चों की लाइब्रेरी, बुज़ुर्गों के लिए संगीत-शाम। असली कहानियाँ Stories फ़ीचर के साथ आएँगी।",
+      "soon": "जल्द आ रहा है"
+    },
+    "error": {
+      "heading": "हम सेवा मिलन लोड नहीं कर पाए।",
+      "body": "पेज में दिक़्क़त आ गई। कृपया फिर कोशिश करें।",
+      "retry": "फिर कोशिश करें"
+    },
+    "meta": {
+      "title": "सेवा मिलन — भारत भर में नागरिक मीटअप | SevaPremi",
+      "description": "अपनी लोकेलिटी में सेवा मिलन ढूंढें — पॉटलक, अध्ययन मंडल, ओपन माइक, सफ़ाई अभियान और बहुत कुछ। RSVP करें और पहुँचें।",
+      "ogTitle": "SevaPremi पर सेवा मिलन",
+      "ogDescription": "खुली पड़ोसी सभाएँ, कोई भी RSVP कर सकता है।"
+    },
+    "discovery": {
+      "filters": {
+        "label": "फ़िल्टर",
+        "radius": "के अंदर",
+        "date": "कब"
+      },
+      "radius": {
+        "km1": "1 किमी",
+        "km5": "5 किमी",
+        "km30": "30 किमी",
+        "all": "पूरे भारत में"
+      },
+      "date": {
+        "week": "इस सप्ताह",
+        "month": "इस महीने",
+        "all": "सभी आगामी"
+      },
+      "locationLabel": "आपकी लोकेशन",
+      "locationNone": "दूरी के आधार पर फ़िल्टर करने के लिए लोकेशन चुनें",
+      "geo": {
+        "idle": "आपके पास होने वाले सेवा मिलन दिखाएँ?",
+        "useMyLocation": "मेरी लोकेशन का उपयोग करें",
+        "prompting": "ब्राउज़र से लोकेशन माँगी जा रही है…",
+        "granted": "आपके पास के सेवा मिलन दिखाए जा रहे हैं",
+        "changeLocation": "बदलें"
+      },
+      "localityPicker": {
+        "label": "या एक लोकेलिटी चुनें",
+        "placeholder": "लोकेलिटी चुनें…"
+      },
+      "results": {
+        "heading": "आपके फ़िल्टरों से मेल खाते सेवा मिलन",
+        "count": "{count, plural, =0 {कोई सेवा मिलन नहीं} one {# सेवा मिलन} other {# सेवा मिलन}}",
+        "empty": "इन फ़िल्टरों से कोई मेल नहीं। दायरा बढ़ाएँ, तारीख़ बदलें, या पूरे भारत में देखें।"
+      }
+    },
+    "detail": {
+      "eyebrow": "सेवा मिलन",
+      "cancelledBanner": "यह सेवा मिलन रद्द कर दिया गया है।",
+      "completedBanner": "यह सेवा मिलन समाप्त हो चुका है।",
+      "aboutHeading": "इस सेवा मिलन के बारे में",
+      "whenHeading": "कब",
+      "whereHeading": "कहाँ",
+      "attendingHeading": "कौन जा रहा है",
+      "hostHeading": "मेज़बान",
+      "rsvpButton": "RSVP करें",
+      "unrsvpButton": "RSVP रद्द करें",
+      "rsvpedBadge": "आप जा रहे हैं",
+      "signInToRsvp": "RSVP करने के लिए साइन इन करें",
+      "goingSummary": "{count, plural, one {# व्यक्ति जा रहा है} other {# लोग जा रहे हैं}}",
+      "goingOfCapacity": "{count}/{capacity} जा रहे हैं",
+      "noOneYet": "अभी तक किसी ने RSVP नहीं किया — सबसे पहले बनें।",
+      "rsvpError": "RSVP नहीं हो पाया। कृपया फिर कोशिश करें।",
+      "unrsvpError": "आपका RSVP रद्द नहीं हो सका। कृपया फिर कोशिश करें।"
+    }
+  },
+  "organizations": {
+    "title": "संगठन",
+    "comingSoon": "NGO, क्लब, स्कूल, सरकारी निकाय, स्टार्टअप, संघ — हर संगठनात्मक हितधारक अपनी प्रोफ़ाइल और भूमिका के साथ।"
+  },
+  "funding": {
+    "title": "फंडिंग",
+    "comingSoon": "दानदाता, परोपकारी, CSR टीमें, प्रभाव निवेशक, NRI और अंतरराष्ट्रीय एजेंसियाँ — सही मिशनों से जुड़ाव।"
+  },
+  "media": {
+    "title": "मीडिया",
+    "comingSoon": "इन्फ्लुएंसर, रेडियो, प्रिंट, टीवी और डिजिटल मीडिया — समाधानों को आवाज़ देते हुए।"
+  },
+  "providers": {
+    "title": "सेवा प्रदाता",
+    "comingSoon": "टेक, कंसल्टिंग, मार्केटिंग, कानूनी और प्रभाव मूल्यांकन विशेषज्ञ — सामाजिक मिशनों में अपना कौशल लगाने के इच्छुक।"
+  },
+  "trending": {
+    "title": "ट्रेंडिंग",
+    "comingSoon": "इस हफ़्ते की सबसे सक्रिय समस्याएँ, मिशन और स्थान — रियल टाइम में अपडेट।"
+  },
+  "whatsNew": {
+    "title": "क्या नया है",
+    "comingSoon": "नई सुविधाएँ, नए लाइव स्थान, नए समाधान टेम्पलेट, नए मील के पत्थर — सब एक जगह।"
+  },
+  "about": {
+    "title": "सेवाप्रेमी के बारे में",
+    "comingSoon": "हमारी कहानी, हमारा मिशन, टीम, हमारे मूल्य और हम एक मंच के रूप में कैसे काम करते हैं।"
+  },
+  "saathi": {
+    "title": "लोकल साथी",
+    "comingSoon": "साथी सेवाप्रेमी के हाइपरलोकल संचालक हैं — वे हर वार्ड, हर समस्या, हर सामुदायिक नेता को जानते हैं।"
+  },
+  "dashboard": {
+    "title": "आपका डैशबोर्ड",
+    "subtitle": "आपका योगदान, RSVP, जुड़े हुए मिशन, दिए गए समर्थन और लंबित कार्य — सब एक जगह।",
+    "menu": {
+      "overview": "ओवरव्यू",
+      "myContributions": "मेरा योगदान",
+      "rsvps": "मेरे RSVP",
+      "circlesIveJoined": "एक्शन सर्कल",
+      "endorsements": "समर्थन",
+      "settings": "सेटिंग्स",
+      "access": "भूमिकाएँ और एक्सेस"
+    },
+    "overview": {
+      "heading": "वापसी पर स्वागत है",
+      "body": "व्यक्तिगत फ़ीड पर्सोना-आधारित होम (P3.0) के साथ आएगा। तब तक, अपने खाते का प्रबंधन करने के लिए मेनू से कोई अनुभाग चुनें।"
+    },
+    "settings": {
+      "heading": "सेटिंग्स",
+      "body": "अपनी लोकलिटी, भाषा, थीम और खाता प्राथमिकताएँ प्रबंधित करें।"
+    }
+  },
+  "experts": {
+    "title": "विषय विशेषज्ञ",
+    "comingSoon": "डोमेन विशेषज्ञ जो Solution Blueprint रचते हैं — इंजीनियर, डॉक्टर, शिक्षक, वकील और विशेषज्ञ।"
+  },
+  "join": {
+    "title": "सेवाप्रेमी से जुड़ें",
+    "comingSoon": "अपनी प्रोफ़ाइल बनाएँ, अपनी हितधारक भूमिका चुनें, अपना क्षेत्र चुनें और महत्वपूर्ण समस्याओं में योगदान देना शुरू करें।",
+    "signUp": "साइन अप करें",
+    "legal": "जारी रखकर आप हमारी उपयोगकर्ता शर्तों से सहमत हैं और गोपनीयता नीति को स्वीकार करते हैं।",
+    "continueWithGoogle": "Google से जारी रखें",
+    "or": "या",
+    "emailLabel": "ईमेल",
+    "emailPlaceholder": "ईमेल",
+    "continue": "जारी रखें",
+    "alreadyMember": "पहले से सदस्य हैं?",
+    "logIn": "लॉग इन",
+    "createAccount": "उपयोगकर्ता नाम और पासवर्ड चुनें",
+    "usernameLabel": "उपयोगकर्ता नाम",
+    "passwordLabel": "पासवर्ड",
+    "submitting": "खाता बन रहा है…",
+    "checkEmail": "खाता पुष्टि करने के लिए अपना ईमेल देखें।",
+    "errorGeneric": "कुछ गड़बड़ हुई। कृपया दोबारा प्रयास करें।",
+    "back": "वापस",
+    "og": {
+      "title": "{name} ने आपको SevaPremi पर आमंत्रित किया",
+      "description": "{name} के साथ SevaPremi पर जुड़ें — पड़ोसियों से मिलें, स्थानीय समस्याएँ सुलझाएँ और अपने समुदाय को बेहतर बनाएँ।"
+    }
+  },
+  "login": {
+    "title": "लॉग इन",
+    "legal": "जारी रखकर आप हमारी उपयोगकर्ता शर्तों और गोपनीयता नीति से सहमत हैं।",
+    "continueWithGoogle": "Google से जारी रखें",
+    "or": "या",
+    "emailPlaceholder": "ईमेल",
+    "passwordPlaceholder": "पासवर्ड",
+    "forgot": "पासवर्ड भूल गए?",
+    "submit": "लॉग इन",
+    "submitting": "साइन इन हो रहा है…",
+    "newHere": "नए हैं?",
+    "signUp": "साइन अप करें",
+    "errorGeneric": "ईमेल या पासवर्ड ग़लत है।"
+  },
+  "resetPassword": {
+    "title": "पासवर्ड रीसेट करें",
+    "requestBody": "अपने खाते से जुड़ा ईमेल दर्ज करें — हम पासवर्ड रीसेट करने के लिए लिंक भेजेंगे।",
+    "emailPlaceholder": "ईमेल",
+    "sendLink": "रीसेट लिंक भेजें",
+    "sending": "भेजा जा रहा है…",
+    "sent": "यदि उस ईमेल के लिए खाता मौजूद है, तो रीसेट लिंक भेज दिया गया है।",
+    "newPasswordTitle": "नया पासवर्ड चुनें",
+    "newPasswordPlaceholder": "नया पासवर्ड",
+    "save": "पासवर्ड सहेजें",
+    "saving": "सहेजा जा रहा है…",
+    "saved": "पासवर्ड अपडेट हो गया। आप यह टैब बंद कर सकते हैं।",
+    "back": "लॉग इन पर वापस",
+    "errorGeneric": "कुछ गड़बड़ हुई। कृपया दोबारा प्रयास करें।"
+  },
+  "waitlist": {
+    "placeholder": "your@email.com",
+    "cta": "प्रतीक्षा-सूची में जुड़ें",
+    "submitting": "सबमिट हो रहा है…",
+    "success": "धन्यवाद — हम जल्द संपर्क करेंगे।",
+    "error": "कुछ गड़बड़ हुई। कृपया दोबारा प्रयास करें।"
+  },
+  "reactions": {
+    "like": "पसंद",
+    "verify": "सत्यापित करें",
+    "save": "सहेजें",
+    "share": "शेयर करें",
+    "groupLabel": "प्रतिक्रियाएँ",
+    "keyboardHint": "कीबोर्ड: L · V · S · R"
+  },
+  "inspiration": {
+    "title": "प्रेरणाएँ",
+    "description": "दुनिया भर से सिद्ध उदाहरण जो Ideas, टेम्पलेट्स और मिशनों को प्रेरित कर सकते हैं।",
+    "metaDescription": "SevaPremi पर सत्यापित नागरिक प्रेरणाएँ देखें — सिद्ध उदाहरण जो पुन: उपयोगी समाधान बन सकते हैं।",
+    "shareNew": "प्रेरणा साझा करें",
+    "filters": {
+      "allCategories": "सभी श्रेणियाँ",
+      "allPlatforms": "सभी प्लेटफ़ॉर्म",
+      "searchPlaceholder": "प्रेरणाएँ खोजें…"
+    },
+    "platform": {
+      "youtube": "YouTube",
+      "x": "X",
+      "news": "समाचार",
+      "blog": "ब्लॉग",
+      "facebook": "Facebook",
+      "instagram": "Instagram",
+      "tiktok": "TikTok",
+      "other": "अन्य"
+    },
+    "card": {
+      "viewSource": "स्रोत देखें",
+      "verifiedBadge": "सत्यापित"
+    },
+    "emptyState": "अभी तक कोई सत्यापित प्रेरणा नहीं। पहले साझा करने वाले बनें।",
+    "detail": {
+      "backToList": "प्रेरणाएँ",
+      "source": "स्रोत",
+      "platform": "प्लेटफ़ॉर्म",
+      "categories": "श्रेणियाँ",
+      "localityTypes": "लागू होता है",
+      "viewSource": "मूल देखें",
+      "shareAnother": "एक और साझा करें",
+      "buildTemplate": "इससे Solution Blueprint बनाएँ"
+    },
+    "new": {
+      "title": "प्रेरणा साझा करें",
+      "description": "एक सिद्ध उदाहरण साझा करें — वीडियो, समाचार कहानी, या लेख — जो भारत में नागरिक कार्रवाई को प्रेरित कर सके।",
+      "step1Title": "URL पेस्ट करें",
+      "urlLabel": "स्रोत URL",
+      "urlPlaceholder": "https://youtube.com/watch?v=…",
+      "extractButton": "विवरण निकालें",
+      "extracting": "निकाल रहे हैं…",
+      "step2Title": "विवरण जोड़ें",
+      "titleLabel": "शीर्षक",
+      "titlePlaceholder": "इस प्रेरणा को एक पंक्ति में बताएँ",
+      "commentaryLabel": "यह प्रासंगिक क्यों है?",
+      "commentaryPlaceholder": "बताएँ कि यह उदाहरण भारतीय समुदायों पर कैसे लागू हो सकता है…",
+      "categoriesLabel": "प्रासंगिक श्रेणियाँ",
+      "localityTypesLabel": "किन स्थानीयता प्रकारों पर लागू होता है",
+      "platformLabel": "प्लेटफ़ॉर्म",
+      "creatorHandleLabel": "निर्माता हैंडल (वैकल्पिक)",
+      "submit": "समीक्षा के लिए सबमिट करें",
+      "submitting": "सबमिट हो रहा है…",
+      "successTitle": "सबमिट हो गया — धन्यवाद!",
+      "successBody": "आपकी प्रेरणा हमारी संपादकीय टीम द्वारा समीक्षा के बाद प्लेटफ़ॉर्म पर दिखाई देगी।",
+      "backToList": "प्रेरणाओं पर वापस जाएँ",
+      "errorGeneric": "कुछ गड़बड़ हुई। कृपया दोबारा प्रयास करें।",
+      "loginPrompt": "प्रेरणा साझा करने के लिए साइन इन करें।",
+      "inReviewNote": "प्रेरणाएँ सार्वजनिक रूप से प्रकट होने से पहले समीक्षा की जाती हैं।"
+    },
+    "localityTypes": {
+      "urban_ward": "शहरी वार्ड",
+      "rural_village": "ग्रामीण गाँव",
+      "panchayat": "पंचायत",
+      "taluka": "तालुका",
+      "district": "जिला",
+      "city": "शहर",
+      "state": "राज्य",
+      "national": "राष्ट्रीय"
+    },
+    "error": {
+      "loadFailed": "प्रेरणाएँ लोड नहीं हो सकीं।",
+      "detailFailed": "यह प्रेरणा लोड नहीं हो सकी।",
+      "newFailed": "फ़ॉर्म लोड नहीं हो सका।",
+      "retry": "दोबारा प्रयास करें",
+      "backToList": "प्रेरणाओं पर वापस जाएँ"
+    }
+  },
+  "idea": {
+    "tabLabel": "विचार",
+    "summaryLabel": "आपका विचार",
+    "summaryPlaceholder": "इस समस्या के समाधान के लिए अपना विचार लिखें…",
+    "summaryHint": "10–4000 अक्षर",
+    "formSubmit": "विचार सबमिट करें",
+    "formSubmitting": "सबमिट हो रहा है…",
+    "formSuccess": "विचार सबमिट हो गया — धन्यवाद!",
+    "formError": "कुछ गड़बड़ हुई। कृपया दोबारा प्रयास करें।",
+    "formErrorProblemNotFound": "यह समस्या अब उपलब्ध नहीं है।",
+    "formLoginPrompt": "विचार जोड़ने के लिए साइन इन करें।",
+    "emptyState": "अभी तक कोई विचार नहीं। पहले सुझाव देने वाले बनें।"
+  },
+  "localityDigest": {
+    "title": "लोकैलिटी डाइजेस्ट",
+    "metaDescription": "आपके स्थान में वास्तव में क्या हो रहा है — समस्याएँ, मिशन, और कहानियाँ — इस पर एक मुफ़्त साप्ताहिक नोट।",
+    "eyebrow": "मुफ़्त साप्ताहिक डाइजेस्ट",
+    "headline": "बताएँ आप कहाँ रहते हैं और हम आपको एक साप्ताहिक नोट भेजेंगे।",
+    "emailLabel": "आपका ईमेल",
+    "emailPlaceholder": "aap@example.com",
+    "localityLabel": "आपकी लोकैलिटी",
+    "localityPlaceholder": "लोकैलिटी चुनें (वैकल्पिक)",
+    "consentLabel": "SevaPremi के फीचर और अभियानों के बारे में अपडेट भेजें",
+    "submit": "मुफ़्त में सदस्यता लें",
+    "submitting": "सदस्यता हो रही है…",
+    "successTitle": "आप सदस्य हो गए — स्वागत है!",
+    "successBody": "जब आपकी लोकैलिटी में पर्याप्त गतिविधि होगी, तब हम पहला अंक भेजेंगे। हर ईमेल में अनसब्सक्राइब लिंक होगा।",
+    "privacyNote": "आपका ईमेल सुरक्षित रखा जाता है और किसी तीसरे पक्ष के साथ साझा नहीं किया जाता।",
+    "unsubscribe": {
+      "title": "सदस्यता रद्द",
+      "successBody": "आपको डाइजेस्ट से हटा दिया गया है। इस सदस्यता से और ईमेल नहीं आएंगे।",
+      "errorTitle": "लिंक पहचाना नहीं गया",
+      "errorBody": "यह लिंक अमान्य या पहले से उपयोग किया जा चुका है। अगर आपको अभी भी ईमेल आ रहे हैं तो हमसे संपर्क करें।",
+      "backToHome": "होम पर वापस जाएँ"
+    },
+    "error": {
+      "loadFailed": "यह पृष्ठ लोड नहीं हो सका।",
+      "retry": "पुनः प्रयास करें",
+      "backToHome": "होम पर वापस जाएँ"
+    }
+  },
+  "crisis": {
+    "onShift": "ड्यूटी पर संपादक",
+    "helplines": "हेल्पलाइन",
+    "helplinesSectionLabel": "आपातकालीन हेल्पलाइन",
+    "closed": "संकट समाप्त",
+    "closedTitle": "यह संकट स्थिति समाप्त हो गई है।",
+    "index": {
+      "title": "सक्रिय आपात अलर्ट",
+      "description": "भारत भर में सक्रिय संकटों की सत्यापित जानकारी और हेल्पलाइन।",
+      "empty": "अभी कोई सक्रिय संकट नहीं है।",
+      "viewDetails": "हेल्पलाइन देखें"
+    },
+    "error": {
+      "loadFailed": "यह पृष्ठ लोड नहीं हो सका।",
+      "retry": "पुनः प्रयास करें",
+      "backToHome": "होम पर वापस जाएँ"
+    }
+  },
+  "editorialInbox": {
+    "title": "संपादकीय इनबॉक्स",
+    "description": "हर AI सुझाव की समीक्षा करें और निर्णय लें।",
+    "pending": "लंबित",
+    "empty": "कतार में कोई सुझाव नहीं है।",
+    "selectItem": "सूची से एक सुझाव चुनें।",
+    "payload": "सामग्री",
+    "model": "मॉडल",
+    "cost": "लागत",
+    "created": "प्राप्त",
+    "decisionNote": "नोट (वैकल्पिक)",
+    "decisionNotePlaceholder": "निर्णय लॉग के लिए संदर्भ जोड़ें…",
+    "deciding": "सहेजा जा रहा है…",
+    "decisionRecorded": "निर्णय दर्ज किया गया।",
+    "decisionRecordedBody": "सुझाव की स्थिति अपडेट हो गई। सूची से दूसरा आइटम चुनें।",
+    "decision": {
+      "accept": "स्वीकार करें",
+      "reject": "अस्वीकार करें",
+      "escalate": "आगे भेजें",
+      "need_info": "अधिक जानकारी चाहिए"
+    },
+    "metricsLink": "मेट्रिक्स",
+    "metrics": {
+      "title": "मेट्रिक्स — पिछले 30 दिन",
+      "description": "प्रति-सतह इनबॉक्स स्वास्थ्य: हम कितनी जल्दी निर्णय लेते हैं, कितनी बार स्वीकार करते हैं, और प्रत्येक स्वीकृत सुझाव की लागत क्या है।",
+      "empty": "पिछले 30 दिनों में कोई सुझाव नहीं।",
+      "windowNote": "सभी विंडो वाले मेट्रिक्स अभी से 30 दिनों की रोलिंग अवधि का उपयोग करते हैं। विलंबता सुझाव बनने से लेकर संपादकीय निर्णय तक की वास्तविक समय है।",
+      "col": {
+        "surface": "सतह",
+        "suggestions30d": "सुझाव (30द)",
+        "pendingNow": "अभी लंबित",
+        "acceptRate": "स्वीकृति दर",
+        "acceptRateHint": "निर्णीत सुझावों के प्रतिशत के रूप में स्वीकृतियाँ (लंबित बाहर)।",
+        "p50": "p50 विलंबता",
+        "p50Hint": "सुझाव बनने से संपादकीय निर्णय तक का माध्य समय।",
+        "p90": "p90 विलंबता",
+        "p90Hint": "सुझाव बनने से संपादकीय निर्णय तक का 90वाँ-प्रतिशत समय।",
+        "costPerAccept": "लागत / स्वीकृति",
+        "totalCost30d": "कुल लागत (30द)"
+      }
+    }
+  },
+  "beSevapremi": {
+    "meta": {
+      "title": "सेवाप्रेमी क्यों जॉइन करें",
+      "description": "मिलकर भारत का भविष्य बनाएँ। एक स्थान, एक समय में। सेवाप्रेमी एक समस्या-समाधान प्रणाली है — पोस्टिंग प्लेटफ़ॉर्म नहीं।",
+      "ogTitle": "सेवाप्रेमी क्यों जॉइन करें",
+      "ogDescription": "10 भूमिकाएँ · 4 इंजन · 1 Charter। भारत के लिए एक समस्या-समाधान मंच।"
+    },
+    "hero": {
+      "eyebrow": "सेवाप्रेमी क्यों",
+      "title": "मिलकर भारत का भविष्य बनाएँ। एक स्थान, एक समय में।",
+      "body": "सेवाप्रेमी एक समस्या-समाधान प्रणाली है, पोस्टिंग प्लेटफ़ॉर्म नहीं। नागरिक स्थानीय समस्याएँ दर्ज करते हैं। Mission Circles सत्यापित समाधान आगे बढ़ाते हैं। परिणाम सार्वजनिक रूप से प्रकाशित होते हैं। विश्वास सत्यापित कार्य से बनता है।",
+      "primaryCta": "सेवाप्रेमी जॉइन करें",
+      "secondaryCta": "पहले समस्याएँ देखें"
+    },
+    "whatChanges": {
+      "title": "जब आप जुड़ते हैं तो भारत के लिए क्या बदलता है",
+      "lead": "हम जादू का वादा नहीं कर रहे। हम एक ऐसी प्रणाली का वादा कर रहे हैं जो काम करती है क्योंकि हर क़दम सार्वजनिक है।",
+      "items": {
+        "visibility": {
+          "title": "समस्याएँ दिखाई देती हैं",
+          "body": "जो पहले WhatsApp समूहों में था, अब उसका सार्वजनिक रिकॉर्ड है — स्थान, साक्ष्य और स्पष्ट अगले क़दम के साथ।"
+        },
+        "verifiedEffort": {
+          "title": "प्रयास सत्यापित होता है",
+          "body": "हर कार्य दर्ज होता है। हर दावा जाँचा जाता है। विश्वास आपके किए कार्य से बनता है, कही गई बातों से नहीं।"
+        },
+        "realStakeholders": {
+          "title": "असली Stakeholders आते हैं",
+          "body": "RWAs, पंचायत, NGOs, स्कूल, अस्पताल — उन समस्याओं से जोड़े गए जिन्हें वे वास्तव में हल कर सकते हैं।"
+        },
+        "compounding": {
+          "title": "समाधान बढ़ते हैं",
+          "body": "सफल मिशन पुन: उपयोग योग्य टेम्पलेट बनते हैं। अगला स्थान वहाँ से शुरू होता है जहाँ पिछला समाप्त हुआ।"
+        }
+      }
+    },
+    "personas": {
+      "title": "मंच पर अपनी भूमिका चुनें",
+      "lead": "एक व्यक्ति कई भूमिकाएँ रख सकता है। आज जो करना चाहते/चाहती हैं उससे मिलती-जुलती चुनें — बाद में बदल सकते/सकती हैं।",
+      "items": {
+        "citizen": {
+          "label": "जागरूक नागरिक",
+          "body": "अपने आसपास की समस्याएँ देखें। प्रतिक्रिया दें। पुष्टि करें।"
+        },
+        "activist": {
+          "label": "एक्टिविस्ट / स्वयंसेवक",
+          "body": "मौजूदा मिशनों में जुड़ें। उपस्थित हों।"
+        },
+        "connector": {
+          "label": "Connector",
+          "body": "निवासियों और नेटवर्क को जुटाएँ।"
+        },
+        "changeleader": {
+          "label": "Changeleader",
+          "body": "अपने क्षेत्र में Mission Circle का नेतृत्व करें।"
+        },
+        "expert": {
+          "label": "विषय विशेषज्ञ",
+          "body": "Solution Blueprints को सत्यापित या रचें।"
+        },
+        "stakeholder_rep": {
+          "label": "Stakeholder प्रतिनिधि",
+          "body": "NGO / सरकार / पंचायत / RWA / स्कूल / अस्पताल।"
+        },
+        "donor": {
+          "label": "दानदाता / फंडर",
+          "body": "सत्यापित मिशनों के लिए वचनबद्ध हों।"
+        },
+        "inspiration_curator": {
+          "label": "Inspiration Curator",
+          "body": "सिद्ध बाहरी कंटेंट साझा करें।"
+        },
+        "researcher": {
+          "label": "शोधकर्ता / पत्रकार",
+          "body": "डेटा, पैटर्न और कहानियाँ खोजें।"
+        },
+        "beneficiary": {
+          "label": "लाभार्थी",
+          "body": "जिनकी मदद हो रही है — आपकी आवाज़ सबसे ज़रूरी है।"
+        }
+      }
+    },
+    "engines": {
+      "title": "चार इंजन, एक मंच",
+      "lead": "हर दिखाई देने वाली कार्रवाई के पीछे इन चार इंजनों में से एक है। यह जानना समझाता है कि सेवाप्रेमी ऐसे क्यों व्यवहार करता है।",
+      "items": {
+        "matching": {
+          "title": "Matching Engine",
+          "body": "व्यक्तिगत फ़ीड। इनपुट: स्थान, भूमिकाएँ, उद्देश्य। आउटपुट: आपके लिए रैंक की गई समस्याएँ और मिशन।"
+        },
+        "trust": {
+          "title": "Trust Engine",
+          "body": "प्राथमिकता और दृश्यता। इनपुट: समर्थन, प्रतिक्रियाएँ, विशेषज्ञ सत्यापन, ताज़गी। आउटपुट: कौन-सा कार्य पहले उभरता है।"
+        },
+        "cta": {
+          "title": "CTA Engine",
+          "body": "स्मार्ट दृश्यता। एक ही समस्या अलग-अलग भूमिकाओं को अलग कार्य दिखाती है — नागरिक, विशेषज्ञ, दानदाता, Connector।"
+        },
+        "endorsement": {
+          "title": "Endorsement Engine",
+          "body": "साक्ष्य-सहित भारित समर्थन, पूर्ण ऑडिट ट्रेल के साथ। निरस्तीकरण नई पंक्तियाँ बनाते हैं; कुछ हटाया नहीं जाता।"
+        }
+      }
+    },
+    "youGet": {
+      "title": "जॉइन करने पर आपको क्या मिलता है",
+      "lead": "ईमानदार सूची। कोई निगरानी नहीं। कोई अपसेल नहीं। कोई पेवॉल नहीं।",
+      "items": {
+        "profile": "आपके क्षेत्र, भूमिका और योगदान के साथ एक सत्यापित प्रोफ़ाइल।",
+        "feed": "एक स्थान-आधारित फ़ीड जो जानता है कि आसपास क्या है और आपको क्या ज़रूरी है।",
+        "missions": "जुड़ने, फंड देने या नेतृत्व करने के लिए असली मिशन — पहले से विशेषज्ञों द्वारा जाँचे गए।",
+        "noSurveillance": "कोई थर्ड-पार्टी ट्रैकर नहीं। डेटा बेचा नहीं जाता। PII कॉलम-स्तर पर एन्क्रिप्टेड।",
+        "trackRecord": "एक सार्वजनिक, सत्यापन-योग्य ट्रैक रिकॉर्ड जो समय के साथ आपकी नागरिक विश्वसनीयता बनाता है।"
+      }
+    },
+    "charter": {
+      "title": "Charter क्या कहता है",
+      "lead": "पाँच नियम जो हम नहीं तोड़ेंगे। बाक़ी मंच इन्हीं से आकार लेता है।",
+      "items": {
+        "nonCustody": "सेवाप्रेमी दान की गई राशि कभी अपने पास नहीं रखती। दान सीधे दानदाता से NGO तक जाता है।",
+        "antiMlm": "किसी और सदस्य की भर्ती से आपको कोई वित्तीय लाभ नहीं। केवल आपके अपने परिणाम आपको श्रेय देते हैं।",
+        "noPolitical": "किसी भी साथी या Steward के लिए पिछले 5 वर्षों में कोई सक्रिय चुनावी या दलीय भूमिका नहीं।",
+        "religionNeutral": "साझेदारी परिसर और अभ्यास स्तर पर, कभी सैद्धांतिक स्तर पर नहीं।",
+        "public": "विश्वास-संबंधी निर्णय दर्ज और ऑडिट-योग्य हैं। मंच समझाता है कि क्या और क्यों बदला।"
+      },
+      "readMore": "पूरा Charter पढ़ें"
+    },
+    "finalCta": {
+      "title": "शुरू करने को तैयार हैं?",
+      "body": "अपना स्थान चुनें, भूमिका चुनें, समस्या चुनें — हम वहाँ से आगे ले जाएँगे।",
+      "primaryCta": "सेवाप्रेमी जॉइन करें",
+      "secondaryCta": "पहले समस्याएँ देखें"
+    }
+  },
+  "privacy": {
+    "eyebrow": "गोपनीयता",
+    "title": "सेवाप्रेमी पर गोपनीयता",
+    "summary": "सेवाप्रेमी आपकी व्यक्तिगत जानकारी कैसे संभालता है।",
+    "lastUpdated": "अंतिम अद्यतन: {date}",
+    "placeholder": {
+      "intro": "यह पृष्ठ एक प्लेसहोल्डर है जब तक संपादकीय गोपनीयता नीति को अंतिम रूप देता है। नीचे दिए सिद्धांत पर हम पहले से ही काम करते हैं।",
+      "section1Title": "हम क्या इकट्ठा करते हैं",
+      "section1Body": "केवल वह जो मंच चलाने के लिए ज़रूरी है: आपकी दी हुई खाता जानकारी, आपका प्रकाशित कंटेंट, और न्यूनतम संकेत जो Matching और Trust इंजन चलाते हैं। PII (फ़ोन, ईमेल, पूरा पता) कॉलम स्तर पर एन्क्रिप्टेड है।",
+      "section2Title": "हम कभी क्या नहीं करते",
+      "section2Body": "हम आपका डेटा नहीं बेचते। थर्ड-पार्टी विज्ञापन ट्रैकर नहीं चलाते। दान की गई राशि नहीं रखते। बिना स्पष्ट सहमति या क़ानूनी बाध्यता के राजनीतिक दलों या सरकारी निकायों से जानकारी साझा नहीं करते।",
+      "section3Title": "आपके अधिकार",
+      "section3Body": "आप अपना डेटा निर्यात कर सकते/सकती हैं, खाता हटा सकते/सकती हैं, और किसी भी समय सहमति वापस ले सकते/सकती हैं। डेटा अनुरोध के लिए info@sevapremi.org पर संपर्क करें।",
+      "editorialNote": "यह पृष्ठ हमारी क़ानूनी टीम द्वारा अंतिम रूप दिया जा रहा है। पूरी नीति जल्द ही इस प्लेसहोल्डर की जगह लेगी।"
+    }
+  },
+  "terms": {
+    "eyebrow": "शर्तें",
+    "title": "उपयोग की शर्तें",
+    "summary": "सेवाप्रेमी के उपयोग को नियंत्रित करने वाले नियम।",
+    "lastUpdated": "अंतिम अद्यतन: {date}",
+    "placeholder": {
+      "intro": "यह पृष्ठ एक प्लेसहोल्डर है जब तक संपादकीय शर्तों को अंतिम रूप देता है। नीचे दिए सिद्धांतों पर हम पहले से काम करते हैं।",
+      "section1Title": "आप क्या कर सकते/सकती हैं",
+      "section1Body": "मंच ब्राउज़ करें, मिशनों में जुड़ें, सत्यापित कार्य के लिए फंड दें, Solution Blueprints रचें, और नागरिक समस्याओं के सार्वजनिक रिकॉर्ड में योगदान करें।",
+      "section2Title": "आपको क्या नहीं करना चाहिए",
+      "section2Body": "ग़लत, भ्रामक या हानिकारक कंटेंट पोस्ट करना। दूसरों का प्रतिरूपण। मंच का उपयोग किसी व्यक्ति या समूह को परेशान करने के लिए। सत्यापन प्रणालियों को बाइपास करने का प्रयास। पक्षपाती राजनीतिक प्रचार के लिए मंच का उपयोग।",
+      "section3Title": "हम क्या कर सकते हैं",
+      "section3Body": "इन शर्तों का उल्लंघन करने वाला कंटेंट हटा सकते हैं, मंच का दुरुपयोग करने वाले खातों को निलंबित कर सकते हैं, और उचित सूचना के साथ इन शर्तों को अपडेट कर सकते हैं। हम आपको चौंकाने वाले तरीक़े से चुपचाप नियम नहीं बदलेंगे।",
+      "editorialNote": "यह पृष्ठ हमारी क़ानूनी टीम द्वारा अंतिम रूप दिया जा रहा है। पूरी शर्तें जल्द ही इस प्लेसहोल्डर की जगह लेंगी।"
+    }
+  },
+  "landing": {
+    "beASevaPremi": {
+      "meta": {
+        "title": "सेवा-प्रेमी बनिए — 10 घंटे। 5 किलोमीटर। 1 भारत।",
+        "description": "अपने 5 किमी की ज़िम्मेदारी लीजिए। हफ़्ते में 10 घंटे। कोई फीस नहीं। आज से शुरुआत कीजिए।"
+      },
+      "hero": {
+        "headline": "सेवा-प्रेमी बनिए",
+        "subline": "10 घंटे। 5 किलोमीटर। 1 भारत।",
+        "body1": "हर गली, हर गाँव, हर मोहल्ले में कहानियाँ हैं।",
+        "body2": "कोई बच्चा स्कूल नहीं जा रहा। कोई बुज़ुर्ग अकेला है। कोई जानवर भूखा है। कोई नाला भरा पड़ा है।",
+        "body3": "आप देखते हैं। और आगे बढ़ जाते हैं।",
+        "body4": "बस यही बदलना है।",
+        "ctaPrimary": "सेवा-प्रेमी बनिए — मुफ़्त जुड़िए",
+        "perk1": "2 मिनट का साइनअप",
+        "perk2": "पहले दिन का मिशन मिलेगा",
+        "perk3": "अपने 5 किमी का नक्शा खुलेगा"
+      },
+      "deal": {
+        "heading": "सीधी बात — Simple है",
+        "items": {
+          "hours": {
+            "title": "10 घंटे / हफ़्ता",
+            "blurb": "बस इतना ही। आप तय कीजिए कब देना है।"
+          },
+          "radius": {
+            "title": "5 किलोमीटर",
+            "blurb": "अपने घर के आस-पास। वहीं जहाँ आप पहले से होते हैं।"
+          },
+          "flexible": {
+            "title": "रोज़ या वीकेंड",
+            "blurb": "सुबह, शाम, रविवार — आप के हिसाब से। आप की ज़िंदगी, आप की रफ़्तार।"
+          }
+        }
+      },
+      "firstDay": {
+        "heading": "पहला दिन — क्या करना है?",
+        "subheading": "सिर्फ़ 30 मिनट। बस इतना ही।",
+        "steps": {
+          "one": {
+            "title": "अपने 5 किमी में 3 चीज़ें देखिए",
+            "items": {
+              "problem": "एक समस्या (टूट-फूट, कचरा, कोई चीज़ जो ग़लत लग रही है)",
+              "good": "एक अच्छा काम (जो कोई चुपचाप कर रहा है)",
+              "person": "एक इंसान (जो अपने तरीक़े से कुछ कर रहा है)"
+            }
+          },
+          "two": {
+            "title": "फ़ोटो, आवाज़ या टेक्स्ट में शेयर कीजिए",
+            "blurb": "ऐप खोलिए, एक टैप। बस। लंबा कुछ लिखने की ज़रूरत नहीं।"
+          },
+          "three": {
+            "title": "आप शुरू कर चुके हैं",
+            "blurb": "पहला दिन हो गया। आप अब सेवा-प्रेमी हैं। बाक़ी काम यहाँ से आगे चलेगा।"
+          }
+        }
+      },
+      "types": {
+        "heading": "हर गली में अलग-अलग तरह के लोग होते हैं",
+        "subline": "हर इंसान इनमें से 2–3 होता है। कभी हम देखते हैं। कभी बोलते हैं। कभी करते हैं।",
+        "prompt": "आज आप किस ज़ोन में हैं?",
+        "items": {
+          "problem_creator": {
+            "name": "Problem Creator",
+            "blurb": "कचरा फेंकता है। सिस्टम नज़रअंदाज़ करता है।"
+          },
+          "silent_supporter": {
+            "name": "Silent Supporter",
+            "blurb": "ख़ुद ग़लत नहीं करता, पर रोकता भी नहीं।"
+          },
+          "commentator": {
+            "name": "Commentator",
+            "blurb": "WhatsApp पर हल देता है। ज़मीन पर नहीं।"
+          },
+          "showcase_creator": {
+            "name": "Showcase Creator",
+            "blurb": "थोड़ा करता है, ज़्यादा दिखाता है।"
+          },
+          "observer": {
+            "name": "Observer",
+            "blurb": "सब देखता है। सोचता है — कोई और करेगा।"
+          },
+          "voice_raiser": {
+            "name": "Voice Raiser",
+            "blurb": "लोगों को जगाता है। कभी अजीब लगता है — पर ज़रूरी है।"
+          },
+          "action_taker": {
+            "name": "Action Taker",
+            "blurb": "चुपचाप आता है। काम करता है।"
+          },
+          "ground_worker": {
+            "name": "Ground Worker",
+            "blurb": "कोई नाम नहीं जानता। पर असली बदलाव यहीं होता है।"
+          }
+        },
+        "closing": "कोई जजमेंट नहीं। सब कभी-न-कभी 2–3 ज़ोन में रहे हैं।"
+      },
+      "progression": {
+        "heading": "कोई परमानेंट नहीं है",
+        "subline": "हर हफ़्ते एक क़दम आगे:",
+        "ladder": {
+          "observe": "Observer",
+          "voice": "Voice",
+          "action": "Action",
+          "ground": "Ground Work"
+        },
+        "footnote": "आज Observer हैं? ठीक है। अगले हफ़्ते Voice। उसके बाद Action। फिर Ground। यही रास्ता है।"
+      },
+      "inclusivity": {
+        "heading": "सब के लिए जगह है",
+        "body": "बच्चा हो, युवा हो, या बुज़ुर्ग — गाँव हो या शहर — हर किसी के पास 10 घंटे होते हैं जो भारत बदल सकते हैं।"
+      },
+      "finalCta": {
+        "heading": "आज से शुरू कीजिए",
+        "subline": "परफ़ेक्ट बनना ज़रूरी नहीं। बस कल से थोड़ा बेहतर बनना है।",
+        "button": "सेवा-प्रेमी बनिए",
+        "intentLabel": "या सीधे शुरू कीजिए:",
+        "intents": {
+          "observe": "अपने इलाक़े को observe कीजिए",
+          "report": "पहला issue report कीजिए",
+          "group": "लोकल ग्रुप join कीजिए"
+        }
+      },
+      "stickyCta": {
+        "button": "सेवा-प्रेमी बनिए"
+      },
+      "tagline": "सेवा-प्रेमी — उन लोगों ने बनाया जो इंतज़ार करते-करते थक गए।",
+      "error": {
+        "message": "इस पन्ने को लोड करने में कुछ गड़बड़ हुई। आपके 5 किमी अभी भी वहीं हैं — दोबारा कोशिश कीजिए।",
+        "tryAgain": "दोबारा कोशिश",
+        "home": "होम"
+      }
+    }
+  },
+  "saathiApplication": {
+    "meta": {
+      "title": "सेवा-प्रेमी साथी फ़ेलोशिप के लिए आवेदन करें",
+      "description": "सेवा-प्रेमी साथी फ़ेलोशिप के लिए अपना पूरा आवेदन जमा करें — पहचान, वीडियो परिचय, अवधि और कौशल। एक सेवा-प्रेमी मेंटर आपका आवेदन देखेगा।",
+      "ogTitle": "आवेदन — सेवा-प्रेमी साथी फ़ेलोशिप",
+      "ogDescription": "साथी फ़ेलोशिप का पूरा आवेदन फ़ॉर्म।"
+    },
+    "hero": {
+      "eyebrow": "आवेदन",
+      "title": "सेवा-प्रेमी साथी बनने के लिए आवेदन करें।",
+      "body": "यह पूरा आवेदन है। जमा करने के बाद एक सेवा-प्रेमी मेंटर इसे देखेगा। स्वीकृत होने पर आपको एक ऑफ़र लेटर मिलेगा जिसे आप अपने डैशबोर्ड से डाउनलोड कर सकते हैं।",
+      "loginRequired": "आवेदन करने से पहले आपको साइन इन करना होगा।",
+      "loginCta": "जारी रखने के लिए साइन इन करें"
+    },
+    "sections": {
+      "identity": {
+        "title": "आपके बारे में",
+        "lead": "अपना वही कानूनी नाम लिखें जो आधार पर है।"
+      },
+      "documents": {
+        "title": "दस्तावेज़",
+        "lead": "आधार निजी रखा जाता है — केवल सेवा-प्रेमी मेंटर और एडमिन ही स्कैन देख सकते हैं। आपकी फ़ोटो स्वीकृति के बाद आपके सार्वजनिक साथी प्रोफ़ाइल पर दिखेगी।",
+        "aadhaarNote": "हम केवल आख़िरी 4 अंक और स्कैन की हुई तस्वीर रखते हैं। हम आपसे पूरे 12 अंक नहीं माँगते।",
+        "photoNote": "हाल की, साफ़, चौकोर तस्वीर बेहतर होगी। 2 MB तक।",
+        "videoNote": "60-90 सेकंड का वीडियो Google Drive, YouTube, Vimeo या Loom पर अपलोड करें और सार्वजनिक लिंक पेस्ट करें। बताइए कि आप यह काम क्यों करना चाहते हैं।"
+      },
+      "fellowship": {
+        "title": "आपकी फ़ेलोशिप योजना",
+        "lead": "बताइए आप कितना समय दे सकते हैं और क्या लाते हैं। एडमिन स्वीकृति के समय अवधि बदल भी सकते हैं।"
+      },
+      "story": {
+        "title": "आपकी कहानी",
+        "lead": "यह काम क्यों, और पहले की कोई सामुदायिक सहभागिता। ठोस लिखें।"
+      },
+      "confirm": {
+        "title": "पुष्टि",
+        "lead": "ये सब सेवा-प्रेमी साथियों के लिए ज़रूरी शर्तें हैं।"
+      }
+    },
+    "fields": {
+      "legalFullName": "कानूनी नाम (आधार के अनुसार)",
+      "legalFullNamePlaceholder": "पहला मध्य अंतिम",
+      "phone": "फ़ोन",
+      "phonePlaceholder": "+91 9876543210",
+      "email": "ईमेल",
+      "emailPlaceholder": "you@example.com",
+      "dateOfBirth": "जन्म तिथि (वैकल्पिक)",
+      "aadhaarLast4": "आधार — आख़िरी 4 अंक",
+      "aadhaarLast4Placeholder": "1234",
+      "aadhaarFile": "आधार अपलोड करें (PDF / JPG / PNG, 5 MB तक)",
+      "photoFile": "अपनी फ़ोटो अपलोड करें (JPG / PNG, 2 MB तक)",
+      "videoIntroUrl": "वीडियो परिचय का लिंक (Google Drive / YouTube / Vimeo / Loom)",
+      "videoIntroUrlPlaceholder": "https://drive.google.com/file/d/...",
+      "proposedDurationMonths": "आप कितने महीने दे सकते हैं?",
+      "proposedHoursPerWeek": "हर सप्ताह कितने घंटे?",
+      "keySkills": "आपके मुख्य कौशल (10 तक, अल्पविराम से अलग)",
+      "keySkillsPlaceholder": "facilitation, hindi, photography, school outreach",
+      "localityText": "आपका क्षेत्र / इलाक़ा",
+      "localityTextPlaceholder": "वार्ड 12, बेंगलूरु — या बीर, हिमाचल प्रदेश",
+      "whyText": "आप साथी क्यों बनना चाहते हैं?",
+      "whyTextPlaceholder": "ठोस लिखें — आप अपने इलाक़े में क्या बदलाव लाना चाहते हैं और क्यों अभी?",
+      "pastCommunityWorkText": "कोई पिछला सामुदायिक काम? (वैकल्पिक)",
+      "charterRead": "मैंने सेवा-प्रेमी चार्टर पढ़ा है और मैं उससे सहमत हूँ।",
+      "noPoliticalRole": "मेरा कोई सक्रिय चुनावी या राजनीतिक-पार्टी से जुड़ाव नहीं है, और पिछले 5 साल में भी नहीं रहा है।",
+      "age18Plus": "मैं पुष्टि करता/करती हूँ कि मेरी उम्र 18 या उससे ज़्यादा है।",
+      "charterLink": "चार्टर पढ़ें →"
+    },
+    "submit": "आवेदन जमा करें",
+    "submitting": "जमा कर रहे हैं…",
+    "error": {
+      "loginRequired": "आवेदन जमा करने से पहले साइन इन करें।",
+      "duplicate": "आपका एक सक्रिय आवेदन पहले से है। नया जमा करने के लिए पहले उसे वापस लें।",
+      "uploadFailed": "फ़ाइल अपलोड नहीं हो सकी। दोबारा कोशिश करें या अलग फ़ॉर्मैट इस्तेमाल करें।",
+      "validation": "कृपया ज़रूरी फ़ील्ड पूरे करें।",
+      "fileTooLarge": "फ़ाइल बहुत बड़ी है।",
+      "fileType": "यह फ़ाइल टाइप स्वीकार नहीं है।",
+      "generic": "कुछ गड़बड़ हुई। कृपया दोबारा कोशिश करें।"
+    },
+    "success": {
+      "title": "आवेदन प्राप्त हुआ",
+      "body": "एक सेवा-प्रेमी मेंटर आपका आवेदन देखेगा। स्थिति आप अपने डैशबोर्ड से देख सकते हैं। अभी हम ईमेल नहीं भेजते — कृपया लॉगिन करके देखें।",
+      "dashboardCta": "मेरा डैशबोर्ड",
+      "homeCta": "होम पर वापस"
+    }
+  },
+  "saathiDashboard": {
+    "meta": {
+      "title": "मेरा साथी आवेदन",
+      "description": "अपने सेवा-प्रेमी साथी फ़ेलोशिप आवेदन की स्थिति देखें।"
+    },
+    "title": "मेरा साथी आवेदन",
+    "lead": "अपने आवेदन की स्थिति यहाँ देखें। स्वीकृति के बाद आपका ऑफ़र लेटर यहाँ डाउनलोड करने के लिए दिखेगा।",
+    "noApplication": {
+      "title": "आपने अभी आवेदन नहीं किया है",
+      "body": "साथी फ़ेलोशिप समीक्षा शुरू करने के लिए अपना आवेदन जमा करें।",
+      "cta": "अभी आवेदन करें"
+    },
+    "loginRequired": {
+      "title": "अपना आवेदन देखने के लिए साइन इन करें",
+      "cta": "साइन इन"
+    },
+    "status": {
+      "submitted": "जमा हुआ — मेंटर के उठाने का इंतज़ार",
+      "under_review": "एक सेवा-प्रेमी मेंटर समीक्षा कर रहे हैं",
+      "approved": "स्वीकृत — आपका ऑफ़र लेटर तैयार है",
+      "rejected": "इस बार स्वीकार नहीं हुआ",
+      "withdrawn": "आपने यह आवेदन वापस ले लिया",
+      "completion_requested": "मेंटर की पूर्णता पुष्टि का इंतज़ार",
+      "completed": "पूरा — आपका प्रमाण-पत्र तैयार है",
+      "expired": "अवधि पूरी हुई बिना समापन के"
+    },
+    "fields": {
+      "submittedAt": "जमा करने की तारीख़",
+      "status": "स्थिति",
+      "proposedDurationMonths": "प्रस्तावित अवधि",
+      "proposedHoursPerWeek": "प्रस्तावित घंटे/सप्ताह",
+      "approvedDurationMonths": "स्वीकृत अवधि",
+      "approvedHoursPerWeek": "स्वीकृत घंटे/सप्ताह",
+      "mentor": "मेंटर",
+      "rejectionReason": "कारण"
+    },
+    "withdraw": {
+      "title": "यह आवेदन वापस लें",
+      "body": "जो आवेदन अभी समीक्षा में है उसे आप वापस ले सकते हैं। वापस लेने के बाद आप नया आवेदन कर सकते हैं।",
+      "cta": "आवेदन वापस लें",
+      "confirm": "क्या आप पक्के हैं? यह वापस नहीं किया जा सकता।",
+      "submitting": "वापस ले रहे हैं…",
+      "success": "आवेदन वापस ले लिया गया।",
+      "error": "आवेदन वापस नहीं हो सका। कृपया दोबारा कोशिश करें।"
+    },
+    "requestCompletion": {
+      "title": "पूर्णता का अनुरोध करें",
+      "body": "जब आपका फ़ेलोशिप काम पूरा हो जाए, पूर्णता का अनुरोध करें। आपके मेंटर समीक्षा करेंगे और या तो प्रमाण-पत्र जारी करेंगे या टिप्पणी के साथ वापस भेज देंगे।",
+      "cta": "पूर्णता का अनुरोध",
+      "hoursLabel": "कुल लॉग किए गए घंटे",
+      "hoursHelp": "स्व-घोषित। मेंटर स्वीकृति से पहले देखेंगे।",
+      "confirm": "अनुरोध जमा करें",
+      "cancel": "रद्द",
+      "invalidHours": "घंटे 0 से 5000 के बीच पूर्ण संख्या होने चाहिए।",
+      "errorNotEligible": "यह आवेदन पूर्णता-अनुरोध के लिए पात्र नहीं है।",
+      "errorGeneric": "जमा नहीं हो सका। कृपया दोबारा कोशिश करें।"
+    },
+    "awaitingMentor": {
+      "title": "मेंटर की पुष्टि का इंतज़ार",
+      "body": "आपने पूर्णता का अनुरोध भेज दिया है। मेंटर समीक्षा कर के स्वीकार करेंगे या टिप्पणी के साथ वापस करेंगे।"
+    },
+    "offerLetter": {
+      "title": "ऑफ़र लेटर",
+      "pending": "ऑफ़र लेटर बन रहा है — एक मिनट में फिर देखें।",
+      "download": "ऑफ़र लेटर डाउनलोड करें (PDF)"
+    },
+    "certificate": {
+      "title": "पूर्णता प्रमाण-पत्र",
+      "download": "प्रमाण-पत्र डाउनलोड करें (PDF)"
+    },
+    "duration": {
+      "months": "{count, plural, =1 {1 महीना} other {# महीने}}"
+    },
+    "hours": {
+      "perWeek": "{count, plural, =1 {1 घं/सप्ताह} other {# घं/सप्ताह}}"
+    }
+  },
+  "saathiAdminApplications": {
+    "title": "साथी आवेदन — एडमिन क्यू",
+    "lead": "साथी फ़ेलोशिप आवेदन देखें, स्वीकार या अस्वीकार करें। केवल saathi_admin / content_admin / editorial के लिए।",
+    "filterAriaLabel": "स्थिति के अनुसार आवेदन फ़िल्टर करें",
+    "empty": "इस फ़िल्टर के लिए अभी कोई आवेदन नहीं।",
+    "proposed": "प्रस्तावित: {months} माह · {hours} घं/सप्ताह",
+    "filters": {
+      "all": "सभी"
+    },
+    "status": {
+      "submitted": "नया",
+      "under_review": "समीक्षा में",
+      "approved": "स्वीकृत",
+      "rejected": "अस्वीकृत",
+      "withdrawn": "वापस",
+      "completion_requested": "पूर्णता अनुरोधित",
+      "completed": "पूरा",
+      "expired": "अवधि समाप्त"
+    },
+    "detail": {
+      "backToQueue": "क्यू पर वापस",
+      "appReference": "Ref #{ref}",
+      "viewAadhaar": "आधार स्कैन देखें",
+      "aadhaarAuditNote": "हर आधार-व्यू audit_log में दर्ज होता है।",
+      "offerLetterTitle": "ऑफ़र लेटर",
+      "offerLetterDownload": "ऑफ़र लेटर डाउनलोड करें (PDF)",
+      "certificateTitle": "पूर्णता प्रमाण-पत्र",
+      "certificateDownload": "प्रमाण-पत्र डाउनलोड करें (PDF)",
+      "approvedAt": "{when} को {by} ने स्वीकार किया।",
+      "rejectedAt": "{when} को {by} ने अस्वीकार किया।",
+      "mentor": "मेंटर: {name}",
+      "months": "{count, plural, =1 {1 महीना} other {# महीने}}",
+      "hoursPerWeek": "{count, plural, =1 {1 घं/सप्ताह} other {# घं/सप्ताह}}",
+      "sections": {
+        "identity": "पहचान",
+        "fellowship": "फ़ेलोशिप योजना",
+        "story": "कहानी",
+        "decision": "निर्णय इतिहास"
+      },
+      "fields": {
+        "phone": "फ़ोन",
+        "email": "ईमेल",
+        "locality": "इलाक़ा",
+        "dateOfBirth": "जन्म तिथि",
+        "aadhaarLast4": "आधार (आख़िरी 4)",
+        "aadhaarScan": "आधार स्कैन",
+        "proposedDuration": "प्रस्तावित अवधि",
+        "proposedHours": "प्रस्तावित घंटे/सप्ताह",
+        "approvedDuration": "स्वीकृत अवधि",
+        "approvedHours": "स्वीकृत घंटे/सप्ताह",
+        "skills": "कौशल",
+        "videoIntro": "वीडियो परिचय",
+        "why": "साथी क्यों?",
+        "pastWork": "पिछला सामुदायिक काम"
+      }
+    },
+    "actions": {
+      "startReviewTitle": "समीक्षा शुरू करें",
+      "startReviewLead": "यह आवेदन उठाइए। आवेदक को अब “समीक्षा में” दिखेगा।",
+      "startReviewCta": "समीक्षा शुरू करें",
+      "approveTitle": "स्वीकार करें और मेंटर बनें",
+      "approveTitleNote": "",
+      "approveLead": "स्वीकार करते ही अवधि और घंटे तय होते हैं, और आप इस साथी के मेंटर बन जाते हैं। केवल आप ही उनकी पूर्णता स्वीकार कर सकेंगे।",
+      "approveCta": "स्वीकार करें",
+      "approveDurationLabel": "स्वीकृत अवधि (महीने, 1–12)",
+      "approveHoursLabel": "स्वीकृत घंटे/सप्ताह (5–50)",
+      "approveConfirm": "स्वीकृति की पुष्टि",
+      "rejectTitle": "आवेदन अस्वीकार करें",
+      "rejectLead": "एक कारण लिखिए जो आवेदक को निर्णय समझा सके। यह उन्हें अपने डैशबोर्ड में दिखेगा।",
+      "rejectCta": "अस्वीकार करें",
+      "rejectReasonLabel": "अस्वीकृति का कारण",
+      "rejectReasonPlaceholder": "ठोस लिखिए। बताइए कि आगे आवेदन को मज़बूत बनाने के लिए वे क्या कर सकते हैं।",
+      "rejectReasonHelp": "कम से कम 10 अक्षर, अधिकतम 1000।",
+      "rejectionTooShort": "कम से कम कुछ वाक्य लिखिए।",
+      "rejectConfirm": "अस्वीकृति की पुष्टि",
+      "cancel": "रद्द करें",
+      "completionAwaitingMentorTitle": "मेंटर की पुष्टि का इंतज़ार",
+      "completionAwaitingMentorBody": "केवल नियुक्त मेंटर पूर्णता स्वीकार कर सकते हैं। यदि आप मेंटर नहीं हैं, उनके लिए नोट छोड़ें।",
+      "completionApproveTitle": "पूर्णता स्वीकार करें",
+      "completionApproveLead": "आवेदक ने {hours} घंटे लॉग किए हैं और पूर्णता का अनुरोध कर रहे हैं। स्वीकार करते ही डिजिटल-सत्यापन योग्य प्रमाण-पत्र जारी होगा।",
+      "completionApproveCta": "पूर्णता स्वीकार करें और प्रमाण-पत्र जारी करें",
+      "completionRevertTitle": "और काम के लिए वापस भेजें",
+      "completionRevertLead": "अगर आवेदक को पूर्णता से पहले और काम करना चाहिए, तो अनुरोध वापस भेज दीजिए। वे बाद में और घंटों के साथ दोबारा अनुरोध कर सकते हैं।",
+      "completionRevertCta": "स्वीकृत स्थिति में वापस ले जाएँ",
+      "completionRevertConfirm": "क्या यह अनुरोध आवेदक को वापस भेज दें?"
+    },
+    "reassign": {
+      "title": "मेंटर बदलें",
+      "lead": "सुपर-एडमिन ओवरराइड। तब इस्तेमाल कीजिए जब मौजूदा मेंटर सेवा-प्रेमी छोड़ चुके हैं या समीक्षा नहीं कर पा रहे। हर बदलाव audit_log में दर्ज होता है।",
+      "cta": "मेंटर बदलें",
+      "newMentorLabel": "नया मेंटर चुनिए",
+      "newMentorPlaceholder": "एक सक्रिय saathi_admin / super_admin चुनें…",
+      "noCandidates": "और कोई पात्र मेंटर उपलब्ध नहीं। पहले किसी को saathi_admin अधिकार दीजिए।",
+      "confirmCta": "बदलाव की पुष्टि",
+      "confirm": "क्या आप पक्के हैं? यह audit_log में दर्ज होगा।",
+      "cancel": "रद्द",
+      "errorPick": "पहले एक नया मेंटर चुनिए।",
+      "errorSame": "यह तो पहले से ही मौजूदा मेंटर हैं।"
+    }
+  },
+  "saathiAdminMentees": {
+    "title": "मेरे मेंटी",
+    "lead": "जिनके आप मेंटर हैं — पूर्णता-अनुरोध सबसे ऊपर, फिर सक्रिय फ़ेलोशिप और पूरे हुए साथी।",
+    "hoursLogged": "{hours} घंटे लॉग",
+    "term": "{months}मा · {hours}घं/सप्ताह",
+    "sections": {
+      "awaiting": "आपकी पुष्टि के इंतज़ार में",
+      "active": "सक्रिय फ़ेलोशिप",
+      "completed": "पूरे हुए"
+    },
+    "empty": {
+      "awaiting": "अभी कोई पूर्णता-अनुरोध नहीं।",
+      "active": "अभी आपके मेंटरशिप में कोई सक्रिय फ़ेलोशिप नहीं है।",
+      "completed": "अभी कोई पूरे हुए साथी नहीं।"
+    }
+  },
+  "saathiRoster": {
+    "meta": {
+      "title": "सेवा-प्रेमी साथी — सार्वजनिक सूची",
+      "description": "भारत भर के सक्रिय और पूर्ण हुए सेवा-प्रेमी साथी देखिए। हर पूर्ण साथी का प्रमाण-पत्र सार्वजनिक रूप से सत्यापन योग्य है।",
+      "ogTitle": "सेवा-प्रेमी साथी",
+      "ogDescription": "अधिकृत सेवा-प्रेमी साथियों की सार्वजनिक सूची।"
+    },
+    "hero": {
+      "eyebrow": "साथी समुदाय",
+      "title": "जो लोग ज़मीन पर काम कर रहे हैं — इलाक़े-दर-इलाक़े।",
+      "body": "हर अधिकृत साथी असली व्यक्ति हैं — असली इलाक़ा, असली मेंटर, और सार्वजनिक रिकॉर्ड। किसी भी पूर्ण साथी पर क्लिक करके उनका सत्यापन-योग्य प्रमाण-पत्र देखिए।",
+      "completedSuffix": "पूर्ण साथी",
+      "activeSuffix": "सक्रिय फ़ेलोशिप"
+    },
+    "search": {
+      "label": "इलाक़े या नाम से फ़िल्टर करें",
+      "placeholder": "इलाक़ा या नाम…",
+      "cta": "फ़िल्टर",
+      "clear": "फ़िल्टर हटाएँ"
+    },
+    "status": {
+      "approved": "सक्रिय",
+      "completion_requested": "पुष्टि के इंतज़ार में",
+      "completed": "पूर्ण साथी"
+    },
+    "fields": {
+      "completedOn": "पूर्ण",
+      "hoursLogged": "घंटे",
+      "certificate": "प्रमाण-पत्र",
+      "activeSince": "तब से सक्रिय",
+      "term": "अवधि",
+      "mentor": "मेंटर"
+    },
+    "months": "{count, plural, =1 {1 महीना} other {# महीने}}",
+    "empty": {
+      "title": "Cohort #1 अभी बन रहा है।",
+      "body": "अभी सूची में कोई साथी नहीं — पहले बनिए।",
+      "noMatch": "इस फ़िल्टर से कोई साथी नहीं मिला।",
+      "noMatchBody": "अलग इलाक़ा या नाम आज़माइए।",
+      "cta": "फ़ेलोशिप के लिए आवेदन करें"
+    },
+    "joinCta": {
+      "eyebrow": "साथी बनिए",
+      "title": "अपने इलाक़े के 10,000 लोगों के लिए बदलाव।",
+      "body": "500 लर्निंग और कंट्रिब्यूशन घंटे। हाइब्रिड, प्रति कोहॉर्ट अधिकतम 15 फेलो, एक सेवामेंटर के मार्गदर्शन में। पूरा करने पर अधिकृत साथी बैज।",
+      "applyCta": "फ़ेलोशिप के लिए आवेदन",
+      "learnCta": "भूमिका पढ़ें"
+    }
+  },
+  "homeV3": {
+    "heroCycle": {
+      "tagline": "स्थानीय जुड़ाव सामूहिक समृद्धि लाता है",
+      "words": {
+        "meet": "मिलें।",
+        "bond": "जुड़ें।",
+        "grow": "बढ़ें।",
+        "solve": "हल करें।"
+      },
+      "subheadline": "स्थानीय सभाओं में शामिल हों जहाँ लोग दोस्ती बनाते हैं, सीखते और बढ़ते हैं, स्वयंसेवा करते हैं, और साथ मिलकर अपने समुदाय को बेहतर बनाते हैं।",
+      "ctas": {
+        "milans": "सेवा मिलन खोजें",
+        "problems": "स्थानीय समस्याएँ सुलझाएँ",
+        "leaders": "स्थानीय सेवा-लीडर्स से मिलें"
+      },
+      "loopback": "स्वास्थ्य, शिक्षा, स्थिरता, दयालुता और स्थानीय सुधार पर केंद्रित समुदाय-संचालित सभाएँ।",
+      "meet": {
+        "heading": "मिलें और जुड़ें",
+        "body": "पॉटलक, अध्ययन मंडल, शाम की सैर, ओपन माइक — पहुँचें, पड़ोसियों से मिलें, और वह दोस्ती शुरू करें जिससे नागरिक काम बढ़ता है।",
+        "cta": "सेवा मिलन देखें"
+      },
+      "grow": {
+        "heading": "सीखें और बढ़ें",
+        "body": "ज्ञान तब बढ़ता है जब पड़ोसी एक-दूसरे को सिखाते हैं। कौशल साझा, ट्यूटोरियल और मेंटर-संचालित मॉड्यूल — उन पड़ोसियों से जिन्होंने यह काम पहले से किया है।",
+        "cta": "जीवनशाला देखें"
+      },
+      "solve": {
+        "heading": "सहयोग और समाधान",
+        "body": "नागरिक समस्याओं को ट्रैक करें, एक मिशन सर्कल बनाएँ, और सार्वजनिक रूप से समाधान दें। भारत क्या हल कर रहा है — और क्या अभी अटका है — का नक्शा।",
+        "cta": "समस्याएँ देखें"
+      },
+      "stories": {
+        "heading": "सफलता और असफलता की कहानियाँ",
+        "body": "हर मिशन एक कहानी में समाप्त होता है — जीती, चलती, या छूटी हुई। दोनों ही अगली लोकेलिटी को सिखाती हैं कि क्या आज़माना है और किस से सावधान रहना है।",
+        "cta": "कहानियाँ पढ़ें"
+      }
+    },
+    "hero": {
+      "headline": "क्या हो अगर पड़ोसी अजनबी न रहें?",
+      "subheadline": "SevaPremi पड़ोसियों को मिलने, भरोसा बनाने, स्थानीय समस्याएँ सुलझाने और साथ मिलकर खुशहाल समुदाय बनाने में मदद करता है।",
+      "primaryCta": "अपनी लोकलिटी खोजें",
+      "secondaryCta": "चार्टर पढ़ें",
+      "secondaryLine": "रीडिंग सर्कल। साझा भोजन। स्वयंसेवा। स्थानीय काम।",
+      "trustLine": "समुदाय तब मजबूत होते हैं जब लोग एक-दूसरे के लिए उपस्थित होते हैं।",
+      "imageAlt": "एक गर्मजोशी भरी भारतीय मोहल्ला सभा, जिसमें बच्चे, युवा, बुज़ुर्ग, महिलाएँ, स्वयंसेवक, भोजन, बातचीत, पौधे और स्थानीय सामुदायिक जीवन शामिल हैं"
+    },
+    "carousels": {
+      "problems": {
+        "title": "लोग अभी जिन समस्याओं को ट्रैक कर रहे हैं",
+        "subtitle": "किसी भी पर टैप करें — साक्ष्य पढ़ें और योगदान दें।",
+        "browseAll": "सभी समस्याएँ देखें",
+        "secondaryCta": "समस्या जोड़ें",
+        "cardCta": "मैं मदद करूँ"
+      },
+      "solvers": {
+        "title": "ज़मीन पर काम कर रहे सॉल्वर्स",
+        "subtitle": "NGO, RWA, स्कूल, सरकारी संस्थाएँ, परिवार, व्यक्ति।",
+        "browseAll": "सभी सॉल्वर्स देखें",
+        "secondaryCta": "सॉल्वर बनें"
+      },
+      "templates": {
+        "title": "पुनरुपयोगी समाधान टेम्पलेट",
+        "subtitle": "दूसरी जगह जो काम आया — अपनी लोकलिटी में लागू करें।",
+        "browseAll": "सभी टेम्पलेट देखें",
+        "secondaryCta": "टेम्पलेट सुझाएँ"
+      },
+      "events": {
+        "title": "जल्द होने वाले सेवा मिलन",
+        "subtitle": "पॉटलक, ओपन माइक, अध्ययन मंडल — RSVP करें और पहुँचें।",
+        "browseAll": "सभी सेवा मिलन देखें",
+        "secondaryCta": "एक सेवा मिलन आयोजित करें"
+      },
+      "stories": {
+        "title": "ज़मीन से आई कहानियाँ",
+        "subtitle": "समुदायों ने क्या आज़माया, क्या सीखा और क्या हासिल किया।",
+        "browseAll": "सभी कहानियाँ देखें",
+        "secondaryCta": "एक कहानी साझा करें"
+      }
+    },
+    "eventsActions": {
+      "seeAll": "सभी सेवा मिलन देखें",
+      "organize": "एक सेवा मिलन आयोजित करें"
+    },
+    "solverTypes": {
+      "individual": "व्यक्ति",
+      "ngo": "NGO",
+      "family": "परिवार",
+      "school": "शैक्षणिक संस्था",
+      "corporate": "CSR",
+      "rwa": "निवासी",
+      "govt_body": "सरकारी संस्था",
+      "media": "मीडिया",
+      "other": "अन्य"
+    },
+    "carousel": {
+      "prev": "पिछला",
+      "next": "अगला",
+      "likes": "पसंद",
+      "verified": "सत्यापित",
+      "going": "जा रहे हैं",
+      "adopted": "अपनाया गया",
+      "readStory": "कहानी पढ़ें"
+    },
+    "emptyFallback": {
+      "cta": "लोगों की ट्रैक की जा रही समस्याएँ देखें"
+    },
+    "detailNudge": {
+      "aria": "साइन-इन प्रॉम्प्ट",
+      "signIn": "साइन इन करें",
+      "dismiss": "बंद करें",
+      "problem": {
+        "title": "अपने नज़दीकी समस्याओं को सत्यापित, सेव या रिपोर्ट करने के लिए साइन इन करें।"
+      },
+      "solver": {
+        "title": "इस सॉल्वर को फ़ॉलो करने और समर्थन देने के लिए साइन इन करें।"
+      },
+      "template": {
+        "title": "इस टेम्पलेट को अपनी लोकलिटी में क्लोन करने के लिए साइन इन करें।"
+      }
+    }
+  },
+  "wizard": {
+    "progressLabel": "प्रगति",
+    "stepCounter": "चरण {current} / {total}",
+    "back": "पीछे",
+    "next": "आगे",
+    "finish": "पूर्ण करें",
+    "submitting": "सहेजा जा रहा है…",
+    "error": "कुछ गड़बड़ हुई। कृपया पुनः प्रयास करें।"
+  },
+  "profile": {
+    "meta": {
+      "title": "{name} · सेवासाथी · सेवाप्रेमी",
+      "description": "{name} सेवाप्रेमी पर एक सेवासाथी हैं — स्थानीय समस्याओं को सुलझाने में योगदान करते हैं।"
+    },
+    "level": {
+      "label": "स्तर",
+      "trainee": "प्रशिक्षु",
+      "saathi": "साथी",
+      "senior_saathi": "वरिष्ठ साथी",
+      "mentor": "मेंटर"
+    },
+    "defaultPersona": "प्राथमिक भूमिका",
+    "personas": "भूमिकाएँ",
+    "primaryLocality": "प्राथमिक क्षेत्र",
+    "places": "स्थान",
+    "noPlaces": "कोई सार्वजनिक स्थान साझा नहीं किया गया।",
+    "editProfile": "प्रोफ़ाइल संपादित करें",
+    "noTagline": "अभी तक कोई टैगलाइन नहीं।",
+    "backToMembers": "सदस्यों पर वापस जाएँ",
+    "notFound": "यह प्रोफ़ाइल मौजूद नहीं है या हटा दी गई है।",
+    "owner": {
+      "editPrompt": "यह आपकी प्रोफ़ाइल है। इसे अपडेट रखें ताकि पड़ोसी आपसे जुड़ सकें।",
+      "editCta": "अपनी प्रोफ़ाइल संपादित करें →"
+    },
+    "wall": {
+      "heading": "{name} की पूरी प्रोफ़ाइल देखें",
+      "body": "वे जिन स्थानों की सेवा करते हैं, जिन मंडलियों का हिस्सा हैं, जिन कारणों की परवाह करते हैं और बहुत कुछ देखने के लिए साइन इन करें।",
+      "signIn": "साइन इन करें",
+      "register": "अपना निःशुल्क खाता बनाएँ"
+    },
+    "error": {
+      "title": "यह प्रोफ़ाइल लोड नहीं हो सकी",
+      "body": "कुछ गड़बड़ हुई। कृपया पुनः प्रयास करें।",
+      "tryAgain": "पुनः प्रयास करें",
+      "home": "होम पर जाएँ"
+    },
+    "personaNames": {
+      "sevapremi": "सेवाप्रेमी",
+      "leader": "नेता",
+      "expert": "विशेषज्ञ",
+      "influencer": "प्रभावशाली",
+      "innovator": "नवाचारी",
+      "donor": "दाता",
+      "connector": "संयोजक"
+    }
+  },
+  "personaBuilder": {
+    "pageTitle": "अपनी प्रोफ़ाइल संपादित करें",
+    "steps": {
+      "personas": {
+        "title": "अपनी भूमिकाएँ चुनें",
+        "description": "वे सभी भूमिकाएँ चुनें जो बताती हैं कि आप कैसे योगदान करते हैं। आप एक साथ कई भूमिकाएँ रख सकते हैं।",
+        "validation": "कम से कम एक भूमिका चुनें।"
+      },
+      "defaultPersona": {
+        "title": "आपकी प्राथमिक भूमिका",
+        "description": "वह एक भूमिका चुनें जो सबसे अच्छी तरह बताती है कि आप सेवाप्रेमी पर कैसे दिखते हैं।",
+        "validation": "अपनी चुनी हुई भूमिकाओं में से एक प्राथमिक भूमिका चुनें।"
+      },
+      "identity": {
+        "title": "अपनी कहानी बताएँ",
+        "bioLabel": "परिचय",
+        "bioPlaceholder": "अपने बारे में एक छोटा परिचय — आपकी पृष्ठभूमि, आपकी रुचियाँ।",
+        "taglineLabel": "टैगलाइन",
+        "taglinePlaceholder": "एक वाक्य जो आपके लक्ष्य को दर्शाए।",
+        "optional": "वैकल्पिक"
+      },
+      "places": {
+        "title": "आपके स्थान",
+        "description": "वे स्थान जोड़ें जहाँ आप जुड़े हैं — मोहल्ला, मूल स्थान, या नियमित आने-जाने की जगह।",
+        "addPlace": "+ स्थान जोड़ें",
+        "editPlace": "संपादित करें",
+        "deletePlace": "हटाएँ",
+        "kindLabel": "प्रकार",
+        "titleLabel": "लेबल",
+        "titlePlaceholder": "जैसे: घर, ऑरोविले, कार्यालय",
+        "latLabel": "अक्षांश (वैकल्पिक)",
+        "lngLabel": "देशांतर (वैकल्पिक)",
+        "isPublicLabel": "सार्वजनिक रूप से साझा करें (मोहल्ला-स्तरीय सटीकता)",
+        "isPrimaryLabel": "प्राथमिक स्थान के रूप में उपयोग करें",
+        "kinds": {
+          "home": "घर",
+          "work": "कार्य",
+          "native": "मूल स्थान",
+          "vacation": "अवकाश / आश्रय",
+          "other": "अन्य"
+        },
+        "empty": "अभी तक कोई स्थान नहीं। एक जोड़ें ताकि पड़ोसी आपको खोज सकें।",
+        "saving": "सहेजा जा रहा है…",
+        "deleting": "हटाया जा रहा है…",
+        "savePlace": "स्थान सहेजें",
+        "cancel": "रद्द करें",
+        "optional": "वैकल्पिक — आप बाद में स्थान जोड़ सकते हैं"
+      },
+      "locality": {
+        "title": "प्राथमिक क्षेत्र",
+        "description": "वह क्षेत्र चुनें जहाँ आप सबसे अधिक सक्रिय हैं। यह आपके होम फ़ीड को आकार देता है।",
+        "placeholder": "नाम से खोजें…",
+        "searching": "खोजा जा रहा है…",
+        "noResults": "कोई मिलान नहीं मिला।",
+        "optional": "वैकल्पिक — अनिश्चित होने पर छोड़ें"
+      }
+    },
+    "saved": "प्रोफ़ाइल सहेजी गई!",
+    "error": "आपकी प्रोफ़ाइल सहेजी नहीं जा सकी। कृपया पुनः प्रयास करें।",
+    "finish": "प्रोफ़ाइल सहेजें"
+  },
+  "profilePlaces": {
+    "kinds": {
+      "home": "घर",
+      "work": "कार्य",
+      "native": "मूल",
+      "vacation": "अवकाश",
+      "other": "अन्य",
+      "want_to_transform": "Wants to transform",
+      "aspire_to_visit": "Aspires to visit",
+      "volunteer_target": "Wants to volunteer here"
+    },
+    "public": "सार्वजनिक",
+    "private": "निजी",
+    "primary": "प्राथमिक"
+  },
+  "members": {
+    "meta": {
+      "title": "सदस्य · SevaPremi",
+      "description": "SevaPremi के सदस्यों को ब्राउज़ करें — नागरिक, नेता, विशेषज्ञ और भारत भर के परिवर्तनकर्ता।"
+    },
+    "filter": {
+      "persona": "भूमिका",
+      "locality": "इलाके से खोजें…",
+      "localityLocked": "इलाके का फ़िल्टर जल्द आ रहा है",
+      "all": "सभी भूमिकाएँ"
+    },
+    "empty": {
+      "default": "कोई सदस्य नहीं मिला। अपने फ़िल्टर बदलकर देखें।",
+      "persona": "इस क्षेत्र में अभी कोई {persona} सदस्य नहीं है। पहले बनें →"
+    },
+    "viewAll": "SevaPremi से जुड़ें →",
+    "error": {
+      "title": "यह निर्देशिका लोड नहीं हो सकी",
+      "body": "कुछ गलत हो गया। कृपया पुनः प्रयास करें।",
+      "tryAgain": "पुनः प्रयास करें",
+      "home": "होम पर जाएँ"
+    }
+  },
+  "homepage": {
+    "featuredPeople": {
+      "title": "SevaPremi सदस्य",
+      "viewAll": "सभी सदस्य देखें →"
+    }
+  },
+  "inviteWidget": {
+    "heading": "आमंत्रित करें और कमाएँ",
+    "subheading": "अपना लिंक शेयर करें — हर दोस्त के जुड़ने पर 10 पॉइंट पाएँ",
+    "link": "आपका आमंत्रण लिंक",
+    "copyLink": "लिंक कॉपी करें",
+    "copied": "कॉपी हो गया!",
+    "whatsapp": "WhatsApp पर शेयर करें",
+    "whatsappText": "मैं SevaPremi पर हूँ — मेरे साथ जुड़ें और अपने समुदाय की समस्याएँ मिलकर सुलझाएँ! {link}",
+    "stats": {
+      "heading": "आपके रेफ़रल",
+      "clicked": "{count} ने क्लिक किया",
+      "joined": "{count} जुड़े",
+      "points": "{points} पॉइंट अर्जित"
+    }
+  }
+}

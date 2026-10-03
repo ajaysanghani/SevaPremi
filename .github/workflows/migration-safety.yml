@@ -1,0 +1,77 @@
+name: Migration safety
+
+# PR-time classifier. Runs the migration-safety linter against any
+# SQL files changed in this PR and posts/updates a sticky comment on
+# the PR with the verdict. Surfaces the verdict during review so the
+# reviewer knows whether merge will trigger an auto-dispatch or
+# require a manual workflow_dispatch.
+#
+# Does NOT block merge. Classification is informational only — the
+# deploy-time gate on supabase-live is the actual safety enforcer.
+
+on:
+  pull_request:
+    paths:
+      - 'supabase/migrations/**'
+      - 'packages/db/scripts/check-migration-safety.ts'
+      - 'packages/db/scripts/check-migration-safety.test.ts'
+
+concurrency:
+  group: migration-safety-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  classify-and-comment:
+    name: Classify + comment
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - uses: pnpm/action-setup@v6
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+
+      - name: Compute changed migrations
+        id: changed
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          changed=$(git diff --name-only --diff-filter=AM "$BASE_SHA" "$HEAD_SHA" -- 'supabase/migrations/**.sql' || true)
+          echo "Changed migration files:"
+          echo "$changed"
+          {
+            echo "files<<EOF"
+            echo "$changed"
+            echo "EOF"
+          } >> "$GITHUB_OUTPUT"
+
+      - name: Classify
+        id: classify
+        env:
+          MIGRATION_SAFETY_MD_PATH: /tmp/comment.md
+        run: |
+          files="${{ steps.changed.outputs.files }}"
+          if [ -z "$files" ]; then
+            {
+              echo "## Migration safety"
+              echo ""
+              echo "_No migration files changed in this PR._"
+            } > /tmp/comment.md
+          else
+            # Pass the file list as args. xargs splits on newlines.
+            echo "$files" | xargs pnpm --filter @sevapremi/db migration-safety
+          fi
+
+      - name: Upsert PR comment
+        uses: marocchino/sticky-pull-request-comment@v3
+        with:
+          header: migration-safety
+          path: /tmp/comment.md

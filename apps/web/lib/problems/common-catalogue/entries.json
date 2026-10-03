@@ -1,0 +1,237 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "cp-locality-water-001",
+      "layer": "locality",
+      "category": "water",
+      "title_i18n": {
+        "en": "Water supply only 1–2 hours a day",
+        "hi": "रोज़ केवल 1-2 घंटे पानी आता है"
+      },
+      "summary_i18n": {
+        "en": "Households receive piped water for very short windows, forcing dependence on private tankers or untreated sources.",
+        "hi": "घरों में बहुत कम समय के लिए पाइप से पानी आता है, जिससे लोग टैंकर या असुरक्षित स्रोतों पर निर्भर हो जाते हैं।"
+      },
+      "severity_hint": 4,
+      "default_tags": ["water", "infra"]
+    },
+    {
+      "id": "cp-locality-water-002",
+      "layer": "locality",
+      "category": "water",
+      "title_i18n": {
+        "en": "Open borewell or hand-pump not working",
+        "hi": "खुला बोरवेल या हैंडपंप खराब है"
+      },
+      "severity_hint": 4,
+      "default_tags": ["water", "rural"]
+    },
+    {
+      "id": "cp-locality-waste-001",
+      "layer": "locality",
+      "category": "waste",
+      "title_i18n": {
+        "en": "Garbage not collected regularly",
+        "hi": "कचरा नियमित रूप से नहीं उठाया जाता"
+      },
+      "summary_i18n": {
+        "en": "Door-to-door pickup skips streets or skips days, leading to overflowing bins and informal dumping.",
+        "hi": "घर-घर से कचरा उठाने वाले कुछ गलियों या दिनों को छोड़ देते हैं, जिससे डिब्बे भर जाते हैं।"
+      },
+      "severity_hint": 3,
+      "default_tags": ["waste", "urban"]
+    },
+    {
+      "id": "cp-locality-waste-002",
+      "layer": "locality",
+      "category": "waste",
+      "title_i18n": {
+        "en": "Open dump or burning waste at street corner",
+        "hi": "सड़क के कोने पर खुला कचरा या जलाया जा रहा कचरा"
+      },
+      "severity_hint": 4,
+      "default_tags": ["waste", "air"]
+    },
+    {
+      "id": "cp-locality-sanitation-001",
+      "layer": "locality",
+      "category": "sanitation",
+      "title_i18n": {
+        "en": "Public toilet locked, broken, or has no water",
+        "hi": "सार्वजनिक शौचालय बंद, टूटा या बिना पानी का है"
+      },
+      "severity_hint": 4,
+      "default_tags": ["sanitation", "women"]
+    },
+    {
+      "id": "cp-locality-sanitation-002",
+      "layer": "locality",
+      "category": "sanitation",
+      "title_i18n": {
+        "en": "Open drains blocked or overflowing",
+        "hi": "खुली नालियाँ जाम हैं या भर रही हैं"
+      },
+      "severity_hint": 4,
+      "default_tags": ["sanitation", "infra"]
+    },
+    {
+      "id": "cp-locality-public_safety-001",
+      "layer": "locality",
+      "category": "public_safety",
+      "title_i18n": {
+        "en": "Street lights not working at night",
+        "hi": "रात में सड़क की बत्तियाँ नहीं जलतीं"
+      },
+      "summary_i18n": {
+        "en": "Dark streets reduce safety for women, schoolchildren, and night-shift workers; repairs stalled with the local authority.",
+        "hi": "अँधेरी सड़कें महिलाओं, स्कूली बच्चों और रात की पाली में काम करने वालों के लिए असुरक्षित होती हैं।"
+      },
+      "severity_hint": 3,
+      "default_tags": ["infra", "women"]
+    },
+    {
+      "id": "cp-locality-public_safety-002",
+      "layer": "locality",
+      "category": "public_safety",
+      "title_i18n": {
+        "en": "Unsafe pedestrian crossing near school",
+        "hi": "स्कूल के पास असुरक्षित पैदल पार पथ"
+      },
+      "severity_hint": 4,
+      "default_tags": ["children", "infra"]
+    },
+    {
+      "id": "cp-locality-transport-001",
+      "layer": "locality",
+      "category": "transport",
+      "title_i18n": {
+        "en": "Roads damaged, potholes after monsoon",
+        "hi": "बारिश के बाद सड़कों में गड्ढे और नुकसान"
+      },
+      "severity_hint": 3,
+      "default_tags": ["infra"]
+    },
+    {
+      "id": "cp-locality-transport-002",
+      "layer": "locality",
+      "category": "transport",
+      "title_i18n": {
+        "en": "No public transport stop within walking distance",
+        "hi": "पैदल दूरी में कोई बस/ऑटो स्टॉप नहीं है"
+      },
+      "severity_hint": 3,
+      "default_tags": ["infra"]
+    },
+    {
+      "id": "cp-locality-environment-001",
+      "layer": "locality",
+      "category": "environment",
+      "title_i18n": {
+        "en": "Lake, pond, or local water body polluted",
+        "hi": "तालाब या स्थानीय जल-स्रोत प्रदूषित है"
+      },
+      "severity_hint": 4,
+      "default_tags": ["environment", "water"]
+    },
+    {
+      "id": "cp-locality-environment-002",
+      "layer": "locality",
+      "category": "environment",
+      "title_i18n": {
+        "en": "Tree felling without replanting",
+        "hi": "बिना पुनःरोपण के पेड़ों की कटाई"
+      },
+      "severity_hint": 3,
+      "default_tags": ["environment"]
+    },
+    {
+      "id": "cp-area_cluster-health-001",
+      "layer": "area_cluster",
+      "category": "health",
+      "title_i18n": {
+        "en": "Nearest PHC understaffed or has no medicines",
+        "hi": "नज़दीकी PHC में डॉक्टर या दवाइयाँ नहीं हैं"
+      },
+      "severity_hint": 4,
+      "default_tags": ["health", "gov-gap"]
+    },
+    {
+      "id": "cp-area_cluster-education-001",
+      "layer": "area_cluster",
+      "category": "education",
+      "title_i18n": {
+        "en": "Government school has too few teachers",
+        "hi": "सरकारी स्कूल में पर्याप्त शिक्षक नहीं हैं"
+      },
+      "severity_hint": 4,
+      "default_tags": ["education", "children"]
+    },
+    {
+      "id": "cp-city-transport-001",
+      "layer": "city",
+      "category": "transport",
+      "title_i18n": {
+        "en": "Traffic congestion at peak hours, no alternatives",
+        "hi": "पीक समय में भारी ट्रैफ़िक, कोई विकल्प नहीं"
+      },
+      "severity_hint": 3,
+      "default_tags": ["urban", "infra"]
+    },
+    {
+      "id": "cp-city-governance-001",
+      "layer": "city",
+      "category": "governance",
+      "title_i18n": {
+        "en": "Civic complaints to municipal body get no response",
+        "hi": "नगर निगम को दी गई शिकायतों का जवाब नहीं आता"
+      },
+      "severity_hint": 3,
+      "default_tags": ["gov-gap"]
+    },
+    {
+      "id": "cp-city-women_safety-001",
+      "layer": "city",
+      "category": "women_safety",
+      "title_i18n": {
+        "en": "Unsafe areas after dark, no patrols",
+        "hi": "अँधेरे के बाद असुरक्षित क्षेत्र, कोई गश्त नहीं"
+      },
+      "severity_hint": 5,
+      "default_tags": ["women", "urban"]
+    },
+    {
+      "id": "cp-district-health-001",
+      "layer": "district",
+      "category": "health",
+      "title_i18n": {
+        "en": "District hospital diagnostic equipment broken",
+        "hi": "ज़िला अस्पताल के जाँच उपकरण ख़राब हैं"
+      },
+      "severity_hint": 4,
+      "default_tags": ["health", "gov-gap"]
+    },
+    {
+      "id": "cp-state-environment-001",
+      "layer": "state",
+      "category": "environment",
+      "title_i18n": {
+        "en": "Air quality unhealthy across multiple cities",
+        "hi": "कई शहरों में हवा की गुणवत्ता हानिकारक है"
+      },
+      "severity_hint": 4,
+      "default_tags": ["air", "environment"]
+    },
+    {
+      "id": "cp-state-governance-001",
+      "layer": "state",
+      "category": "governance",
+      "title_i18n": {
+        "en": "State scheme benefits not reaching eligible families",
+        "hi": "राज्य की योजना का लाभ पात्र परिवारों तक नहीं पहुँच रहा"
+      },
+      "severity_hint": 4,
+      "default_tags": ["gov-gap"]
+    }
+  ]
+}

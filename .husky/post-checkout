@@ -1,0 +1,16 @@
+#!/bin/bash
+# Copies .env.local files from the main worktree into any new worktree.
+# $3 = 1 means branch checkout (includes git worktree add), 0 means file checkout.
+[ "$3" = "1" ] || exit 0
+
+MAIN_ROOT=$(dirname "$(git rev-parse --git-common-dir)")
+
+for REL in ".env.local" "apps/web/.env.local"; do
+  SRC="$MAIN_ROOT/$REL"
+  DST="$REL"
+  [ -f "$SRC" ] || continue
+  [ -f "$DST" ] && continue
+  mkdir -p "$(dirname "$DST")"
+  cp "$SRC" "$DST"
+  echo "[hook] Copied $REL from main worktree"
+done

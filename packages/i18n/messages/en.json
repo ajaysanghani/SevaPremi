@@ -1,0 +1,2960 @@
+{
+  "stakeholderSection": {
+    "title": "Stakeholders",
+    "add": "+ Add stakeholder",
+    "cancel": "Cancel",
+    "signInToAdd": "Sign in to add",
+    "empty": "No stakeholders linked yet — linking the ward office, NGO, or RWA who should know puts this problem on their radar.",
+    "emptyCta": "Link a stakeholder",
+    "emptyCtaAnon": "Sign in to link one",
+    "verified": "Verified",
+    "notify": "Notify",
+    "notified": "Notified",
+    "notifiedOn": "Notified {date}",
+    "recordNotification": "Record notification",
+    "remove": "Remove",
+    "searchTitle": "Search stakeholders",
+    "searchPlaceholder": "Type a name…",
+    "noMatches": "No matches.",
+    "createNew": "Create a new stakeholder",
+    "link": "Link",
+    "linking": "Linking…",
+    "notificationRecorded": "Notification recorded. Delivery pipeline ships in P2.",
+    "relevance": {
+      "owner": "Owner",
+      "notified": "Notified",
+      "follower": "Following"
+    },
+    "relevanceOption": {
+      "owner": "Owner (accountable)",
+      "notified": "Notified (FYI)",
+      "follower": "Following"
+    },
+    "role": {
+      "govt_body": "Govt",
+      "ngo": "NGO",
+      "rwa": "RWA",
+      "individual": "Individual",
+      "media": "Media",
+      "corporate": "Corporate",
+      "school": "School",
+      "other": "Other"
+    }
+  },
+  "common": {
+    "comingSoon": "Coming soon",
+    "locationBar": {
+      "label": "Your location",
+      "none": "Pick a location to scope this page"
+    }
+  },
+  "comingSoon": {
+    "ideaNew": {
+      "title": "Quick-add an idea",
+      "body": "A one-tap surface for sharing an early idea on a problem — no template required. Currently shipped under each problem's detail page; this top-level shortcut launches in P2.5. Drop your email to be notified."
+    },
+    "templateNew": {
+      "title": "Author a Solution Blueprint",
+      "body": "Solution Blueprints are reviewed action plans that travel across localities. Authoring tools land in P2.5 — until then, share an Inspiration or open a problem to start the conversation."
+    },
+    "polls": {
+      "title": "Polls open in your locality",
+      "body": "Lightweight community polls — close-lifecycle, one vote per user, scoped to your cluster. Lands in P4.5. Tell us what you'd want to poll on first."
+    },
+    "eventNew": {
+      "title": "Organize a Sneh Milan",
+      "body": "Hosts will soon be able to publish their own Sneh Milans — a potluck, study circle, clean-up drive, anything that brings neighbours together. Join the waitlist and we'll notify you when hosting opens."
+    },
+    "learnAndGrow": {
+      "title": "Learn and Grow",
+      "body": "Civic learning that grows out of Sneh Milans — curated tutorials, skill-shares, and mentor-led modules from neighbours who've already done the work. We'll notify you when it opens.",
+      "seoTitle": "Learn and Grow · SevaPremi",
+      "seoDescription": "A preview of the 10 lifelong-learning tracks SevaPremi will host: health, sustainability, nature, sustainable living, farming, education, community, livelihoods, technology for good, and arts.",
+      "roadmapTeaser": "{count} tracks across {categories} editorial categories — a map of what's coming.",
+      "tracksPlanned": "{count, plural, one {# track planned} other {# tracks planned}}",
+      "waitlistHeading": "Tell us what to build first",
+      "waitlistBody": "Drop your email and the category you care most about — we'll prioritise tracks where the audience is already waiting.",
+      "errorTitle": "We couldn't load the learning roadmap",
+      "errorBody": "Something went wrong rendering the taxonomy. Try again, and if it keeps failing, drop us a line.",
+      "errorRetry": "Try again"
+    },
+    "sevashop": {
+      "title": "Sahayog Bazaar",
+      "body": "A marketplace for eco-friendly goods, ethical sellers, and conscious-consumption swaps — handmade, repairable, low-waste. Join the waitlist to be first in when Sahayog Bazaar opens.",
+      "seoTitle": "Sahayog Bazaar · SevaPremi",
+      "seoDescription": "A preview of Sahayog Bazaar — eco-friendly goods from small Indian makers, repair services, refill swaps, and community-led marketplaces. Join the waitlist.",
+      "roadmapTeaser": "{count} sample products across {categories} categories — a taste of what's coming.",
+      "samplesEyebrow": "Sample products",
+      "samplesHeading": "What you'll find on Sahayog Bazaar",
+      "samplesIntro": "Illustrative listings from the kinds of makers and services we're inviting first — handmade, repairable, locally-rooted, plastic-light. Real listings open as we onboard sellers.",
+      "soonBadge": "Coming soon",
+      "waitlistHeading": "Tell us what you want first",
+      "waitlistBody": "Drop your email and the category you'd shop from on day one — we'll onboard those sellers ahead of the rest.",
+      "errorTitle": "We couldn't load the bazaar preview",
+      "errorBody": "Something went wrong rendering the sample listings. Try again, and if it keeps failing, drop us a line.",
+      "errorRetry": "Try again"
+    },
+    "swaVikas": {
+      "title": "Samaj Vikas",
+      "body": "Life-skills programs from learning partners across India — nutrition, parenting, mental well-being, sustainable living, civic leadership and money. Free to learn, run with vetted partners.",
+      "seoTitle": "Samaj Vikas · SevaPremi",
+      "seoDescription": "A preview of Samaj Vikas — life-skills learning programs from partner organisations on healthy food, kids' education, parenting, mental well-being, sustainable living, civic leadership and money.",
+      "roadmapTeaser": "{count} sample programs across {categories} categories — a glimpse of the shelf.",
+      "byPartner": "by {partner}",
+      "soonBadge": "Coming soon",
+      "programsPlanned": "{count, plural, one {# program planned} other {# programs planned}}",
+      "waitlistHeading": "Which program would you join first?",
+      "waitlistBody": "Drop your email and the category that matters most to you — we'll prioritise programs where learners are already waiting.",
+      "errorTitle": "We couldn't load the Samaj Vikas catalog",
+      "errorBody": "Something went wrong rendering the sample programs. Try again, and if it keeps failing, drop us a line.",
+      "errorRetry": "Try again"
+    },
+    "sevaYatra": {
+      "title": "SevaYatra",
+      "body": "Curated civic journeys — volunteer travel, rural immersions, fellowship programs, youth camps and nature retreats — where the trip is the learning. We'll notify you when the first yatras open.",
+      "seoTitle": "SevaYatra · SevaPremi",
+      "seoDescription": "A preview of the 8 SevaYatra categories — volunteer travel, rural immersions, fellowships, learning journeys, impact tourism, community stays, youth camps, and nature retreats.",
+      "roadmapTeaser": "{count} yatras across {categories} categories — a map of what's coming.",
+      "yatrasPlanned": "{count, plural, one {# yatra planned} other {# yatras planned}}",
+      "waitlistHeading": "Tell us where you want to go first",
+      "waitlistBody": "Drop your email and the category that calls to you — we'll prioritise yatras where travellers are already gathering.",
+      "errorTitle": "We couldn't load the yatra roadmap",
+      "errorBody": "Something went wrong rendering the taxonomy. Try again, and if it keeps failing, drop us a line.",
+      "errorRetry": "Try again"
+    },
+    "amplifyQueue": {
+      "title": "Amplify queue",
+      "body": "A working surface for public figures, media outlets, and verified journalists to amplify high-priority problems and missions in their reach. Authority Badges land in P3.0."
+    },
+    "impact": {
+      "title": "Impact dashboard",
+      "body": "Live progress, funds pledged, milestones hit, and outcomes published — across every Action Circle in your scope. Lands with Mission Circles in P3.0."
+    },
+    "myContributions": {
+      "title": "Your contributions",
+      "body": "Everything you've authored, joined, verified, endorsed, or funded — in one timeline. Surfaces with the persona-shaped home feed, scheduled in P3.0."
+    },
+    "schemes": {
+      "title": "Government & schemes catalog",
+      "body": "Searchable directory of central, state, and local government schemes — with eligibility, application links, and locality overlays. Editorial-curated. Lands in P4.0."
+    },
+    "validateQueue": {
+      "title": "Validate queue",
+      "body": "The expert work surface — problems and Solution Blueprints awaiting domain validation. Visible only to users carrying a verified domain badge. Authority Badges land in P3.0."
+    }
+  },
+  "nav": {
+    "problems": "Problems",
+    "localities": "Localities",
+    "stakeholders": "Stakeholders",
+    "solutions": "Solutions",
+    "missions": "Missions",
+    "help": "Help Centre",
+    "home": "Home",
+    "soon": "Soon",
+    "adminSection": "For verifiers & editors",
+    "top": {
+      "problems": "Problems",
+      "solvers": "Solvers",
+      "solutions": "Solutions",
+      "members": "Members",
+      "actionCircles": "Action Circles",
+      "missions": "Missions",
+      "stories": "Stories",
+      "crisis": "Crisis",
+      "more": "More",
+      "moreMenuLabel": "More navigation"
+    },
+    "tab": {
+      "home": "Home",
+      "search": "Search",
+      "new": "New",
+      "settings": "Settings",
+      "profile": "Profile"
+    },
+    "settings": {
+      "title": "Settings",
+      "language": "Language",
+      "locality": "Your locality",
+      "theme": "Appearance",
+      "themeLight": "Light",
+      "themeDark": "Dark",
+      "themeSystem": "System",
+      "signedOutHint": "Sign in to unlock notifications, saved problems, and your contributions."
+    },
+    "profile": {
+      "title": "Profile",
+      "signOut": "Sign out",
+      "dashboard": "Dashboard",
+      "editorialInbox": "Editorial inbox",
+      "signedOutLead": "Join the SevaPremi community",
+      "signedOutBody": "Report problems, endorse missions, and back changeleaders in your locality.",
+      "continueBrowsing": "Continue browsing"
+    },
+    "search": {
+      "placeholder": "Search problems, localities, missions…",
+      "close": "Close search",
+      "submit": "Search"
+    },
+    "bucket": {
+      "discover": "Discover",
+      "coCreate": "Co-Create",
+      "act": "Act",
+      "track": "Track",
+      "connect": "Connect",
+      "learn": "Learn"
+    },
+    "entry": {
+      "issuesNearYou": "Issues near you",
+      "problemCategories": "Problem categories",
+      "tags": "Tags",
+      "stories": "Stories",
+      "inspirations": "Inspirations",
+      "crisis": "Urgent alerts",
+      "addIdea": "Add an idea",
+      "authorTemplate": "Author a Solution Blueprint",
+      "pollsOpen": "Polls open",
+      "volunteerJoin": "Volunteer & join",
+      "becomeASaathi": "Become a Saathi",
+      "rsvpEvents": "RSVP to events",
+      "pledgeFunding": "Pledge funding",
+      "amplifyQueue": "Amplify queue",
+      "actionCircles": "Action Circles",
+      "impactDashboard": "Impact dashboard",
+      "yourContributions": "Your contributions",
+      "stakeholders": "Stakeholders",
+      "badgeHolders": "Subject experts",
+      "organizations": "Organizations",
+      "media": "Media",
+      "serviceProviders": "Service providers",
+      "localSaathi": "Local Saathi",
+      "toolkits": "Toolkits & how-tos",
+      "glossary": "Glossary A–Z",
+      "schemes": "Government & schemes",
+      "whatsNew": "What's new",
+      "trending": "Trending",
+      "about": "About SevaPremi",
+      "whyJoinSevapremi": "Why join SevaPremi",
+      "featureRequests": "Feature requests",
+      "validateQueue": "Validate queue",
+      "editorialInbox": "Editorial inbox"
+    }
+  },
+  "help": {
+    "title": "Help Centre",
+    "description": "Guides, glossary, and how-tos for every persona on SevaPremi.",
+    "metaDescription": "Understand how SevaPremi works, learn the platform vocabulary, and find the best first step for your role.",
+    "glossary": "Glossary A–Z",
+    "featureRequests": "Feature Requests",
+    "readMore": "Read full article",
+    "relatedTerms": "Related terms",
+    "backToHelp": "Help Centre",
+    "openHelp": "Open help",
+    "notFound": "Article not found.",
+    "requestFeature": "Request a feature",
+    "hero": {
+      "eyebrow": "Help Centre",
+      "title": "Understand SevaPremi before you take action.",
+      "body": "SevaPremi is a problem-resolution system for civic work. Problems create visibility, personas shape the next action, trust signals set priority, and missions turn reusable plans into measurable outcomes.",
+      "browseGlossary": "Browse glossary",
+      "browseProblems": "Browse problems",
+      "flowEyebrow": "North-star flow",
+      "flowTitle": "Problem to story, with trust at every step.",
+      "flowSteps": {
+        "problem": "Problem",
+        "idea": "Idea",
+        "template": "Template",
+        "mission": "Mission",
+        "impact": "Impact",
+        "story": "Story"
+      }
+    },
+    "startPoints": {
+      "understand": {
+        "title": "Understand the platform",
+        "body": "Start with the north-star flow, then open the glossary when a term feels unfamiliar.",
+        "cta": "Open glossary"
+      },
+      "nearby": {
+        "title": "Find what is near you",
+        "body": "Localities shape what you see first: nearby Problems, relevant Stakeholders, and future missions.",
+        "cta": "Explore localities"
+      },
+      "action": {
+        "title": "Move from concern to action",
+        "body": "Use reactions for signal, Ideas for possible fixes, and templates or missions when the work is ready.",
+        "cta": "Read about Problems"
+      }
+    },
+    "flow": {
+      "title": "How work moves through SevaPremi",
+      "body": "Users can enter from many places, but the core path stays simple: make the problem visible, shape possible solutions, organise trusted action, then publish what changed.",
+      "learnMore": "Learn where it fits",
+      "stateLive": "Live now",
+      "stateComingSoon": "Coming soon",
+      "steps": {
+        "problem": {
+          "term": "Problem",
+          "body": "A public record of what needs to be fixed, grounded in a Locality and community signals."
+        },
+        "idea": {
+          "term": "Idea",
+          "body": "Early suggestions that keep the solution space open before a reusable plan exists."
+        },
+        "solution": {
+          "term": "Solution Blueprint",
+          "body": "A reviewed action plan that can be reused across similar Localities."
+        },
+        "mission": {
+          "term": "Mission Circle",
+          "body": "A small leadership group that turns a verified plan into real execution."
+        },
+        "stakeholders": {
+          "term": "Stakeholders",
+          "body": "The people or institutions who can approve, fund, execute, verify, or unblock the work."
+        },
+        "impact": {
+          "term": "Impact Story",
+          "body": "Success, failure, or interim learning captured so the next locality starts smarter."
+        }
+      }
+    },
+    "personas": {
+      "sectionTitle": "Use SevaPremi by your role",
+      "sectionBody": "A single person can hold more than one persona. Pick the card that matches what you want to do today, then follow the first action.",
+      "openSurface": "Read your guide",
+      "items": {
+        "citizen": {
+          "label": "Concerned Citizen",
+          "first": "Report or verify a Problem near you.",
+          "sees": "Problems, Localities, reactions, and safety flags."
+        },
+        "activist": {
+          "label": "Activist / Volunteer",
+          "first": "Find a mission or subproject that needs hands-on help.",
+          "sees": "Mission Circles, Subprojects, events, and updates."
+        },
+        "connector": {
+          "label": "Connector / Mobiliser",
+          "first": "Share the right Problem with residents, groups, and local networks.",
+          "sees": "Share links, Localities, Stakeholders, and outreach needs."
+        },
+        "changeleader": {
+          "label": "Changeleader",
+          "first": "Study a Solution Blueprint and form a Mission Circle.",
+          "sees": "Templates, Stakeholders, milestones, and mission progress."
+        },
+        "expert": {
+          "label": "Domain Expert",
+          "first": "Verify methods, review templates, and add expert evidence.",
+          "sees": "Categories, authority signals, templates, and endorsement queues."
+        },
+        "stakeholderRep": {
+          "label": "Stakeholder Representative",
+          "first": "Claim your organisation context and respond to tagged Problems.",
+          "sees": "Stakeholder pages, invites, evidence, and institutional commitments."
+        },
+        "donor": {
+          "label": "Donor / Funder / CSR Head",
+          "first": "Shortlist credible missions and fund directly through the NGO.",
+          "sees": "Verified missions, impact metrics, and donation referrals."
+        },
+        "inspirationCurator": {
+          "label": "Inspiration Curator",
+          "first": "Share proven examples that can become Ideas or templates.",
+          "sees": "Inspirations, stories, templates, and replication paths."
+        },
+        "researcher": {
+          "label": "Researcher / Journalist",
+          "first": "Follow patterns across Localities, Categories, and outcomes.",
+          "sees": "Saved cases, view signals, retrospectives, and story leads."
+        },
+        "beneficiary": {
+          "label": "Beneficiary",
+          "first": "Find Problems and missions that affect people like you.",
+          "sees": "Nearby Problems, support events, mission updates, and outcomes."
+        },
+        "sevapremi": {
+          "label": "SevaPremi",
+          "first": "See, react to, and verify problems near you.",
+          "sees": "Problems, localities, reactions, and safety flags."
+        },
+        "leader": {
+          "label": "Leader",
+          "first": "Lead a mission or Action Circle to resolution.",
+          "sees": "Missions, Action Circles, and solution blueprints."
+        },
+        "influencer": {
+          "label": "Influencer",
+          "first": "Amplify a verified problem or mission.",
+          "sees": "Trending problems, missions, and stories."
+        },
+        "innovator": {
+          "label": "Innovator",
+          "first": "Contribute an idea or a reusable solution blueprint.",
+          "sees": "Ideas, solution blueprints, and open problems."
+        }
+      },
+      "tagLabels": {
+        "citizen": "Citizen",
+        "activist": "Activist",
+        "connector": "Connector",
+        "changeleader": "Changeleader",
+        "expert": "Expert",
+        "stakeholder": "Stakeholder",
+        "donor": "Donor",
+        "researcher": "Researcher",
+        "editorial": "Editorial"
+      }
+    },
+    "glossarySection": {
+      "title": "Glossary essentials",
+      "body": "The glossary sorts by term, not question title, and includes key platform terms even when the full article is still coming.",
+      "viewAll": "View all terms"
+    },
+    "glossaryPage": {
+      "metaTitle": "Glossary · SevaPremi Help",
+      "metaDescription": "All SevaPremi platform terms, A–Z.",
+      "title": "Glossary",
+      "body": "SevaPremi has its own vocabulary because the platform is built for problem resolution, not posting. Terms are sorted by the actual word, and coming-soon concepts are included so the full platform map is visible.",
+      "stageArticle": "Article",
+      "stageComingSoon": "Coming soon",
+      "readArticle": "Read article",
+      "empty": "No glossary terms available yet."
+    },
+    "featureRequestsPage": {
+      "metaTitle": "Feature Requests · SevaPremi Help",
+      "metaDescription": "Vote on ideas or submit a feature request to shape the SevaPremi platform.",
+      "title": "Feature Requests",
+      "body": "Shape the platform. Vote on ideas, submit a request, or follow what is coming next.",
+      "submit": "Submit a request",
+      "filters": {
+        "all": "All",
+        "new": "New",
+        "triaged": "Triaged",
+        "planned": "Planned",
+        "shipped": "Shipped",
+        "declined": "Declined"
+      },
+      "sort": {
+        "votes": "Most voted",
+        "recent": "Most recent"
+      },
+      "status": {
+        "new": "New",
+        "triaged": "Triaged",
+        "planned": "Planned",
+        "shipped": "Shipped",
+        "declined": "Declined"
+      },
+      "votes": "{count, plural, one {# vote} other {# votes}}",
+      "empty": "No requests match this filter.",
+      "newPage": {
+        "metaTitle": "Submit a Feature Request · SevaPremi Help",
+        "title": "Submit a feature request",
+        "body": "Describe what you need and why it would help. Clear requests get prioritised faster.",
+        "titleLabel": "Title",
+        "titlePlaceholder": "e.g. Filter problems by locality radius",
+        "titleHint": "3–120 characters",
+        "bodyLabel": "Description",
+        "bodyPlaceholder": "What can you not do today that you need? Who else would benefit?",
+        "bodyHint": "10–4000 characters",
+        "submit": "Submit request",
+        "cancel": "Cancel",
+        "successTitle": "Request submitted — thank you!",
+        "successBody": "It will appear on the board once our team reviews it.",
+        "backToBoard": "Back to Feature Requests"
+      },
+      "detailPage": {
+        "backToBoard": "Feature Requests",
+        "vote": "Vote",
+        "voted": "Voted",
+        "commentsTitle": "Comments",
+        "commentsComingSoon": "Comments are coming in a future update."
+      },
+      "errorBoard": {
+        "message": "Could not load feature requests.",
+        "retry": "Try again",
+        "backToHelp": "Back to Help"
+      },
+      "errorDetail": {
+        "message": "Could not load this feature request.",
+        "retry": "Try again",
+        "backToBoard": "Back to Feature Requests"
+      },
+      "errorNew": {
+        "message": "Could not load the submission form.",
+        "retry": "Try again",
+        "backToBoard": "Back to Feature Requests"
+      }
+    },
+    "terms": {
+      "actionCircle": {
+        "label": "Action Circle",
+        "summary": "The execution group that forms around a mission, with people contributing time, skill, money, influence, or services."
+      },
+      "authorityBadge": {
+        "label": "Authority Badge",
+        "summary": "A verified credential that changes how much weight a user has when validating, endorsing, or amplifying civic work."
+      },
+      "beneficiary": {
+        "label": "Beneficiary",
+        "summary": "The person or community directly affected by a Problem or helped by a mission outcome."
+      },
+      "category": {
+        "label": "Category",
+        "summary": "The structured civic domain that routes a Problem to the right people and reports."
+      },
+      "changeleader": {
+        "label": "Changeleader",
+        "summary": "A person who takes responsibility for leading a Mission Circle from a verified plan into real execution."
+      },
+      "ctaEngine": {
+        "label": "CTA Engine",
+        "summary": "The rules that decide which next action each persona should see on a Problem, mission, template, or inspiration."
+      },
+      "domainExpert": {
+        "label": "Domain Expert",
+        "summary": "A credentialed contributor who can verify evidence, review methods, and author stronger Solution Blueprints."
+      },
+      "donationReferral": {
+        "label": "Donation Referral",
+        "summary": "A non-custody donation record: money flows directly from donor to NGO, while SevaPremi tracks the referral."
+      },
+      "editorial": {
+        "label": "Editorial",
+        "summary": "The human trust and quality function for review, verification, moderation, and help content upkeep."
+      },
+      "endorse": {
+        "label": "Endorse",
+        "summary": "A heavier, evidence-bearing trust action such as validate, verify-local, amplify, or fund-committed."
+      },
+      "failureStory": {
+        "label": "Failure Story",
+        "summary": "A structured reflection that captures what blocked a mission so future communities can avoid the same trap."
+      },
+      "flag": {
+        "label": "Flag",
+        "summary": "A private safety action that sends risky content for moderation."
+      },
+      "idea": {
+        "label": "Idea",
+        "summary": "An early suggestion for solving a Problem before it becomes a reusable plan."
+      },
+      "inspiration": {
+        "label": "Inspiration",
+        "summary": "A proven external example, story, video, or case that can inspire Ideas, templates, or missions on SevaPremi."
+      },
+      "like": {
+        "label": "Like",
+        "summary": "A lightweight public reaction that says an issue matters to you."
+      },
+      "locality": {
+        "label": "Locality",
+        "summary": "The place context that anchors Problems, Stakeholders, feeds, missions, and evidence."
+      },
+      "matchingEngine": {
+        "label": "Matching Engine",
+        "summary": "The personalised ranking system that matches people to Problems, missions, inspirations, and Localities."
+      },
+      "missionCircle": {
+        "label": "Mission Circle",
+        "summary": "A small leadership group, up to three Changeleaders, that anchors real execution to a Solution Blueprint."
+      },
+      "moderation": {
+        "label": "Moderation",
+        "summary": "The safety and quality process for flags, AI suggestions, disputed claims, and risky content."
+      },
+      "nonCustody": {
+        "label": "Non-custody",
+        "summary": "SevaPremi does not hold donated funds; donations go directly to the receiving NGO or partner."
+      },
+      "problem": {
+        "label": "Problem",
+        "summary": "A community-reported civic issue tracked from first signal through outcomes."
+      },
+      "save": {
+        "label": "Save",
+        "summary": "A private bookmark for returning to important records without making a public signal."
+      },
+      "share": {
+        "label": "Share",
+        "summary": "A way to help a Problem, mission, or article travel beyond the app with reach signals."
+      },
+      "solutionBlueprint": {
+        "label": "Solution Blueprint",
+        "summary": "A reviewed, reusable action plan for solving similar Problems across Localities."
+      },
+      "stakeholder": {
+        "label": "Stakeholder",
+        "summary": "An organisation or role with responsibility, authority, resources, or influence around a Problem."
+      },
+      "stakeholderRep": {
+        "label": "Stakeholder Representative",
+        "summary": "A person responding on behalf of an NGO, government body, panchayat, RWA, school, hospital, or institution."
+      },
+      "subproject": {
+        "label": "Subproject",
+        "summary": "A focused workstream inside a Mission Circle, such as research, funding, outreach, advocacy, or monitoring."
+      },
+      "successStory": {
+        "label": "Success Story",
+        "summary": "A public account of what changed, what evidence proves it, and how another Locality can learn from it."
+      },
+      "tag": {
+        "label": "Tag",
+        "summary": "A flexible keyword that captures details a broader Category may miss."
+      },
+      "trustEngine": {
+        "label": "Trust Engine",
+        "summary": "The scoring layer that combines reactions, verification, endorsements, authority, recency, and outcomes."
+      },
+      "verify": {
+        "label": "Verify",
+        "summary": "A public ground-truth signal that says you can confirm the Problem or claim."
+      },
+      "viewCount": {
+        "label": "View Count",
+        "summary": "A reach signal showing how often a public page has been opened."
+      }
+    }
+  },
+  "welcome": {
+    "meta": {
+      "title": "Welcome to SevaPremi",
+      "description": "Choose the personas that match your role on the platform."
+    },
+    "stepOf": "Step {current} of {total}",
+    "step1": {
+      "heading": "How do you want to contribute?",
+      "body": "Pick the roles that fit you best. You can hold more than one, and you can change them later.",
+      "minHint": "Choose at least one",
+      "maxHint": "Up to four",
+      "next": "Continue"
+    },
+    "step2": {
+      "heading": "How SevaPremi works — in 60 seconds",
+      "body": "A quick look at the path from Problem to Story, so you know where your next action fits.",
+      "skip": "Skip tour",
+      "next": "Continue",
+      "slides": {
+        "problem": {
+          "title": "Problems create visibility",
+          "body": "Anyone can report a civic issue. Community reactions — like, verify, save — show what matters most to people nearby."
+        },
+        "idea": {
+          "title": "Ideas keep solutions open",
+          "body": "Before a plan is locked, anyone can suggest an approach. The best ideas get distilled into Solution Blueprints."
+        },
+        "template": {
+          "title": "Templates turn ideas into plans",
+          "body": "Expert-verified Solution Blueprints are reusable across localities, saving every community from starting from scratch."
+        },
+        "mission": {
+          "title": "Mission Circles drive execution",
+          "body": "Up to three Changeleaders anchor a Mission to a verified Template, invite Stakeholders, and track progress."
+        },
+        "story": {
+          "title": "Stories compound learning",
+          "body": "Success and failure stories feed back into Trust scores and help the next locality start smarter."
+        }
+      }
+    },
+    "step3": {
+      "heading": "Where are you based?",
+      "body": "Your locality shapes what you see first — nearby Problems, relevant Stakeholders, and missions forming near you.",
+      "back": "Back",
+      "skip": "Skip for now",
+      "next": "Continue"
+    },
+    "step4": {
+      "heading": "You're all set",
+      "body": "Your persona and locality are saved. Explore Problems near you, or dive into the Help Centre to learn more.",
+      "cta": "Go to SevaPremi",
+      "saving": "Saving…"
+    }
+  },
+  "charter": {
+    "cta": {
+      "join": "Join now",
+      "whatsapp": "Join WhatsApp community"
+    }
+  },
+  "footer": {
+    "tagline": "India's hyperlocal problem-solving platform.",
+    "openSource": "Stop Scrolling, Start Solving : Be a SevaPremi and Refer.",
+    "title": "SevaPremi — Meet, Learn & Solve Local Problems Across India",
+    "description": "SevaPremi helps individuals and organizations across India to meet locally and online, learn together, volunteer and solve real community challenges by uniting the strengths of citizens, business owners, corporates, NGOs, Government, experts, academic institutes, youth and change leaders, NRIs, Donors, Researchers and others with time, money, expertise and resources.",
+    "col": {
+      "discover": "Discover",
+      "takeAction": "Take action",
+      "about": "About",
+      "help": "Help",
+      "legal": "Legal"
+    },
+    "links": {
+      "browseProblems": "Browse problems",
+      "solutionBlueprints": "Solution Blueprints",
+      "solvers": "Solvers",
+      "browseLocalities": "Browse localities",
+      "tags": "Tags",
+      "inspirations": "Inspirations",
+      "trending": "Trending",
+      "sevaMilan": "Sneh Milan",
+      "swaVikas": "Samaj Vikas",
+      "sevashop": "Sahayog Bazaar",
+      "sevaYatra": "SevaYatra",
+      "cocreationHub": "Start a CoCreation Hub",
+      "becomeSaathi": "Saathi Fellowship",
+      "pledgeFunding": "Pledge funding",
+      "whatsApp": "Join WhatsApp community",
+      "localityDigest": "Locality digest",
+      "about": "About SevaPremi",
+      "charter": "SevaPremi Charter",
+      "whyJoin": "Why join SevaPremi",
+      "whatsNew": "What's new",
+      "helpCentre": "Help Centre",
+      "glossary": "Glossary A–Z",
+      "crisis": "Crisis (SOS)",
+      "featureRequests": "Feature requests",
+      "contact": "Contact",
+      "privacy": "Privacy",
+      "terms": "Terms"
+    }
+  },
+  "home": {
+    "eyebrow": "India's hyperlocal problem-solving platform",
+    "headline": {
+      "line1": "Together, let us co-create India's future.",
+      "line2": "One locality at a time."
+    },
+    "subheadline": "Pick the area you call home and the issues you care about. We'll show you exactly where you can help.",
+    "hero": {
+      "modeAria": "Choose how to find problems",
+      "mode": {
+        "browse": "Browse by area",
+        "search": "Quick search"
+      },
+      "whereLabel": "Where?",
+      "whereHelper": "Pick your area — your locality shapes what you see first.",
+      "whatProblemLabel": "What matters most to you?",
+      "whatProblemPlaceholder": "Pick a category…",
+      "browseCta": "Browse matching problems",
+      "reportCta": "Report a problem",
+      "secondary": {
+        "inspiration": "Share an inspiration",
+        "saathi": "Become a Saathi"
+      },
+      "dynamicCta": {
+        "none": "Browse all problems",
+        "localityOnly": "Show problems in {locality}",
+        "categoryOnly": "Browse {category} problems",
+        "both": "Show {category} problems in {locality}"
+      },
+      "problemCategories": {
+        "waste": "Waste",
+        "water": "Water",
+        "sanitation": "Sanitation",
+        "health": "Health",
+        "education": "Education",
+        "public_safety": "Public safety",
+        "transport": "Transport",
+        "energy": "Energy",
+        "housing": "Housing",
+        "livelihood": "Livelihood",
+        "environment": "Environment",
+        "women_safety": "Women safety",
+        "child_welfare": "Child welfare",
+        "governance": "Governance",
+        "other": "Other"
+      }
+    },
+    "askBox": {
+      "label": "Quick search",
+      "placeholder": "e.g. garbage near Bommanahalli school",
+      "helper": "Type a problem or a place. Voice input is coming soon.",
+      "submit": "Search",
+      "submitting": "Searching…",
+      "mic": {
+        "aria": "Voice input (coming soon)",
+        "tooltip": "Voice input is coming soon — type for now"
+      }
+    },
+    "liveNearYou": {
+      "eyebrowAllIndia": "Across India",
+      "title": "Live now — problems people are tracking",
+      "titleWithLocality": "Live now in {locality}",
+      "subtitle": "Real problems reported by communities. Tap any card to read the evidence and pitch in.",
+      "browseAll": "See all problems",
+      "noImage": "No image yet",
+      "emptyTitle": "No problems to show yet",
+      "emptyBody": "Once people in your area report a <problem>Problem</problem>, you'll see it here. You can be the first.",
+      "emptyPrimaryCta": "Browse all problems",
+      "emptySecondaryCta": "Report a problem"
+    },
+    "personaGrid": {
+      "eyebrow": "Pick your entry",
+      "title": "What brought you here today?",
+      "subtitle": "Each path lands you on a real, live page — not a marketing brochure.",
+      "cards": {
+        "iSaw": {
+          "title": "I saw a problem",
+          "body": "Got a five-minute window to log it? Capture the <help>Problem</help> with a photo, a place, and a category. Editors and locals take it from there.",
+          "cta": "Report a problem"
+        },
+        "iWantToHelp": {
+          "title": "I want to help",
+          "body": "Find something hands-on near you. Volunteer time, lend a skill, or join an upcoming <help>Mission Circle</help> when it forms.",
+          "cta": "See active problems"
+        },
+        "iCanVerify": {
+          "title": "I can verify",
+          "body": "Saw the same thing on the ground? <help>Verify</help> the report so it rises in the feed and reaches the right stakeholder.",
+          "cta": "See what needs verification"
+        },
+        "iCanFund": {
+          "title": "I can fund or support",
+          "body": "Browse the NGOs and stakeholders on the ground. Donations go to them directly — SevaPremi never custodies money. <help>Solution Blueprints</help> are coming next.",
+          "cta": "Browse stakeholders"
+        }
+      }
+    },
+    "comingNext": {
+      "eyebrow": "On the roadmap",
+      "title": "What's coming next",
+      "subtitle": "These surfaces are not yet live. Join the waitlist and we'll tell you the day they ship.",
+      "phases": {
+        "phase3": "Phase 3",
+        "phase4": "Phase 4",
+        "phase5": "Phase 5"
+      },
+      "cards": {
+        "missionCircles": {
+          "label": "Mission Circles",
+          "body": "Up to three Changeleaders coordinate verified work across subprojects."
+        },
+        "funding": {
+          "label": "Funding referrals",
+          "body": "Track donations from donor to NGO — without SevaPremi ever holding the money."
+        },
+        "solutionBlueprints": {
+          "label": "Solution Blueprints",
+          "body": "Reusable plans authored by domain experts. Clone what worked in Pune in your locality."
+        }
+      },
+      "cta": "Notify me"
+    },
+    "mobileBar": {
+      "browse": "Browse problems",
+      "report": "Report a problem"
+    },
+    "whyJoin": {
+      "eyebrow": "Why SevaPremi",
+      "title": "We are not another posting platform.",
+      "body": "SevaPremi is a problem-resolution system. Citizens log local civic problems, Mission Circles take them through verified solutions, and outcomes are published in public. Trust is earned through verified work, not loud opinions.",
+      "cta": "Why join SevaPremi",
+      "points": {
+        "realChange": "See real change in your locality, not just headlines",
+        "verifiedMissions": "Join missions that have already been screened by experts",
+        "trust": "Earn a public, verifiable track record through your contributions",
+        "noFees": "Free to use. SevaPremi never custodies donated funds."
+      }
+    },
+    "loopTitle": "How SevaPremi works",
+    "loopLead": "Every problem moves through six clear stages — from invisible to solved, with evidence at every step.",
+    "loop": {
+      "discover": {
+        "title": "Discover",
+        "body": "A searchable, SEO-indexed directory of problems, localities, stakeholders, solutions, and schemes — enriched with public data."
+      },
+      "adopt": {
+        "title": "Adopt",
+        "body": "A Change Leader picks a locality to transform or a cause across localities and announces a Mission."
+      },
+      "assemble": {
+        "title": "Assemble",
+        "body": "An Action Circle forms. Members join based on what they can contribute: time, skill, funds, influence, or services."
+      },
+      "execute": {
+        "title": "Execute",
+        "body": "Projects with milestones and tasks, cloned from expert-authored Solution Blueprints where they exist."
+      },
+      "evidence": {
+        "title": "Evidence",
+        "body": "Public activity stream, donation referrals, photos, outcomes. Transparency is the growth loop."
+      },
+      "compound": {
+        "title": "Compound",
+        "body": "Successful missions become templates. Localities learn from each other. Value compounds with every solved problem."
+      },
+      "problem": {
+        "title": "Problem",
+        "body": "Anyone reports a local civic issue. Reactions surface what matters."
+      },
+      "idea": {
+        "title": "Idea",
+        "body": "Anyone proposes an approach. Best ideas distil into Solution Blueprints."
+      },
+      "solutionBlueprint": {
+        "title": "Solution Blueprint",
+        "body": "Author-anyone, expert-verified, reusable across localities."
+      },
+      "missionCircle": {
+        "title": "Mission Circle",
+        "body": "Up to three Changeleaders anchor execution to a verified template."
+      },
+      "stakeholders": {
+        "title": "Stakeholders",
+        "body": "NGOs, panchayats, schools, hospitals — invited and accountable."
+      },
+      "progress": {
+        "title": "Progress",
+        "body": "Milestones and obstacles logged in public. No status theatre."
+      },
+      "impact": {
+        "title": "Impact",
+        "body": "Outcomes measured against the template's metrics. Numbers, not vibes."
+      },
+      "story": {
+        "title": "Story",
+        "body": "Success or failure — both go public, indexed for the next locality."
+      },
+      "phases": {
+        "live": "Live",
+        "inflight": "In flight",
+        "coming": "Coming"
+      },
+      "compoundLine": "Successful missions become templates. Localities learn from each other. Value compounds."
+    },
+    "whatsApp": {
+      "title": "Be part of the SevaPremi WhatsApp community",
+      "body": "Locality activations, asks for help, monthly digest highlights, and quick chats with the team — straight to your phone.",
+      "cta": "Open WhatsApp"
+    },
+    "saathiPromo": {
+      "eyebrow": "Lead in your area",
+      "title": "Become a SevaPremi Saathi",
+      "body": "A 500-hour experiential learning and community leadership fellowship. Hybrid, up to 15 Fellows per cohort, each guided by an assigned SevaMentor.",
+      "cta": "Apply for the Fellowship",
+      "commitment": "500 hours · Hybrid · Up to 15 Fellows · ₹1,200/month",
+      "exploreCta": "Explore the Saathi role"
+    },
+    "heroProof": {
+      "eyebrow": "Reported this week",
+      "recentlyReported": "{daysAgo, plural, one {# day} other {# days}} ago in {locality}"
+    },
+    "trust": {
+      "eyebrow": "Why this is safe ground",
+      "title": "Built so you can trust what you see",
+      "subtitle": "Four things SevaPremi will never compromise on.",
+      "row1": {
+        "title": "We never hold donated funds",
+        "body": "Donations go from donor to NGO directly. SevaPremi is a discovery platform, not a custodian.",
+        "cta": "How non-custody works"
+      },
+      "row2": {
+        "title": "Verified by experts and locals",
+        "body": "Domain experts validate plans. Locals confirm what's on the ground. Verification drives priority.",
+        "cta": "What verification means"
+      },
+      "row3": {
+        "title": "Outcomes are public",
+        "body": "Every story — success or failure — is on a public page, indexed and citable.",
+        "cta": "Browse the problems directory"
+      },
+      "row4": {
+        "title": "AI assists. Humans decide.",
+        "body": "AI suggestions go to a review queue. Nothing publishes without a person.",
+        "cta": "Read the AI policy"
+      }
+    },
+    "loopV3Title": "How SevaPremi works",
+    "loopV3Lead": "Eight steps from community signal to public story — with trust at every stage."
+  },
+  "problems": {
+    "title": "Problems",
+    "comingSoon": "The national problems directory launches with Phase 1. Join the waitlist to be notified when your locality goes live.",
+    "meta": {
+      "title": "Problems",
+      "description": "Browse unsolved civic and social problems across India — by locality, category, and stakeholder.",
+      "ogTitle": "Civic Problems — SevaPremi",
+      "ogDescription": "Browse and adopt unsolved civic problems across India."
+    },
+    "reportCta": "Report a Problem",
+    "summary": "{count, plural, =0 {Civic and social issues reported by communities across India} one {# civic issue reported across India} other {# civic issues reported across India}}",
+    "summaryFallback": "Civic and social issues reported by communities across India",
+    "search": "Search problems…",
+    "sort": {
+      "label": "Sort by",
+      "newest": "Newest",
+      "severity": "Most Urgent"
+    },
+    "view": {
+      "cards": "Cards",
+      "list": "List"
+    },
+    "sidebar": {
+      "category": "Category",
+      "status": "Status",
+      "all": "All",
+      "heading": "Filters",
+      "mobileSummary": "Filters",
+      "ariaLabel": "Problem filters"
+    },
+    "mobile": {
+      "category": "Cat:",
+      "status": "Status:"
+    },
+    "error": "Failed to load problems. Please refresh.",
+    "empty": {
+      "filteredTitle": "No problems match these filters",
+      "filteredBody": "Try adjusting the filters or search term.",
+      "noneTitle": "No problems yet",
+      "noneBody": "Be the first to report an issue in your community."
+    },
+    "editorial": "Editorial",
+    "funnel": {
+      "solutions": "{count, plural, =0 {Add a solution} one {# Solution Blueprint} other {# Solution Blueprints}}",
+      "circles": "{count, plural, =0 {Start a circle} one {# Action Circle} other {# Action Circles}}",
+      "solutionsAria": "Solution blueprints for this problem",
+      "circlesAria": "Action circles for this problem"
+    },
+    "engagement": {
+      "likes": "Likes",
+      "comments": "Comments",
+      "shares": "Shares",
+      "views": "Views"
+    },
+    "severity": {
+      "minor": "Minor",
+      "low": "Low",
+      "moderate": "Moderate",
+      "high": "High",
+      "critical": "Critical"
+    },
+    "category": {
+      "waste": "Waste",
+      "water": "Water",
+      "sanitation": "Sanitation",
+      "health": "Health",
+      "education": "Education",
+      "public_safety": "Public Safety",
+      "transport": "Transport",
+      "energy": "Energy",
+      "housing": "Housing",
+      "livelihood": "Livelihood",
+      "environment": "Environment",
+      "women_safety": "Women Safety",
+      "child_welfare": "Child Welfare",
+      "governance": "Governance",
+      "other": "Other"
+    },
+    "status": {
+      "reported": "Reported",
+      "acknowledged": "Acknowledged",
+      "in_progress": "In Progress",
+      "resolved": "Resolved",
+      "archived": "Archived"
+    },
+    "activeFilters": {
+      "label": "Active filters",
+      "clearAll": "Clear all",
+      "remove": "Remove filter",
+      "chip": {
+        "category": "Category: {value}",
+        "status": "Status: {value}",
+        "search": "Search: \"{value}\"",
+        "locality": "Locality contains: {value}",
+        "localityFromNav": "Locality: {value} (from nav)",
+        "needsVerification": "Needs verification",
+        "tag": "Tag: #{value}"
+      }
+    },
+    "tagsSidebar": "Tags",
+    "tagsMobile": "Tags:",
+    "tag": {
+      "urban": "Urban",
+      "rural": "Rural",
+      "health": "Health",
+      "water": "Water",
+      "waste": "Waste",
+      "education": "Education",
+      "women": "Women",
+      "children": "Children",
+      "infra": "Infrastructure",
+      "gov-gap": "Gov gap",
+      "tourism": "Tourism",
+      "air": "Air"
+    },
+    "catalogue": {
+      "badge": "Common",
+      "commonIn": "Common in {layer}",
+      "tapToReport": "Tap to report this in your area →",
+      "layer": {
+        "nearby": "your nearby area",
+        "locality": "your locality",
+        "area_cluster": "your area cluster",
+        "region": "your region",
+        "city": "your city",
+        "district": "your district",
+        "state": "your state",
+        "zone": "your zone",
+        "country": "India"
+      }
+    }
+  },
+  "tags": {
+    "meta": {
+      "title": "Tags — browse problems by topic",
+      "description": "Hashtag-style tags grouped by theme. Tap any tag to see problems filed under it across India."
+    },
+    "eyebrow": "Browse by tag",
+    "title": "Tags people are tracking",
+    "lead": "Tags are short, freeform labels added to problems and stories — water, food, addiction, noise, women-safety, transparency. Tap one to see what's been filed under it.",
+    "sourceFromDb": "Showing {count} active tags from the registry.",
+    "sourceFallback": "Showing {count} curated popular tags. The live registry is empty or unreachable in this preview.",
+    "categories": {
+      "environment": "Environment",
+      "food": "Food & livelihood",
+      "health": "Health",
+      "education": "Education",
+      "safety": "Safety",
+      "infra": "Infrastructure",
+      "governance": "Governance",
+      "people": "People",
+      "area": "Area",
+      "other": "Other"
+    },
+    "cta": {
+      "title": "Want to add a new tag?",
+      "body": "Tags are added when you report a problem or share a story. New ones go to the editorial queue for review before they enter the canonical registry.",
+      "browseCategories": "Browse categories",
+      "reportProblem": "Report a problem"
+    }
+  },
+  "tagHub": {
+    "meta": {
+      "title": "#{slug} — civic problems tagged {label} in India | SevaPremi",
+      "ogTitle": "#{slug} on SevaPremi",
+      "fallbackDescription": "Civic problems, ideas, and missions tagged #{slug} on SevaPremi.",
+      "notFoundTitle": "Tag not found — SevaPremi"
+    },
+    "header": {
+      "reportCta": "Report a problem with #{slug}",
+      "browseAll": "Browse all tags",
+      "activeCount": "{count} posts tagged in the registry.",
+      "curatedFallback": "Curated tag — counts will appear as posts come in."
+    },
+    "about": {
+      "heading": "About this tag",
+      "autoPopulated": "Auto-populated description. Tag Editor handover coming soon."
+    },
+    "challenges": {
+      "heading": "Top 3 civic challenges"
+    },
+    "tabs": {
+      "cluster": "Area Cluster",
+      "district": "District",
+      "panIndia": "Pan-India",
+      "viewAll": "View all {count} →"
+    },
+    "subFilters": {
+      "myArea": "My Area",
+      "locality": "Locality",
+      "region": "Region",
+      "city": "City",
+      "state": "State",
+      "zone": "Zone"
+    },
+    "empty": {
+      "setLocality": "Set your locality to see what's happening near you.",
+      "setLocalityCta": "Set my locality",
+      "cta": "Report a problem with #{slug}",
+      "cluster": {
+        "my-area": "Nothing tagged #{slug} in your 5 km area yet. Be the first to report.",
+        "locality": "No posts tagged #{slug} in your locality yet. Start the conversation."
+      },
+      "district": {
+        "region": "No posts tagged #{slug} in your region yet.",
+        "city": "No posts tagged #{slug} in your city yet."
+      },
+      "pan-india": {
+        "state": "No posts tagged #{slug} across India yet. Be the first.",
+        "zone": "No posts tagged #{slug} in any India zone yet."
+      }
+    },
+    "related": {
+      "heading": "Related tags"
+    },
+    "tagEditor": {
+      "title": "Want to shape what visitors read here?",
+      "body": "Tag Editors curate the description and challenges for a tag. The role is in development — drop your interest below and we'll loop you in.",
+      "cta": "Become a Tag Editor for #{slug}"
+    },
+    "og": {
+      "eyebrow": "SevaPremi · {category}",
+      "tagline": "Civic problems and missions in India"
+    }
+  },
+  "localityHub": {
+    "meta": {
+      "title": "{label} — civic problems, missions, and stakeholders | SevaPremi",
+      "ogTitle": "{label} on SevaPremi",
+      "notFoundTitle": "Locality not yet covered — SevaPremi"
+    },
+    "aria": {
+      "breadcrumb": "Breadcrumb",
+      "tabs": "Locality hub view"
+    },
+    "error": {
+      "loadFailed": "This locality page could not be loaded.",
+      "retry": "Try again",
+      "browseAll": "Browse all localities"
+    },
+    "notFound": {
+      "eyebrow": "404",
+      "title": "Locality not yet covered",
+      "body": "We don't have a curated page for this locality yet. SevaPremi is rolling out one locality at a time, starting with our pilot areas. Browse the catalog or tell us where you'd like us to land next.",
+      "browseCta": "Browse pilot localities",
+      "saathiCta": "Bring SevaPremi to your locality"
+    },
+    "og": {
+      "eyebrow": "SevaPremi · {layer}",
+      "tagline": "Civic problems and missions in India"
+    },
+    "header": {
+      "browseAll": "Localities",
+      "reportCta": "Report a problem in {label}",
+      "saathiCta": "Become a Saathi for {label}"
+    },
+    "about": {
+      "heading": "About this locality",
+      "editorial": "Hand-curated by editorial. Tell us what's missing."
+    },
+    "challenges": {
+      "heading": "Top 3 civic challenges"
+    },
+    "tabs": {
+      "topics": "Topics",
+      "recent": "Recent problems",
+      "stakeholders": "Stakeholders",
+      "viewAllPosts": "View all {count} →",
+      "viewAllStakeholders": "Browse all stakeholders →",
+      "topicCount": "{count}"
+    },
+    "empty": {
+      "topics": "No topics tracked in {label} yet. Be the first to report a problem.",
+      "recent": "No problems posted in {label} yet. Start the conversation.",
+      "stakeholders": "No verified stakeholders linked to {label} yet — we're rolling them out one locality at a time."
+    },
+    "saathiPanel": {
+      "title": "Lead the conversation in {label}",
+      "body": "Saathis are the on-ground hosts of SevaPremi in their locality — they walk problems from being reported to being resolved. Tell us you want to lead in your area and we'll loop you in.",
+      "cta": "Apply to be a Saathi for {label}"
+    },
+    "layers": {
+      "nearby": "Nearby",
+      "locality": "Locality",
+      "area_cluster": "Area Cluster",
+      "region": "Region",
+      "city": "City",
+      "district": "District",
+      "state": "State",
+      "zone": "Zone",
+      "country": "Country"
+    }
+  },
+  "problemCategories": {
+    "meta": {
+      "title": "Problem categories",
+      "description": "Browse problems by category and sub-category. Pick the one closest to you and we'll show what's already being tracked, and where you can help."
+    },
+    "eyebrow": "What needs fixing",
+    "title": "Pick a category to explore",
+    "lead": "Civic problems are organised by category. Tap a category title to see everything in that area, or pick a specific sub-category to drill in.",
+    "noSubsYet": "Use this category for problems that don't fit elsewhere.",
+    "viewAllInCategory": "See all {category} problems",
+    "cantFind": {
+      "title": "Don't see your problem?",
+      "body": "Anyone can add a new problem in two minutes. No account needed for some basic info.",
+      "cta": "Report a new problem"
+    },
+    "subs": {
+      "solidWaste": "Solid waste",
+      "plastic": "Plastic",
+      "eWaste": "E-waste",
+      "sewageSolids": "Sewage solids",
+      "organic": "Organic / wet",
+      "drinking": "Drinking water",
+      "drainage": "Drainage",
+      "waterBodies": "Water bodies",
+      "groundwater": "Groundwater",
+      "supply": "Water supply",
+      "toilets": "Public toilets",
+      "hygiene": "Hygiene",
+      "sewerage": "Sewerage",
+      "publicCleanliness": "Public cleanliness",
+      "clinics": "Clinics & PHCs",
+      "ambulance": "Ambulance",
+      "medicines": "Medicines",
+      "mentalHealth": "Mental health",
+      "maternalChild": "Maternal & child",
+      "schools": "Schools",
+      "teachers": "Teachers",
+      "midDayMeal": "Mid-day meal",
+      "infrastructure": "Infrastructure",
+      "scholarships": "Scholarships",
+      "police": "Police response",
+      "streetLighting": "Street lighting",
+      "emergency": "Emergency response",
+      "firstResponder": "First responders",
+      "roads": "Roads & potholes",
+      "publicTransport": "Public transport",
+      "signals": "Traffic signals",
+      "parking": "Parking",
+      "pedestrian": "Pedestrian safety",
+      "electricity": "Electricity supply",
+      "solar": "Solar",
+      "gas": "Cooking gas",
+      "slumRedevelopment": "Slum redevelopment",
+      "rental": "Rental housing",
+      "ownership": "Ownership disputes",
+      "repair": "Repair & maintenance",
+      "jobs": "Jobs",
+      "training": "Training",
+      "msmes": "MSMEs",
+      "agri": "Agriculture & mandi",
+      "trees": "Trees & green cover",
+      "airQuality": "Air quality",
+      "parks": "Parks",
+      "biodiversity": "Biodiversity",
+      "noise": "Noise pollution",
+      "harassment": "Harassment",
+      "helplines": "Helplines",
+      "shelter": "Shelters",
+      "awareness": "Awareness",
+      "anganwadi": "Anganwadi",
+      "abuseHelplines": "Abuse helplines",
+      "malnutrition": "Malnutrition",
+      "pocso": "POCSO concerns",
+      "services": "Public services",
+      "grievances": "Grievance redressal",
+      "transparency": "Transparency",
+      "rti": "RTI"
+    }
+  },
+  "localities": {
+    "title": "Localities",
+    "comingSoon": "Every state, district, taluka, ward, and pincode — with linked problems, schemes, and missions. Live in Phase 1.",
+    "meta": {
+      "title": "Localities — browse India by state and district",
+      "description": "Every state and union territory, with districts and wards where SevaPremi is active. Tap a state to expand."
+    },
+    "eyebrow": "Where India lives",
+    "lead": "Browse SevaPremi by state, district and ward. Pilot states have at least one Saathi or active community on the ground today; everyone else is on the waitlist while we activate.",
+    "counts": "{states} states & UTs · {pilots} with active pilots",
+    "pilotPill": "Active",
+    "districtsComingSoon": "Districts will appear here as soon as the first Saathi activates this state. Want to be that Saathi?",
+    "wardsComingSoon": "Wards coming as the cohort activates this district.",
+    "regions": {
+      "north": "North",
+      "south": "South",
+      "west": "West",
+      "central": "Central",
+      "east": "East",
+      "northeast": "Northeast"
+    },
+    "cta": {
+      "title": "Don't see your area active yet?",
+      "body": "Saathis activate localities by bringing their own ground. Lead one in your state.",
+      "button": "Become a Saathi for your area"
+    }
+  },
+  "stakeholders": {
+    "title": "Stakeholders",
+    "comingSoon": "Individuals, families, youth, clubs, schools, donors, startups, investors, and government — every family of stakeholders, with their own role on the platform."
+  },
+  "solutions": {
+    "title": "Solution Blueprints",
+    "directory": {
+      "title": "Solution Blueprints",
+      "description": "Verified, reusable methodologies for civic problems — authored by domain experts and editorially reviewed, ready to adopt into a Mission Circle in your locality.",
+      "metaDescription": "Browse verified Solution Blueprints on SevaPremi — reusable methodologies that Mission Circles can adopt.",
+      "authorNew": "Author a template",
+      "filters": {
+        "allCategories": "All categories",
+        "allLocalityTypes": "All locality types",
+        "sortLabel": "Sort",
+        "sortRecent": "Recently verified",
+        "sortAdopted": "Most adopted",
+        "apply": "Filter"
+      },
+      "emptyTitle": "No verified Solution Blueprints yet.",
+      "emptyBody": "Browse Inspirations for proven examples — many of them will become templates here.",
+      "emptyBrowseInspiration": "Browse Inspirations",
+      "emptyLearnMore": "Learn about Solution Blueprints"
+    },
+    "card": {
+      "verifiedBadge": "Verified",
+      "adoptedCount": "{count, plural, one {Adopted by # mission} other {Adopted by # missions}}"
+    },
+    "detail": {
+      "backToList": "Solution Blueprints",
+      "methodology": "Methodology",
+      "materials": "Materials required",
+      "duration": "Estimated duration",
+      "durationValue": "{days, plural, one {# day} other {# days}}",
+      "cost": "Estimated cost (INR)",
+      "volunteers": "Volunteers needed (minimum)",
+      "volunteersValue": "{n, plural, one {# person} other {# people}}",
+      "applicableCategories": "Applicable categories",
+      "applicableLocalityTypes": "Applies to localities of type",
+      "inspiredByLabel": "Inspired by",
+      "inspiredByLink": "View the source Inspiration",
+      "adoptionEmpty": "Not yet adopted by any Mission Circle.",
+      "adoptionSummary": "{count, plural, one {Adopted by # Mission Circle.} other {Adopted by # Mission Circles.}}",
+      "authorAnother": "Author another template",
+      "adoptIntoCircle": "Adopt — form a Mission Circle",
+      "statusDraft": "Draft",
+      "statusInReview": "In review",
+      "statusRejected": "Needs revision",
+      "statusRetired": "Retired",
+      "author": {
+        "panelTitle": "Your draft",
+        "draftHint": "Submit for review when the methodology is ready. A verifier or editorial team member will approve, request changes, or reject.",
+        "edit": "Edit",
+        "editComingInPR3plus": "Edit support arrives in a follow-up.",
+        "submitForReview": "Submit for review",
+        "inReviewHint": "Submitted. A verifier will respond. You'll be notified when the status changes.",
+        "rejectedHint": "A reviewer asked for changes. Edit your draft to address the feedback, then submit again."
+      }
+    },
+    "new": {
+      "title": "Author a Solution Blueprint",
+      "description": "Turn a proven methodology into a reusable template that any Mission Circle in India can adopt. Submit for review when you're ready — a verifier or editorial team member will approve before it appears in the public directory.",
+      "inspiredByNotice": "This template is being authored from an existing Inspiration. The link back is preserved automatically.",
+      "inspiredByNoticeWithTitle": "Authoring a Solution Blueprint inspired by \"{title}\". The link back to the source Inspiration is preserved automatically.",
+      "prefilledHint": "Applicable categories and locality types have been pre-filled from the Inspiration. Adjust them to match your methodology's actual scope before submitting.",
+      "section": {
+        "identity": "What is it",
+        "methodology": "How to execute it",
+        "materials": "What it needs",
+        "estimates": "Effort and cost",
+        "applicability": "Where it applies"
+      },
+      "field": {
+        "title": "Title",
+        "titlePlaceholder": "Short, action-oriented name (5-300 chars)",
+        "summary": "Short summary",
+        "summaryPlaceholder": "1-2 paragraphs the reader sees before opening the methodology. Plain English; 20-1000 chars.",
+        "methodology": "Methodology (Markdown)",
+        "methodologyPlaceholder": "Step-by-step. Headings, lists, and inline links are fine. Minimum 50 chars.",
+        "methodologyHint": "Write for a Changeleader in a different locality. Be specific about prerequisites, sequencing, and likely friction.",
+        "materialAddLabel": "Add a required material",
+        "materialPlaceholder": "e.g. bricks, cement, PVC pipes",
+        "materialAdd": "Add",
+        "materialRemove": "Remove {material}",
+        "duration": "Estimated duration (days)",
+        "volunteers": "Minimum volunteers",
+        "costMin": "Minimum cost (INR)",
+        "costMax": "Maximum cost (INR)",
+        "categories": "Applicable problem categories",
+        "categoriesHint": "Pick at least one. Tap to toggle.",
+        "localityTypes": "Applicable locality types",
+        "localityTypesHint": "Pick at least one. Tap to toggle."
+      },
+      "action": {
+        "saveDraft": "Save as draft",
+        "submitForReview": "Submit for review",
+        "submitHint": "Saving as draft keeps the template private to you. Submit for review opens it to the verifier queue — AI screen + human approval before it appears publicly."
+      },
+      "success": {
+        "title": "Submitted for review",
+        "description": "Your template is in the verifier queue. You'll be notified when a verifier or editorial team member acts on it. In the meantime, your draft is visible at the link below.",
+        "next": {
+          "aiScreen": "AI screens for spam, safety, and similarity to existing templates.",
+          "verifierReview": "A verifier (or editorial) approves, requests changes, or rejects.",
+          "publish": "Once verified, your template appears in the public directory and Mission Circles can adopt it."
+        },
+        "viewMyDraft": "View my draft",
+        "browseDirectory": "Browse verified templates"
+      }
+    },
+    "error": {
+      "loadFailed": "We couldn't load Solution Blueprints right now. Please try again in a moment.",
+      "retry": "Retry"
+    },
+    "adminQueue": {
+      "title": "Verification queue",
+      "description": "Solution Blueprints waiting for verifier or editorial review. Oldest first. Approve to publish, or reject with feedback so the author can revise.",
+      "filterByCategory": "Filter by category",
+      "filterAll": "All categories",
+      "filterApply": "Filter",
+      "countLabel": "{count, plural, one {# template waiting} other {# templates waiting}}",
+      "emptyTitle": "Nothing waiting for review.",
+      "emptyBody": "When authors submit templates, they show up here oldest-first. Check back after authors have had time to draft.",
+      "inReviewBadge": "In review",
+      "submittedAt": "Submitted {when}",
+      "approve": "Approve",
+      "reject": "Reject",
+      "cancel": "Cancel",
+      "approvePanelTitle": "Approve this template",
+      "rejectPanelTitle": "Reject with feedback",
+      "approveNotesPlaceholder": "Optional note for the author (thanks, caveats, small follow-ups). Up to 500 characters.",
+      "rejectNotesPlaceholder": "Required. Tell the author what to revise. Be specific and actionable. Up to 500 characters.",
+      "notesHelp": "{remaining} characters remaining.",
+      "rejectNotesRequired": "Please write a short reason (at least 10 characters) so the author knows what to revise.",
+      "confirmApprove": "Confirm approve",
+      "confirmReject": "Confirm reject"
+    },
+    "comingSoon": "Domain-expert-authored Solution Blueprints, cloneable into real missions. Opening in Phase 5."
+  },
+  "intro": {
+    "meta": {
+      "title": "A guided introduction",
+      "description": "An end-to-end walkthrough of SevaPremi for collaborators, stakeholders, and early team — what we are building, why, and how it works on the ground."
+    }
+  },
+  "missions": {
+    "title": "Missions",
+    "comingSoon": "Change Leaders will announce Missions here. Action Circles assemble, projects execute, outcomes get published. Live in Phase 3."
+  },
+  "stories": {
+    "title": "Stories",
+    "comingSoon": "Real stories of civic action — positive changes won and persistent problems still standing — from communities across India. Coming in Phase 1.",
+    "eyebrow": "What missions grow into",
+    "tagline": "Success and failure stories from across India — both fuel the next attempt.",
+    "intro": "Stories of civic action — what happened, who showed up, what changed, and what stalled. Successes inspire replication; abandoned attempts teach the next locality what to watch for.",
+    "outcome": {
+      "label": "Outcome",
+      "success": "Success",
+      "in_progress": "In progress",
+      "abandoned": "Abandoned"
+    },
+    "categoryFilter": {
+      "label": "Category",
+      "all": "All categories"
+    },
+    "filter": {
+      "ariaLabel": "Story filters",
+      "heading": "Filters"
+    },
+    "empty": "No stories match these filters. Clear a pill to see more.",
+    "soonBadge": "Sample",
+    "error": {
+      "heading": "We couldn't load Stories.",
+      "body": "Something went wrong loading the stories index. Try again, and if it keeps failing drop us a line.",
+      "retry": "Try again"
+    }
+  },
+  "circles": {
+    "title": "Circles",
+    "comingSoon": "Action Circles assemble around missions. Find circles in your state, district, or taluka — or one forming near you. Live in Phase 3.",
+    "eyebrow": "Local Circles",
+    "tagline": "Small neighbourhood groups you can join — and the gatherings happening near you.",
+    "intro": "A Local Circle is a small, ongoing group of neighbours who meet around a shared interest — reading, fitness, meditation, ridesharing and more. Join one to find your people on your street.",
+    "upcomingHeading": "Upcoming gatherings",
+    "noEvents": "No gatherings scheduled right now — check back soon.",
+    "circlesHeading": "Sneh Milan Circles by Locality",
+    "members": "{count, plural, one {# member} other {# members}}",
+    "going": "{count, plural, one {# going} other {# going}}",
+    "cadenceLabel": "Meets",
+    "cadence": {
+      "weekly": "Weekly",
+      "fortnightly": "Fortnightly",
+      "monthly": "Monthly",
+      "ongoing": "Ongoing"
+    },
+    "error": {
+      "heading": "We couldn't load Circles.",
+      "body": "The page had a hiccup. Please try again.",
+      "retry": "Try again"
+    },
+    "empty": "No circles in your locality yet — starting one is the fastest way to find your neighbours.",
+    "footerPrompt": "Don't see your neighbourhood? Local Circles roll out locality by locality — a join flow is coming soon.",
+    "meta": {
+      "title": "Local Circles — neighbourhood groups & gatherings | SevaPremi",
+      "description": "Find neighbourhood Circles near you — reading, fitness, meditation, potluck, ridesharing and more — plus upcoming local gatherings.",
+      "ogTitle": "Local Circles on SevaPremi",
+      "ogDescription": "Small neighbourhood groups you can join, and the gatherings happening near you."
+    }
+  },
+  "events": {
+    "eyebrow": "Sneh Milan",
+    "title": "Upcoming Sneh Milans",
+    "tagline": "Sneh Milans happening across our pilot localities — open to neighbours, free to attend.",
+    "intro": "A Sneh Milan is a SevaPremi meetup — a potluck, an open mic, a clean-up drive, a study circle. Independent of any Mission Circle, RSVP-able by anyone.",
+    "upcomingHeading": "Upcoming",
+    "byLocalityHeading": "By locality",
+    "noEvents": "No upcoming Sneh Milans right now — check back soon, or organise one yourself.",
+    "going": "{count, plural, one {# going} other {# going}}",
+    "capacityLeft": "{remaining, plural, one {# spot left} other {# spots left}}",
+    "capacityFull": "At capacity",
+    "venueLine": "{venue}, {locality}",
+    "empty": "No Sneh Milans in your locality yet — check back as we expand.",
+    "footerPrompt": "Hosting a Sneh Milan? Soon you'll be able to publish your own from this page.",
+    "samples": {
+      "eyebrow": "Sample stories",
+      "heading": "What a Sneh Milan can lead to",
+      "intro": "Illustrative stories from neighbourhood gatherings — first cleanup, a school garden, a kids' library, an evening of music for elders. Real story write-ups land with the Stories feature.",
+      "soon": "Coming soon"
+    },
+    "error": {
+      "heading": "We couldn't load Sneh Milans.",
+      "body": "The page had a hiccup. Please try again.",
+      "retry": "Try again"
+    },
+    "meta": {
+      "title": "Sneh Milan — civic meetups across India | SevaPremi",
+      "description": "Find Sneh Milans in your locality — potlucks, study circles, open mics, clean-up drives and more. RSVP and turn up.",
+      "ogTitle": "Sneh Milan on SevaPremi",
+      "ogDescription": "Open neighbourhood gatherings, RSVP-able by anyone."
+    },
+    "discovery": {
+      "filters": {
+        "label": "Filters",
+        "radius": "Within",
+        "date": "When"
+      },
+      "radius": {
+        "km1": "1 km",
+        "km5": "5 km",
+        "km30": "30 km",
+        "all": "All India"
+      },
+      "date": {
+        "week": "This week",
+        "month": "This month",
+        "all": "All upcoming"
+      },
+      "locationLabel": "Your location",
+      "locationNone": "Pick a location to filter by distance",
+      "geo": {
+        "idle": "Show Sneh Milans near you?",
+        "useMyLocation": "Use my location",
+        "prompting": "Asking your browser for location…",
+        "granted": "Showing Sneh Milans near your location",
+        "changeLocation": "Change"
+      },
+      "localityPicker": {
+        "label": "Or pick a locality",
+        "placeholder": "Choose a locality…"
+      },
+      "results": {
+        "heading": "Sneh Milans matching your filters",
+        "count": "{count, plural, =0 {No Sneh Milans match} one {# Sneh Milan} other {# Sneh Milans}}",
+        "empty": "No Sneh Milans match these filters. Widen the radius, change the date, or browse all India."
+      }
+    },
+    "detail": {
+      "eyebrow": "Sneh Milan",
+      "cancelledBanner": "This Sneh Milan has been cancelled.",
+      "completedBanner": "This Sneh Milan has ended.",
+      "aboutHeading": "About this Sneh Milan",
+      "whenHeading": "When",
+      "whereHeading": "Where",
+      "attendingHeading": "Who's going",
+      "hostHeading": "Hosted by",
+      "rsvpButton": "RSVP",
+      "unrsvpButton": "Cancel RSVP",
+      "rsvpedBadge": "You're going",
+      "signInToRsvp": "Sign in to RSVP",
+      "goingSummary": "{count, plural, one {# person going} other {# people going}}",
+      "goingOfCapacity": "{count}/{capacity} going",
+      "noOneYet": "No one has RSVP'd yet — be the first.",
+      "rsvpError": "RSVP didn't go through. Please try again.",
+      "unrsvpError": "Couldn't cancel your RSVP. Please try again."
+    }
+  },
+  "organizations": {
+    "title": "Organizations",
+    "comingSoon": "NGOs, clubs, schools, government bodies, startups, associations — every organisational stakeholder with their own profile and role on SevaPremi."
+  },
+  "funding": {
+    "title": "Funding",
+    "comingSoon": "Donors, philanthropists, CSR teams, impact investors, NRIs, and international agencies — matched to the right missions. Donations go directly to NGOs; SevaPremi is a discovery layer."
+  },
+  "media": {
+    "title": "Media",
+    "comingSoon": "Influencers, radio, print, TV, and digital media — amplifying solutions and drawing attention to India's most persistent unsolved problems."
+  },
+  "providers": {
+    "title": "Service Providers",
+    "comingSoon": "Tech, consulting, marketing, legal, and impact assessment providers who want to contribute skills and services to social missions."
+  },
+  "trending": {
+    "title": "Trending",
+    "comingSoon": "The most active problems, missions, and localities this week — updated in real time as communities take action."
+  },
+  "whatsNew": {
+    "title": "What's New",
+    "comingSoon": "New features, new localities going live, new expert-authored solution blueprints, new milestones — all in one feed."
+  },
+  "about": {
+    "title": "About SevaPremi",
+    "comingSoon": "Our story, our mission, the team, our values, and how we operate as a platform. India's largest hyperlocal problem-solving community."
+  },
+  "saathi": {
+    "title": "Local Saathi",
+    "comingSoon": "Saathis are SevaPremi's hyperlocal operators — they know every ward, every unsolved problem, every community leader. Find or become a Saathi."
+  },
+  "dashboard": {
+    "title": "Your Dashboard",
+    "subtitle": "Your contributions, RSVPs, missions joined, endorsements given, and pending actions — in one place.",
+    "menu": {
+      "overview": "Overview",
+      "myContributions": "My Contributions",
+      "rsvps": "My RSVPs",
+      "circlesIveJoined": "Action Circles",
+      "endorsements": "Endorsements",
+      "invite": "Invite & Earn",
+      "settings": "Settings",
+      "access": "Roles & Access"
+    },
+    "overview": {
+      "heading": "Welcome back",
+      "body": "Your personalised feed lands with the persona-shaped home (P3.0). Until then, pick a section from the menu to manage your account."
+    },
+    "settings": {
+      "heading": "Settings",
+      "body": "Manage your locality, language, theme, and account preferences."
+    }
+  },
+  "experts": {
+    "title": "Subject Experts",
+    "comingSoon": "Domain experts who author Solution Blueprints — engineers, doctors, educators, lawyers, and specialists who turn knowledge into replicable civic action."
+  },
+  "auth": {
+    "join": {
+      "headlineLead": "Join your neighbours ",
+      "headlineEmph": "solving what's broken",
+      "headlineTail": " — near you.",
+      "subhead": "One tap signs you in or creates your account. No password to remember."
+    },
+    "login": {
+      "headlineLead": "Welcome back to ",
+      "headlineEmph": "SevaPremi",
+      "headlineTail": ".",
+      "subhead": "Sign in with a one-tap link — no password needed."
+    },
+    "emailLabel": "Email address",
+    "emailPlaceholder": "you@example.com",
+    "sendLink": "Send me a magic link",
+    "sending": "Sending your link…",
+    "orDivider": "or",
+    "continueWithGoogle": "Continue with Google",
+    "invitedBy": "{name} invited you to SevaPremi",
+    "trust": "No password to remember. We'll never share your email.",
+    "legal": "By continuing you agree to our Terms and Privacy Policy.",
+    "switchPromptLogin": "New to SevaPremi?",
+    "switchActionLogin": "Create your account",
+    "switchPromptJoin": "Already a member?",
+    "switchActionJoin": "Log in",
+    "sent": {
+      "title": "Check your inbox",
+      "body": "We sent a one-tap sign-in link to",
+      "openProvider": "Open {provider}",
+      "resend": "Resend link",
+      "resendIn": "Resend in {seconds}s",
+      "resent": "Sent again — check your inbox.",
+      "wrongEmail": "Use a different email",
+      "spamHint": "Can't find it? Check spam, or",
+      "googleFallback": "continue with Google instead."
+    },
+    "errors": {
+      "invalidEmail": "Enter a valid email address.",
+      "rateLimited": "Too many attempts. Please wait a minute and try again.",
+      "generic": "Something went wrong. Please try again."
+    }
+  },
+  "login": {
+    "title": "Log In",
+    "legal": "By continuing, you agree to our User Agreement and acknowledge that you understand the Privacy Policy.",
+    "continueWithGoogle": "Continue with Google",
+    "or": "OR",
+    "emailPlaceholder": "Email",
+    "passwordPlaceholder": "Password",
+    "forgot": "Forgot password?",
+    "submit": "Log In",
+    "submitting": "Signing in…",
+    "newHere": "New to SevaPremi?",
+    "signUp": "Sign Up",
+    "errorGeneric": "Invalid email or password."
+  },
+  "resetPassword": {
+    "title": "Reset password",
+    "requestBody": "Enter the email associated with your account and we'll send you a link to reset your password.",
+    "emailPlaceholder": "Email",
+    "sendLink": "Send reset link",
+    "sending": "Sending…",
+    "sent": "If an account exists for that email, a reset link is on its way.",
+    "newPasswordTitle": "Choose a new password",
+    "newPasswordPlaceholder": "New password",
+    "save": "Save password",
+    "saving": "Saving…",
+    "saved": "Password updated. You can close this tab.",
+    "back": "Back to log in",
+    "errorGeneric": "Something went wrong. Please try again."
+  },
+  "waitlist": {
+    "placeholder": "your@email.com",
+    "cta": "Join the waitlist",
+    "submitting": "Submitting…",
+    "success": "Thanks — we'll be in touch.",
+    "error": "Something went wrong. Please try again."
+  },
+  "reactions": {
+    "like": "Like",
+    "verify": "Verify",
+    "save": "Save",
+    "share": "Share",
+    "groupLabel": "Reactions",
+    "keyboardHint": "Keyboard: L · V · S · R"
+  },
+  "inspiration": {
+    "title": "Inspirations",
+    "description": "Proven examples from around the world that can spark Ideas, templates, and missions.",
+    "metaDescription": "Browse verified civic inspirations on SevaPremi — proven examples that can become reusable solutions.",
+    "shareNew": "Share an Inspiration",
+    "filters": {
+      "allCategories": "All categories",
+      "allPlatforms": "All platforms",
+      "searchPlaceholder": "Search inspirations…"
+    },
+    "platform": {
+      "youtube": "YouTube",
+      "x": "X",
+      "news": "News",
+      "blog": "Blog",
+      "facebook": "Facebook",
+      "instagram": "Instagram",
+      "tiktok": "TikTok",
+      "other": "Other"
+    },
+    "card": {
+      "viewSource": "View source",
+      "verifiedBadge": "Verified"
+    },
+    "emptyState": "No verified inspirations yet. Be the first to share one.",
+    "detail": {
+      "backToList": "Inspirations",
+      "source": "Source",
+      "platform": "Platform",
+      "categories": "Categories",
+      "localityTypes": "Applies to",
+      "viewSource": "View original",
+      "shareAnother": "Share another",
+      "buildTemplate": "Build Solution Blueprint from this"
+    },
+    "new": {
+      "title": "Share an Inspiration",
+      "description": "Share a proven example — a video, news story, or article — that could spark civic action in India.",
+      "step1Title": "Paste a URL",
+      "urlLabel": "Source URL",
+      "urlPlaceholder": "https://youtube.com/watch?v=…",
+      "extractButton": "Extract details",
+      "extracting": "Extracting…",
+      "step2Title": "Add details",
+      "titleLabel": "Title",
+      "titlePlaceholder": "Describe this inspiration in one line",
+      "commentaryLabel": "Why is this relevant?",
+      "commentaryPlaceholder": "Explain how this example could apply to Indian communities…",
+      "categoriesLabel": "Relevant categories",
+      "localityTypesLabel": "Applies to which locality types",
+      "platformLabel": "Platform",
+      "creatorHandleLabel": "Creator handle (optional)",
+      "submit": "Submit for review",
+      "submitting": "Submitting…",
+      "successTitle": "Submitted — thank you!",
+      "successBody": "Your inspiration will be reviewed by our editorial team before it appears on the platform.",
+      "backToList": "Back to Inspirations",
+      "errorGeneric": "Something went wrong. Please try again.",
+      "loginPrompt": "Sign in to share an inspiration.",
+      "inReviewNote": "Inspirations are reviewed before they appear publicly."
+    },
+    "localityTypes": {
+      "urban_ward": "Urban ward",
+      "rural_village": "Rural village",
+      "panchayat": "Panchayat",
+      "taluka": "Taluka",
+      "district": "District",
+      "city": "City",
+      "state": "State",
+      "national": "National"
+    },
+    "error": {
+      "loadFailed": "Could not load inspirations.",
+      "detailFailed": "Could not load this inspiration.",
+      "newFailed": "Could not load the form.",
+      "retry": "Try again",
+      "backToList": "Back to Inspirations"
+    }
+  },
+  "idea": {
+    "tabLabel": "Ideas",
+    "summaryLabel": "Your idea",
+    "summaryPlaceholder": "Describe your idea for solving this problem…",
+    "summaryHint": "10–4000 characters",
+    "formSubmit": "Submit idea",
+    "formSubmitting": "Submitting…",
+    "formSuccess": "Idea submitted — thank you!",
+    "formError": "Something went wrong. Please try again.",
+    "formErrorProblemNotFound": "This problem is no longer available.",
+    "formLoginPrompt": "Sign in to add an idea",
+    "emptyState": "No ideas yet. Lived nearby? Your observation could be the one that unlocks this problem.",
+    "emptyCta": "Add the first idea"
+  },
+  "problemDetail": {
+    "breadcrumb": "All problems",
+    "reportedOn": "Reported {date}",
+    "reportedBy": "by {name}",
+    "severity": "{label} severity",
+    "iCanHelp": "I can help",
+    "signInToHelp": "Sign in to help",
+    "share": "Share",
+    "dismiss": "Dismiss",
+    "verifiedCount": "{count} verified",
+    "likeCount": "{count} likes",
+    "ideaCount": "{count} ideas",
+    "progress": {
+      "title": "Where this stands",
+      "stepReported": "Reported",
+      "stepVerified": "Verified",
+      "stepIdeas": "Ideas",
+      "stepBlueprint": "Solution Blueprint",
+      "stepCircle": "Action Circle",
+      "stepStory": "Story",
+      "coachVerified": "No neighbour has verified this report yet — verified problems attract solvers faster. Know this area?",
+      "coachVerifiedCta": "Add what you've seen",
+      "coachIdeas": "No ideas yet. Lived nearby? Your observation could unlock this one.",
+      "coachIdeasCta": "Add the first idea",
+      "coachBlueprint": "Ideas are in — a Solution Blueprint turns them into a method other localities can reuse.",
+      "coachBlueprintCta": "Browse solution blueprints",
+      "coachCircle": "No Action Circle has adopted this problem yet — circles are where problems get solved.",
+      "coachCircleCta": "Start an Action Circle",
+      "coachStory": "An Action Circle is on it. When the work lands, the outcome is written up here as a success or failure story."
+    },
+    "participationTitle": "Pitch in",
+    "relatedTagTitle": "More #{tag} problems",
+    "relatedLocalityTitle": "More in {locality}",
+    "seeAllTag": "See all",
+    "seeAllLocality": "See all in {locality}",
+    "asideLocalityTitle": "Locality",
+    "asideLocalityLink": "See what's happening in {locality}",
+    "asideCountsTitle": "At a glance",
+    "asideShareTitle": "Share this problem",
+    "reportSimilar": "Report a similar problem",
+    "browseAll": "Browse all problems"
+  },
+  "localityDigest": {
+    "title": "Locality Digest",
+    "metaDescription": "A free weekly note on what is actually moving in your locality — problems, missions, and stories from SevaPremi.",
+    "eyebrow": "Free weekly digest",
+    "headline": "Tell us where you live and we'll send a weekly note about what's actually moving.",
+    "emailLabel": "Your email",
+    "emailPlaceholder": "you@example.com",
+    "localityLabel": "Your locality",
+    "localityPlaceholder": "Select a locality (optional)",
+    "consentLabel": "Send me updates about SevaPremi features and campaigns",
+    "submit": "Subscribe for free",
+    "submitting": "Subscribing…",
+    "successTitle": "You're subscribed — welcome!",
+    "successBody": "We'll send the first issue when your locality has enough activity to report. Unsubscribe anytime via the link in each email.",
+    "privacyNote": "Your email is stored securely and never shared with third parties.",
+    "unsubscribe": {
+      "title": "Unsubscribed",
+      "successBody": "You've been removed from the digest. You won't receive any more emails from this subscription.",
+      "errorTitle": "Link not recognised",
+      "errorBody": "This link may be invalid or already used. If you're still receiving emails, contact us.",
+      "backToHome": "Back to home"
+    },
+    "error": {
+      "loadFailed": "This page could not be loaded.",
+      "retry": "Try again",
+      "backToHome": "Back to home"
+    }
+  },
+  "crisis": {
+    "onShift": "Editor on shift",
+    "helplines": "Helplines",
+    "helplinesSectionLabel": "Emergency helplines",
+    "closed": "Crisis resolved",
+    "closedTitle": "This crisis has been resolved.",
+    "index": {
+      "title": "Active crisis alerts",
+      "description": "Verified emergency information and helplines for active crises across India.",
+      "empty": "No active crises right now.",
+      "viewDetails": "View helplines"
+    },
+    "error": {
+      "loadFailed": "This page could not be loaded.",
+      "retry": "Try again",
+      "backToHome": "Back to home"
+    }
+  },
+  "editorialInbox": {
+    "title": "Editorial Inbox",
+    "description": "Review and decide on every AI suggestion before it reaches users.",
+    "pending": "pending",
+    "empty": "No suggestions in the queue.",
+    "selectItem": "Select a suggestion from the list.",
+    "payload": "Payload",
+    "model": "Model",
+    "cost": "Cost",
+    "created": "Received",
+    "decisionNote": "Note (optional)",
+    "decisionNotePlaceholder": "Add context for the decision log…",
+    "deciding": "Saving…",
+    "decisionRecorded": "Decision recorded.",
+    "decisionRecordedBody": "The suggestion status has been updated. Select another item from the list.",
+    "decision": {
+      "accept": "Accept",
+      "reject": "Reject",
+      "escalate": "Escalate",
+      "need_info": "Need Info"
+    },
+    "metricsLink": "Metrics",
+    "metrics": {
+      "title": "Metrics — last 30 days",
+      "description": "Per-surface inbox health: how fast we decide, how often we accept, what each accepted suggestion costs.",
+      "empty": "No suggestions in the last 30 days.",
+      "windowNote": "All windowed metrics use a rolling 30-day clock from now. Latency is wall-clock from suggestion creation to editorial decision.",
+      "col": {
+        "surface": "Surface",
+        "suggestions30d": "Suggestions (30d)",
+        "pendingNow": "Pending now",
+        "acceptRate": "Accept rate",
+        "acceptRateHint": "Accepts as a percentage of decided suggestions (pending excluded).",
+        "p50": "p50 latency",
+        "p50Hint": "Median time from suggestion creation to editorial decision.",
+        "p90": "p90 latency",
+        "p90Hint": "90th-percentile time from suggestion creation to editorial decision.",
+        "costPerAccept": "Cost / accept",
+        "totalCost30d": "Total cost (30d)"
+      }
+    }
+  },
+  "beSevapremi": {
+    "meta": {
+      "title": "Why join SevaPremi",
+      "description": "Together, let us co-create India's future. One locality at a time. SevaPremi is a problem-resolution platform — not a posting platform. Here's why you might want to join.",
+      "ogTitle": "Why join SevaPremi",
+      "ogDescription": "10 personas · 4 engines · 1 charter. A problem-resolution platform for India."
+    },
+    "hero": {
+      "eyebrow": "Why SevaPremi",
+      "title": "Together, let us co-create India's future. One locality at a time.",
+      "body": "SevaPremi is a problem-resolution system, not a posting platform. Citizens log local civic problems. Mission Circles take them through verified solutions. Outcomes are published in public. Trust is earned through verified work.",
+      "primaryCta": "Join SevaPremi",
+      "secondaryCta": "Browse problems first"
+    },
+    "whatChanges": {
+      "title": "What changes for India when you join",
+      "lead": "We are not promising magic. We are promising a system that works because every step is public.",
+      "items": {
+        "visibility": {
+          "title": "Problems become visible",
+          "body": "What used to live in WhatsApp groups now has a public record with location, evidence, and a clear next step."
+        },
+        "verifiedEffort": {
+          "title": "Effort becomes verified",
+          "body": "Every action is logged. Every claim is checked. Trust is earned by what you do, not what you say."
+        },
+        "realStakeholders": {
+          "title": "Real stakeholders show up",
+          "body": "RWAs, panchayat, NGOs, schools, hospitals — connected to the problems they can actually move."
+        },
+        "compounding": {
+          "title": "Solutions compound",
+          "body": "Successful missions become reusable templates. The next locality starts from where the last one finished."
+        }
+      }
+    },
+    "personas": {
+      "title": "Pick your role on the platform",
+      "lead": "A single person can hold multiple roles. Pick the one that fits what you want to do today — you can always change it later.",
+      "items": {
+        "citizen": {
+          "label": "Concerned Citizen",
+          "body": "See problems near you. React. Verify."
+        },
+        "activist": {
+          "label": "Activist / Volunteer",
+          "body": "Join existing missions. Show up."
+        },
+        "connector": {
+          "label": "Connector",
+          "body": "Mobilise residents and networks."
+        },
+        "changeleader": {
+          "label": "Changeleader",
+          "body": "Lead a Mission Circle in your area."
+        },
+        "expert": {
+          "label": "Domain Expert",
+          "body": "Validate or author Solution Blueprints."
+        },
+        "stakeholder_rep": {
+          "label": "Stakeholder Rep",
+          "body": "NGO / gov / panchayat / RWA / school / hospital."
+        },
+        "donor": {
+          "label": "Donor / Funder",
+          "body": "Pledge to verified missions."
+        },
+        "inspiration_curator": {
+          "label": "Inspiration Curator",
+          "body": "Share proven external content."
+        },
+        "researcher": {
+          "label": "Researcher / Journalist",
+          "body": "Find data, patterns, stories."
+        },
+        "beneficiary": {
+          "label": "Beneficiary",
+          "body": "The person being helped — your voice matters most."
+        }
+      }
+    },
+    "engines": {
+      "title": "Four engines, one platform",
+      "lead": "Behind every visible action is one of these four engines. Knowing how they work helps you understand why SevaPremi behaves the way it does.",
+      "items": {
+        "matching": {
+          "title": "Matching Engine",
+          "body": "Personalised feed. Inputs: locality, personas, causes. Output: ranked problems and missions for you."
+        },
+        "trust": {
+          "title": "Trust Engine",
+          "body": "Priority and visibility. Inputs: endorsements, reactions, expert validation, recency. Output: which work surfaces first."
+        },
+        "cta": {
+          "title": "CTA Engine",
+          "body": "Smart visibility. The same problem shows different actions to different personas — citizen, expert, donor, connector."
+        },
+        "endorsement": {
+          "title": "Endorsement Engine",
+          "body": "Weighted, evidence-bearing endorsements with full audit trail. Revocations create new rows; nothing gets deleted."
+        }
+      }
+    },
+    "youGet": {
+      "title": "What you get when you join",
+      "lead": "Honest list. No surveillance. No upsell. No paywall.",
+      "items": {
+        "profile": "A verified profile with your area, your role, your contributions.",
+        "feed": "A locality-shaped feed that knows what's near you and what you care about.",
+        "missions": "Real missions to join, fund, or lead — already screened by experts.",
+        "noSurveillance": "No third-party trackers. No data sold. PII encrypted at column level.",
+        "trackRecord": "A public, verifiable track record that builds your civic credibility over time."
+      }
+    },
+    "charter": {
+      "title": "What the Charter says",
+      "lead": "Five rules we will not break. The rest of the platform is shaped by these.",
+      "items": {
+        "nonCustody": "SevaPremi never custodies donated funds. Donations flow donor → NGO directly.",
+        "antiMlm": "Recruiting another member earns you nothing financially. Only your own outcomes credit you.",
+        "noPolitical": "No active electoral or political-party role for any Saathi or steward in the last 5 years.",
+        "religionNeutral": "Partnerships at premises and practice level, never at doctrinal level.",
+        "public": "Trust-relevant decisions are logged and auditable. The platform explains what changed and why."
+      },
+      "readMore": "Read the full Charter"
+    },
+    "finalCta": {
+      "title": "Ready to start?",
+      "body": "Pick your locality, pick a role, pick a problem you care about — and we'll take you from there.",
+      "primaryCta": "Join SevaPremi",
+      "secondaryCta": "Browse problems first"
+    }
+  },
+  "privacy": {
+    "eyebrow": "Privacy",
+    "title": "Privacy at SevaPremi",
+    "summary": "How SevaPremi handles your personal information.",
+    "lastUpdated": "Last updated: {date}",
+    "placeholder": {
+      "intro": "This page is a placeholder while editorial finalises the privacy policy. The principles below are the commitments we already operate under.",
+      "section1Title": "What we collect",
+      "section1Body": "Only what's necessary to run the platform: account information you provide, content you publish, and minimal interaction signals to power the Matching and Trust engines. PII (phone, email, full address) is encrypted at column level.",
+      "section2Title": "What we never do",
+      "section2Body": "We do not sell your data. We do not use third-party advertising trackers. We do not custody donated funds. We do not share your information with political parties or government bodies without explicit consent or legal compulsion.",
+      "section3Title": "Your rights",
+      "section3Body": "You can export your data, delete your account, and revoke consent at any time. Contact info@sevapremi.org for a data request.",
+      "editorialNote": "This page is being finalised by our legal team. The full policy will replace this placeholder shortly."
+    }
+  },
+  "terms": {
+    "eyebrow": "Terms",
+    "title": "Terms of use",
+    "summary": "The rules that govern using SevaPremi.",
+    "lastUpdated": "Last updated: {date}",
+    "placeholder": {
+      "intro": "This page is a placeholder while editorial finalises the terms of use. The principles below are what we already operate under.",
+      "section1Title": "What you can do",
+      "section1Body": "Browse the platform, join missions, fund verified work, author solution blueprints, and contribute to the public record of civic problems.",
+      "section2Title": "What you must not do",
+      "section2Body": "Post false, misleading, or harmful content. Impersonate others. Use the platform to harass any individual or group. Attempt to circumvent verification systems. Use the platform for partisan political campaigning.",
+      "section3Title": "What we may do",
+      "section3Body": "Remove content that violates these terms, suspend accounts that abuse the platform, and update these terms with reasonable notice. We will not silently change rules in ways that surprise you.",
+      "editorialNote": "This page is being finalised by our legal team. The full terms will replace this placeholder shortly."
+    }
+  },
+  "landing": {
+    "beASevaPremi": {
+      "meta": {
+        "title": "Bano SevaPremi — 10 ghante. 5 kilometre. 1 Bharat.",
+        "description": "Apne 5 km ka zimma utha lo. Hafte mein 10 ghante. Koi fees nahi. Aaj se shuru karo."
+      },
+      "hero": {
+        "headline": "Bano SevaPremi",
+        "subline": "10 ghante. 5 kilometre. 1 Bharat.",
+        "body1": "Har gali, har gaon, har mohalla mein kahaniyan hain.",
+        "body2": "Koi bachcha school nahi ja raha. Koi buzurg akela hai. Koi jaanwar bhooka hai. Koi naala bhara pada hai.",
+        "body3": "Aap dekhte ho. Aur aage badh jaate ho.",
+        "body4": "Bas yahi badalna hai.",
+        "ctaPrimary": "Bano SevaPremi — Join Free",
+        "perk1": "2 min ka signup",
+        "perk2": "Day 1 mission milega",
+        "perk3": "Apne 5 km ka map unlock karo"
+      },
+      "deal": {
+        "heading": "The Deal — Simple Hai",
+        "items": {
+          "hours": {
+            "title": "10 ghante / hafta",
+            "blurb": "Itna hi. Na zyada, na kam. Aap decide karo kab dena hai."
+          },
+          "radius": {
+            "title": "5 kilometre",
+            "blurb": "Apne ghar ke aas-paas. Wahan jahan aap pehle se hote ho."
+          },
+          "flexible": {
+            "title": "Daily ya weekend",
+            "blurb": "Subah, shaam, Sunday — flexible hai. Aap ki life, aap ka rhythm."
+          }
+        }
+      },
+      "firstDay": {
+        "heading": "Pehla Din — Kya Karna Hai?",
+        "subheading": "Sirf 30 minute. Bas itna hi.",
+        "steps": {
+          "one": {
+            "title": "Apne 5 km mein 3 cheezein dekho",
+            "items": {
+              "problem": "Ek problem (toot-foot, kachra, koi cheez jo galat lag rahi hai)",
+              "good": "Ek achha kaam (jo koi chup-chap kar raha hai)",
+              "person": "Ek insaan (jo apne tareeke se kuch kar raha hai)"
+            }
+          },
+          "two": {
+            "title": "Photo, voice ya text mein share karo",
+            "blurb": "App khol ke ek tap. Bas. Long form likhne ki zaroorat nahi."
+          },
+          "three": {
+            "title": "Aap shuru kar chuke ho",
+            "blurb": "Pehla din done. Aap ab SevaPremi ho. Baaki kaam yahan se aage chalega."
+          }
+        }
+      },
+      "types": {
+        "heading": "Har gully mein alag-alag tarah ke log hote hain",
+        "subline": "Har insaan inme se 2–3 hota hai. Kabhi hum dekhte hain. Kabhi bolte hain. Kabhi karte hain.",
+        "prompt": "Aaj aap kis zone mein ho?",
+        "items": {
+          "problem_creator": {
+            "name": "Problem Creator",
+            "blurb": "Kachra fekta hai. System ignore karta hai."
+          },
+          "silent_supporter": {
+            "name": "Silent Supporter",
+            "blurb": "Khud galat nahi karta, par rokta bhi nahi."
+          },
+          "commentator": {
+            "name": "Commentator",
+            "blurb": "WhatsApp pe solution deta hai. Ground pe nahi."
+          },
+          "showcase_creator": {
+            "name": "Showcase Creator",
+            "blurb": "Thoda karta hai, zyada dikhata hai."
+          },
+          "observer": {
+            "name": "Observer",
+            "blurb": "Sab dekhta hai. Sochta hai — koi aur karega."
+          },
+          "voice_raiser": {
+            "name": "Voice Raiser",
+            "blurb": "Logon ko jagata hai. Kabhi annoying lagta hai — par zaroori hai."
+          },
+          "action_taker": {
+            "name": "Action Taker",
+            "blurb": "Chup chaap aata hai. Kaam karta hai."
+          },
+          "ground_worker": {
+            "name": "Ground Worker",
+            "blurb": "Koi naam nahi jaanta. Par asli badlav yahin hota hai."
+          }
+        },
+        "closing": "Koi judgement nahi. Sab kabhi-na-kabhi 2–3 zone mein rahe hain."
+      },
+      "progression": {
+        "heading": "Koi permanent nahi hai",
+        "subline": "Har hafte ek kadam aage:",
+        "ladder": {
+          "observe": "Observer",
+          "voice": "Voice",
+          "action": "Action",
+          "ground": "Ground Work"
+        },
+        "footnote": "Aaj Observer ho? Theek hai. Agle hafte Voice. Uske baad Action. Phir Ground. Yahi raasta hai."
+      },
+      "inclusivity": {
+        "heading": "Sab ke liye jagah hai",
+        "body": "Bachcha ho, yuva ho, ya buzurg — gaon ho ya sheher — har kisi ke paas 10 ghante hote hain jo Bharat badal sakte hain."
+      },
+      "finalCta": {
+        "heading": "Aaj Se Shuru Karo",
+        "subline": "Perfect banna zaroori nahi. Bas kal se thoda behtar banna hai.",
+        "button": "Bano SevaPremi",
+        "intentLabel": "Ya seedha shuru karo:",
+        "intents": {
+          "observe": "Apne area ko observe karo",
+          "report": "Pehla issue report karo",
+          "group": "Local group join karo"
+        }
+      },
+      "stickyCta": {
+        "button": "Bano SevaPremi"
+      },
+      "tagline": "SevaPremi — un logon ne banaya jo intezaar karte-karte thak gaye.",
+      "error": {
+        "message": "Page load mein kuch dikkat aa gayi. Aapke 5 km abhi bhi wahin hain — phir try karo.",
+        "tryAgain": "Phir try karo",
+        "home": "Home"
+      }
+    }
+  },
+  "saathiApplication": {
+    "meta": {
+      "title": "Apply to the SevaPremi Saathi Fellowship",
+      "description": "Submit your full application to the SevaPremi Saathi Fellowship — identity, video intro, proposed duration and skills. Reviewed by a SevaPremi mentor.",
+      "ogTitle": "Apply — SevaPremi Saathi Fellowship",
+      "ogDescription": "The full Saathi Fellowship application. Aadhaar, photo, video intro, duration and skills."
+    },
+    "hero": {
+      "eyebrow": "Application",
+      "title": "Apply to be a SevaPremi Saathi.",
+      "body": "This is the full application. Once you submit, a SevaPremi mentor reviews it. If approved, you receive an offer letter you can download from your dashboard.",
+      "loginRequired": "You need to sign in before you can apply.",
+      "loginCta": "Sign in to continue"
+    },
+    "sections": {
+      "identity": {
+        "title": "About you",
+        "lead": "Use your legal name exactly as it appears on Aadhaar."
+      },
+      "documents": {
+        "title": "Documents",
+        "lead": "Aadhaar is held privately — only SevaPremi mentors and admins can see the scan. Your photo will be visible on your public Saathi profile after approval.",
+        "aadhaarNote": "We store the last 4 digits and the scanned image. We do not ask you to type the full 12-digit number.",
+        "photoNote": "Recent, clear, square photo recommended. Up to 2 MB.",
+        "videoNote": "Upload a 60-90 second video to Google Drive, YouTube, Vimeo, or Loom and paste the public link. Tell us why you want to do this work."
+      },
+      "fellowship": {
+        "title": "Your Fellowship plan",
+        "lead": "Tell us how much time you can give and what you bring. Admins may adjust the approved duration when you are accepted."
+      },
+      "story": {
+        "title": "Your story",
+        "lead": "Why this work, and any past community work. Be specific."
+      },
+      "confirm": {
+        "title": "Confirm",
+        "lead": "Each of these is a hard rule for Saathis."
+      }
+    },
+    "fields": {
+      "legalFullName": "Legal name (as on Aadhaar)",
+      "legalFullNamePlaceholder": "First Middle Last",
+      "phone": "Phone",
+      "phonePlaceholder": "+91 9876543210",
+      "email": "Email",
+      "emailPlaceholder": "you@example.com",
+      "dateOfBirth": "Date of birth (optional)",
+      "aadhaarLast4": "Aadhaar — last 4 digits",
+      "aadhaarLast4Placeholder": "1234",
+      "aadhaarFile": "Upload Aadhaar (PDF / JPG / PNG, ≤ 5 MB)",
+      "photoFile": "Upload your photo (JPG / PNG, ≤ 2 MB)",
+      "videoIntroUrl": "Video intro link (Google Drive / YouTube / Vimeo / Loom)",
+      "videoIntroUrlPlaceholder": "https://drive.google.com/file/d/...",
+      "proposedDurationMonths": "How many months can you commit?",
+      "proposedHoursPerWeek": "How many hours per week?",
+      "keySkills": "Your top skills (up to 10, comma-separated)",
+      "keySkillsPlaceholder": "facilitation, hindi, photography, school outreach",
+      "localityText": "Your area / locality",
+      "localityTextPlaceholder": "Ward 12, Bengaluru — or Bir, Himachal Pradesh",
+      "whyText": "Why do you want to be a Saathi?",
+      "whyTextPlaceholder": "Be specific — what change do you want to drive in your area, and why now?",
+      "pastCommunityWorkText": "Any past community work? (optional)",
+      "charterRead": "I have read the SevaPremi Charter and agree to it.",
+      "noPoliticalRole": "I have no active electoral or political-party role and have not held one in the past 5 years.",
+      "age18Plus": "I confirm I am 18 or older.",
+      "charterLink": "Read the Charter →"
+    },
+    "submit": "Submit application",
+    "submitting": "Submitting…",
+    "error": {
+      "loginRequired": "Please sign in before submitting your application.",
+      "duplicate": "You already have an active application. Withdraw it first if you want to submit a fresh one.",
+      "uploadFailed": "We could not upload your file. Please try again, or use a smaller or different format.",
+      "validation": "Please complete the required fields.",
+      "fileTooLarge": "File is too large.",
+      "fileType": "File type is not accepted.",
+      "generic": "Something went wrong. Please try again."
+    },
+    "success": {
+      "title": "Application received",
+      "body": "A SevaPremi mentor will review your application. You can track status from your dashboard. We will not email yet — please log in to check.",
+      "dashboardCta": "Go to my dashboard",
+      "homeCta": "Back to home"
+    }
+  },
+  "saathiDashboard": {
+    "meta": {
+      "title": "My Saathi application",
+      "description": "Track the status of your SevaPremi Saathi Fellowship application."
+    },
+    "title": "My Saathi application",
+    "lead": "Track your application status here. Once approved, your offer letter will appear here as a download.",
+    "noApplication": {
+      "title": "You have not applied yet",
+      "body": "Submit your application to start the Saathi Fellowship review.",
+      "cta": "Apply now"
+    },
+    "loginRequired": {
+      "title": "Sign in to see your application",
+      "cta": "Sign in"
+    },
+    "status": {
+      "submitted": "Submitted — waiting for a mentor to pick it up",
+      "under_review": "Under review by a SevaPremi mentor",
+      "approved": "Approved — your offer letter is ready",
+      "rejected": "Not accepted in this round",
+      "withdrawn": "You withdrew this application",
+      "completion_requested": "Awaiting mentor sign-off on completion",
+      "completed": "Completed — your certificate is ready",
+      "expired": "Term expired without completion"
+    },
+    "fields": {
+      "submittedAt": "Submitted",
+      "status": "Status",
+      "proposedDurationMonths": "Proposed duration",
+      "proposedHoursPerWeek": "Proposed hours/week",
+      "approvedDurationMonths": "Approved duration",
+      "approvedHoursPerWeek": "Approved hours/week",
+      "mentor": "Mentor",
+      "rejectionReason": "Reason"
+    },
+    "withdraw": {
+      "title": "Withdraw this application",
+      "body": "You can withdraw an application that is still in review. Once withdrawn, you can submit a fresh one.",
+      "cta": "Withdraw application",
+      "confirm": "Are you sure? This cannot be undone.",
+      "submitting": "Withdrawing…",
+      "success": "Application withdrawn.",
+      "error": "Could not withdraw the application. Please try again."
+    },
+    "requestCompletion": {
+      "title": "Request completion",
+      "body": "When you have finished your fellowship work, request completion. Your mentor will review and either issue your certificate or send the request back with feedback.",
+      "cta": "Request completion",
+      "hoursLabel": "Total hours logged",
+      "hoursHelp": "Self-declared. Your mentor reviews this before approving.",
+      "confirm": "Submit completion request",
+      "cancel": "Cancel",
+      "invalidHours": "Hours must be a whole number between 0 and 5000.",
+      "errorNotEligible": "This application is not eligible for a completion request.",
+      "errorGeneric": "Could not submit. Please try again."
+    },
+    "awaitingMentor": {
+      "title": "Awaiting mentor sign-off",
+      "body": "You have requested completion. Your mentor will review and approve, or send back with feedback."
+    },
+    "offerLetter": {
+      "title": "Offer letter",
+      "pending": "Generating your offer letter — refresh in a minute.",
+      "download": "Download offer letter (PDF)"
+    },
+    "certificate": {
+      "title": "Completion certificate",
+      "download": "Download certificate (PDF)"
+    },
+    "duration": {
+      "months": "{count, plural, =1 {1 month} other {# months}}"
+    },
+    "hours": {
+      "perWeek": "{count, plural, =1 {1 hr/wk} other {# hrs/wk}}"
+    }
+  },
+  "saathiAdminApplications": {
+    "title": "Saathi applications — admin queue",
+    "lead": "Review, approve, or reject Saathi Fellowship applications. Visible to saathi_admin / content_admin / editorial only.",
+    "filterAriaLabel": "Filter applications by status",
+    "empty": "No applications match this filter yet.",
+    "proposed": "Proposed: {months}mo · {hours}h/wk",
+    "filters": {
+      "all": "All"
+    },
+    "status": {
+      "submitted": "New",
+      "under_review": "In review",
+      "approved": "Approved",
+      "rejected": "Rejected",
+      "withdrawn": "Withdrawn",
+      "completion_requested": "Completion requested",
+      "completed": "Completed",
+      "expired": "Expired"
+    },
+    "detail": {
+      "backToQueue": "Back to queue",
+      "appReference": "Ref #{ref}",
+      "viewAadhaar": "View Aadhaar scan",
+      "aadhaarAuditNote": "Each Aadhaar view is logged to audit_log.",
+      "offerLetterTitle": "Offer letter",
+      "offerLetterDownload": "Download offer letter (PDF)",
+      "certificateTitle": "Completion certificate",
+      "certificateDownload": "Download certificate (PDF)",
+      "approvedAt": "Approved on {when} by {by}.",
+      "rejectedAt": "Rejected on {when} by {by}.",
+      "mentor": "Mentor: {name}",
+      "months": "{count, plural, =1 {1 month} other {# months}}",
+      "hoursPerWeek": "{count, plural, =1 {1 hr/wk} other {# hrs/wk}}",
+      "sections": {
+        "identity": "Identity",
+        "fellowship": "Fellowship plan",
+        "story": "Story",
+        "decision": "Decision history"
+      },
+      "fields": {
+        "phone": "Phone",
+        "email": "Email",
+        "locality": "Locality",
+        "dateOfBirth": "Date of birth",
+        "aadhaarLast4": "Aadhaar (last 4)",
+        "aadhaarScan": "Aadhaar scan",
+        "proposedDuration": "Proposed duration",
+        "proposedHours": "Proposed hours/week",
+        "approvedDuration": "Approved duration",
+        "approvedHours": "Approved hours/week",
+        "skills": "Skills",
+        "videoIntro": "Video intro",
+        "why": "Why be a Saathi?",
+        "pastWork": "Past community work"
+      }
+    },
+    "actions": {
+      "startReviewTitle": "Start review",
+      "startReviewLead": "Pick this application up. The applicant will see your status as “in review”.",
+      "startReviewCta": "Start review",
+      "approveTitle": "Approve and become mentor",
+      "approveLead": "Approving sets the duration and hours, and makes you the fellowship mentor for this Saathi. You will be the only person who can approve their completion.",
+      "approveCta": "Approve",
+      "approveDurationLabel": "Approved duration (months, 1–12)",
+      "approveHoursLabel": "Approved hours/week (5–50)",
+      "approveConfirm": "Confirm approval",
+      "rejectTitle": "Reject application",
+      "rejectLead": "Share a reason that explains the decision to the applicant. They will see this in their dashboard.",
+      "rejectCta": "Reject",
+      "rejectReasonLabel": "Reason for rejection",
+      "rejectReasonPlaceholder": "Be respectful and specific. Mention what they could do to be a stronger applicant in the future.",
+      "rejectReasonHelp": "Min 10 characters, max 1000.",
+      "rejectionTooShort": "Please write at least a couple of sentences.",
+      "rejectConfirm": "Confirm rejection",
+      "cancel": "Cancel",
+      "completionAwaitingMentorTitle": "Awaiting mentor sign-off",
+      "completionAwaitingMentorBody": "Only the assigned mentor can approve completion. If you are not the mentor, leave a note for them.",
+      "completionApproveTitle": "Approve completion",
+      "completionApproveLead": "The applicant has logged {hours} hours and is requesting completion. Approving issues a digitally verifiable certificate.",
+      "completionApproveCta": "Approve completion & issue certificate",
+      "completionRevertTitle": "Send back for more work",
+      "completionRevertLead": "If the applicant should do more before completion, revert the request. They can resubmit later with more hours.",
+      "completionRevertCta": "Revert to approved",
+      "completionRevertConfirm": "Send this request back to the applicant?"
+    },
+    "reassign": {
+      "title": "Mentor reassignment",
+      "lead": "Super-admin override. Use only when the current mentor has left SevaPremi or is unable to complete the fellowship review. Audit-logged.",
+      "cta": "Reassign mentor",
+      "newMentorLabel": "Choose a new mentor",
+      "newMentorPlaceholder": "Pick an active saathi_admin / super_admin…",
+      "noCandidates": "No other eligible mentors available. Grant saathi_admin to someone first.",
+      "confirmCta": "Confirm reassignment",
+      "confirm": "Reassign mentor on this application? This is audit-logged and cannot be undone silently.",
+      "cancel": "Cancel",
+      "errorPick": "Pick a new mentor first.",
+      "errorSame": "That is already the current mentor."
+    }
+  },
+  "saathiAdminMentees": {
+    "title": "My mentees",
+    "lead": "Applications you mentor — completion requests at the top, then active fellowships and completed Saathis.",
+    "hoursLogged": "{hours} hrs logged",
+    "term": "{months}mo · {hours}h/wk",
+    "sections": {
+      "awaiting": "Awaiting your sign-off",
+      "active": "Active fellowships",
+      "completed": "Completed"
+    },
+    "empty": {
+      "awaiting": "No completion requests right now.",
+      "active": "No active fellowships you are mentoring yet.",
+      "completed": "No completed Saathis yet."
+    }
+  },
+  "saathiRoster": {
+    "meta": {
+      "title": "SevaPremi Saathis — public roster",
+      "description": "Browse the active and completed SevaPremi Saathis across India. Each completed Saathi has a publicly verifiable certificate.",
+      "ogTitle": "SevaPremi Saathis",
+      "ogDescription": "Public roster of authorised SevaPremi Saathis."
+    },
+    "hero": {
+      "eyebrow": "The Saathi cohort",
+      "title": "The people doing the work, locality by locality.",
+      "body": "Every authorised Saathi is a real person, with a real area, a real mentor, and a public track record. Click any completed Saathi to see their verifiable Certificate of Completion.",
+      "completedSuffix": "completed Saathis",
+      "activeSuffix": "active fellowships"
+    },
+    "search": {
+      "label": "Filter by locality or name",
+      "placeholder": "Filter by locality or name…",
+      "cta": "Filter",
+      "clear": "Clear filter"
+    },
+    "status": {
+      "approved": "Active",
+      "completion_requested": "Awaiting sign-off",
+      "completed": "Completed Saathi"
+    },
+    "fields": {
+      "completedOn": "Completed",
+      "hoursLogged": "Hours",
+      "certificate": "Certificate",
+      "activeSince": "Active since",
+      "term": "Term",
+      "mentor": "Mentor"
+    },
+    "months": "{count, plural, =1 {1 month} other {# months}}",
+    "empty": {
+      "title": "Cohort #1 is still forming.",
+      "body": "No Saathis on the public roster yet — be the first.",
+      "noMatch": "No Saathis match that filter.",
+      "noMatchBody": "Try a different locality or name.",
+      "cta": "Apply for the Fellowship"
+    },
+    "joinCta": {
+      "eyebrow": "Become a Saathi",
+      "title": "Lead change for 10,000 people in your area.",
+      "body": "500 learning and contribution hours. Hybrid, up to 15 Fellows per cohort, guided by an assigned SevaMentor. The authorised Saathi badge at the end.",
+      "applyCta": "Apply for the Fellowship",
+      "learnCta": "Read the role"
+    }
+  },
+  "homeV3": {
+    "heroCycle": {
+      "tagline": "One solution, adapted everywhere it's needed",
+      "clauses": {
+        "first": "Co-Create Once.",
+        "second": "Replicate Anywhere."
+      },
+      "subheadline": "A problem solved once - in a metro city, a temple town, or a mountain village - becomes a verified blueprint other communities can adapt in their localities.",
+      "primaryCta": "Explore Solution Blueprints",
+      "secondaryCta": "See problems near you"
+    },
+    "mandala": {
+      "kicker": "The SevaPremi ecosystem",
+      "title": "Making Local Solutions Replicable",
+      "subline": "One shared pattern. Many local solutions. Infinite replication.",
+      "svgAlt": "Six participant groups — Citizens & Change Leaders, Innovators & Experts, SevaSaathi Fellows & Mentors, NGOs, Government & Corporates, Donors, NRIs & Collaborators, and Researchers & Learning Partners — around the SevaPremi platform, ringed by Blueprints, Action and Replication.",
+      "caption": "Like a rangoli, the same pattern is drawn in every place. A solution co-created in one community is verified, adapted and reused wherever the same problem exists.",
+      "flowAria": "The SevaPremi flow",
+      "primaryCta": "Explore the ecosystem",
+      "secondaryCta": "Start a CoCreation Hub"
+    },
+    "ecosystemBanner": {
+      "kicker": "The ecosystem is open",
+      "title": "Your college, corporate or community can run its own CoCreation Hub",
+      "subtitle": "Start with 10–15 people and one Circle — plugged into shared blueprints, mentors and technology from day one.",
+      "primaryCta": "See the SevaPremi ecosystem",
+      "secondaryCta": "Apply to start a Hub"
+    },
+    "loop": {
+      "aria": "The SevaPremi loop",
+      "problems": "See problems",
+      "solutions": "Explore solutions",
+      "circles": "Join action circles",
+      "stories": "Read the stories"
+    },
+    "locationTiers": {
+      "title": "Every kind of place",
+      "subtitle": "From megacity wards to mountain villages — built to work at every scale.",
+      "browseAll": "See all localities",
+      "problemTracked": "problem tracked",
+      "problemsTracked": "problems tracked",
+      "noProblemsYet": "Be the first to raise a problem here"
+    },
+    "nearYou": {
+      "title": "Near you now",
+      "coach": "Showing the best from across India — pick your locality to bring this closer to home.",
+      "seeAll": "Find your locality"
+    },
+    "members": {
+      "title": "Members making it happen",
+      "seeAll": "See all members"
+    },
+    "joinStrip": {
+      "saathiCta": "Become a SevaSaathi"
+    },
+    "carousels": {
+      "problems": {
+        "title": "Problems people are tracking",
+        "subtitle": "Tap any to read evidence and pitch in.",
+        "browseAll": "See all problems",
+        "cardCta": "I can help"
+      },
+      "stories": {
+        "title": "Stories from the ground",
+        "subtitle": "What communities tried, learned, and achieved.",
+        "browseAll": "See all stories"
+      }
+    },
+    "carousel": {
+      "prev": "Previous",
+      "next": "Next",
+      "likes": "likes",
+      "verified": "verified",
+      "going": "going",
+      "readStory": "Read story"
+    },
+    "emptyFallback": {
+      "message": "Nothing to show here yet. Every locality starts with one neighbour who cares — that could be you.",
+      "cta": "Browse problems people are tracking"
+    },
+    "detailNudge": {
+      "aria": "Sign-in prompt",
+      "signIn": "Sign in",
+      "dismiss": "Dismiss",
+      "problem": {
+        "title": "Sign in to verify, save, or report similar issues near you."
+      },
+      "solver": {
+        "title": "Sign in to follow this solver and pledge support."
+      },
+      "template": {
+        "title": "Sign in to clone this template into your locality."
+      }
+    }
+  },
+  "wizard": {
+    "progressLabel": "Progress",
+    "stepCounter": "Step {current} of {total}",
+    "back": "Back",
+    "next": "Next",
+    "finish": "Finish",
+    "submitting": "Saving…",
+    "error": "Something went wrong. Please try again."
+  },
+  "profile": {
+    "meta": {
+      "title": "{name} · SevaSaathi · SevaPremi",
+      "description": "{name} is a SevaSaathi on SevaPremi — a civic contributor helping resolve local problems.",
+      "ogEyebrow": "SevaPremi Member",
+      "ogTagline": "Civic contributors resolving local problems"
+    },
+    "level": {
+      "label": "Level",
+      "trainee": "Trainee",
+      "saathi": "Saathi",
+      "senior_saathi": "Senior Saathi",
+      "mentor": "Mentor"
+    },
+    "defaultPersona": "Primary Role",
+    "personas": "Roles",
+    "primaryLocality": "Primary Location",
+    "places": "Locations",
+    "noPlaces": "No public locations shared.",
+    "editProfile": "Edit Profile",
+    "noTagline": "No tagline yet.",
+    "backToMembers": "Back to members",
+    "notFound": "This profile does not exist or has been removed.",
+    "owner": {
+      "editPrompt": "This is your profile. Keep it up to date so neighbours can connect with you.",
+      "editCta": "Edit your profile →"
+    },
+    "wall": {
+      "heading": "See {name}'s full profile",
+      "body": "Sign in to see the locations they serve, the circles they're part of, the causes they care about, and more.",
+      "signIn": "Sign in",
+      "register": "Create your free account"
+    },
+    "error": {
+      "title": "Could not load this profile",
+      "body": "Something went wrong. Please try again.",
+      "tryAgain": "Try again",
+      "home": "Go home"
+    },
+    "personaNames": {
+      "sevapremi": "SevaPremi",
+      "leader": "Leader",
+      "expert": "Expert",
+      "influencer": "Influencer",
+      "innovator": "Innovator",
+      "donor": "Donor",
+      "connector": "Connector"
+    }
+  },
+  "personaBuilder": {
+    "pageTitle": "Edit your profile",
+    "steps": {
+      "personas": {
+        "title": "Choose your roles",
+        "description": "Select every role that describes how you contribute. You can hold multiple roles and change them any time.",
+        "validation": "Choose at least one role."
+      },
+      "defaultPersona": {
+        "title": "Your primary role",
+        "description": "Pick the single role that best describes how you usually show up on SevaPremi.",
+        "validation": "Choose a primary role from your selected roles."
+      },
+      "identity": {
+        "title": "Tell your story",
+        "bioLabel": "Bio",
+        "bioPlaceholder": "A short paragraph about you — your background, what you care about.",
+        "taglineLabel": "Tagline",
+        "taglinePlaceholder": "One punchy sentence that defines your focus.",
+        "optional": "Optional"
+      },
+      "places": {
+        "title": "Your locations",
+        "description": "Add the places you're rooted in — neighbourhood, native place, or frequent haunts.",
+        "addPlace": "+ Add a location",
+        "editPlace": "Edit",
+        "deletePlace": "Remove",
+        "kindLabel": "Type",
+        "titleLabel": "Label",
+        "titlePlaceholder": "e.g. Home, Auroville, Office",
+        "latLabel": "Latitude (optional)",
+        "lngLabel": "Longitude (optional)",
+        "isPublicLabel": "Share publicly (neighbourhood-level precision)",
+        "isPrimaryLabel": "Use as primary location",
+        "kinds": {
+          "home": "Home",
+          "work": "Work",
+          "native": "Native place",
+          "vacation": "Vacation / retreat",
+          "other": "Other"
+        },
+        "empty": "No locations yet. Add one so neighbours can find you.",
+        "saving": "Saving…",
+        "deleting": "Removing…",
+        "savePlace": "Save location",
+        "cancel": "Cancel",
+        "optional": "Optional — you can add locations later"
+      },
+      "locality": {
+        "title": "Primary locality",
+        "description": "Choose the locality you're most active in. This shapes your home feed and helps neighbours find you.",
+        "placeholder": "Search by name…",
+        "searching": "Searching…",
+        "noResults": "No matching localities found.",
+        "optional": "Optional — skip if unsure"
+      }
+    },
+    "saved": "Profile saved!",
+    "error": "Could not save your profile. Please try again.",
+    "finish": "Save profile"
+  },
+  "profilePlaces": {
+    "kinds": {
+      "home": "Home",
+      "work": "Work",
+      "native": "Native",
+      "vacation": "Vacation",
+      "other": "Other",
+      "want_to_transform": "Wants to transform",
+      "aspire_to_visit": "Aspires to visit",
+      "volunteer_target": "Wants to volunteer here"
+    },
+    "public": "Public",
+    "private": "Private",
+    "primary": "Primary"
+  },
+  "members": {
+    "meta": {
+      "title": "Members · SevaPremi",
+      "description": "Browse members of SevaPremi — citizens, leaders, experts and changemakers from across India."
+    },
+    "filter": {
+      "persona": "Role",
+      "locality": "Search by locality…",
+      "localityLocked": "Locality filter coming soon",
+      "all": "All roles"
+    },
+    "empty": {
+      "default": "No members found. Try adjusting your filters.",
+      "persona": "No {persona} members in this area yet. Be the first →"
+    },
+    "viewAll": "Join SevaPremi →",
+    "error": {
+      "title": "Could not load this directory",
+      "body": "Something went wrong. Please try again.",
+      "tryAgain": "Try again",
+      "home": "Go home"
+    }
+  },
+  "homepage": {
+    "featuredPeople": {
+      "title": "SevaPremi Members",
+      "viewAll": "See all members"
+    }
+  },
+  "inviteWidget": {
+    "heading": "Invite & Earn",
+    "subheading": "Share your link — earn 10 points for every friend who joins",
+    "link": "Your invite link",
+    "copyLink": "Copy link",
+    "copied": "Copied!",
+    "whatsapp": "Share on WhatsApp",
+    "whatsappText": "Referring from SevaPremi.com, a local community platform to meet and bond, learn and grow, support and solve local issues and share stories of change. {link}",
+    "stats": {
+      "heading": "Your referrals",
+      "clicked": "{count} clicked",
+      "joined": "{count} joined",
+      "points": "{points} pts earned"
+    }
+  },
+  "join": {
+    "title": "Join SevaPremi",
+    "comingSoon": "Create your profile, choose your stakeholder role, pick your locality, and start contributing to problems that matter.",
+    "signUp": "Sign Up",
+    "legal": "By continuing, you agree to our User Agreement and acknowledge that you understand the Privacy Policy.",
+    "continueWithGoogle": "Continue with Google",
+    "or": "OR",
+    "emailLabel": "Email",
+    "emailPlaceholder": "Email",
+    "continue": "Continue",
+    "alreadyMember": "Already a SevaPremi?",
+    "logIn": "Log In",
+    "createAccount": "Choose your username and password",
+    "usernameLabel": "Username",
+    "passwordLabel": "Password",
+    "submitting": "Creating account…",
+    "checkEmail": "Check your email to confirm your account.",
+    "errorGeneric": "Something went wrong. Please try again.",
+    "back": "Back",
+    "og": {
+      "title": "{name} invited you to SevaPremi",
+      "description": "Join {name} on SevaPremi — meet neighbours, solve local problems, and make your community better."
+    }
+  }
+}

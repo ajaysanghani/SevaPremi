@@ -1,0 +1,32 @@
+#!/usr/bin/env bash
+# SevaPremi pre-push gate.
+# Activate once per clone:    git config core.hooksPath .husky
+# CLAUDE.md hard rule #1: every table ships with RLS. This catches missing policies
+# before they reach CI. Add other fast checks below as the rails grow.
+
+set -euo pipefail
+
+REPO_ROOT="$(git rev-parse --show-toplevel)"
+cd "$REPO_ROOT"
+
+# 1. RLS coverage — only when migrations changed since the remote tip.
+# Falls back to "always run" if no upstream is configured yet.
+BASE_REF="$(git rev-parse --abbrev-ref @{upstream} 2>/dev/null || echo "origin/main")"
+if git rev-parse --verify "$BASE_REF" >/dev/null 2>&1; then
+  CHANGED="$(git diff --name-only "$BASE_REF"..HEAD 2>/dev/null || true)"
+else
+  CHANGED=""
+fi
+
+if [ -z "$CHANGED" ] || echo "$CHANGED" | grep -q '^supabase/migrations/'; then
+  echo "▶ RLS coverage check…"
+  bash .github/scripts/check-rls-coverage.sh
+else
+  echo "▶ Skipping RLS check (no migration changes vs $BASE_REF)."
+fi
+
+# 2. Typecheck — fast across the workspace, catches Drizzle/Zod/TSX regressions.
+echo "▶ pnpm typecheck…"
+pnpm -r --parallel typecheck
+
+echo "✅ pre-push checks passed."

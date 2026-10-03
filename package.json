@@ -1,0 +1,64 @@
+{
+  "name": "sevapremi",
+  "version": "0.0.0",
+  "private": true,
+  "description": "SevaPremi.com — India's hyperlocal problem-solving platform",
+  "packageManager": "pnpm@10.32.0",
+  "engines": {
+    "node": ">=20.11.0"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @sevapremi/web dev",
+    "build": "pnpm --filter @sevapremi/web build",
+    "start": "pnpm --filter @sevapremi/web start",
+    "lint": "pnpm -r --parallel lint",
+    "typecheck": "pnpm -r --parallel typecheck",
+    "test": "pnpm -r --parallel --if-present test",
+    "format": "prettier --write \"**/*.{ts,tsx,js,jsx,json,md,yml,yaml}\"",
+    "format:check": "prettier --check \"**/*.{ts,tsx,js,jsx,json,md,yml,yaml}\"",
+    "verify": "pnpm format:check && pnpm lint && pnpm typecheck && pnpm test",
+    "db:generate": "pnpm --filter @sevapremi/db generate",
+    "db:migrate": "pnpm --filter @sevapremi/db migrate",
+    "db:seed": "pnpm --filter @sevapremi/db seed",
+    "db:seed:stakeholders-cleanliness": "pnpm --filter @sevapremi/db seed:stakeholders-cleanliness",
+    "db:studio": "pnpm --filter @sevapremi/db studio",
+    "decks:build": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/decks/build.ps1 && node scripts/decks/optimize.mjs && node scripts/decks/extract.mjs"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.1",
+    "@playwright/test": "^1.52.0",
+    "@types/node": "^22.10.0",
+    "prettier": "^3.4.2",
+    "prettier-plugin-tailwindcss": "^0.6.9",
+    "qrcode": "^1.5.4",
+    "supabase": "^2.94.0",
+    "typescript": "^5.7.2"
+  },
+  "pnpm": {
+    "overrides": {
+      "postcss": ">=8.5.10",
+      "vite": "^6.4.2",
+      "esbuild": ">=0.28.1",
+      "protobufjs": ">=8.6.0",
+      "@protobufjs/utf8": ">=1.1.1",
+      "ws": ">=8.20.1",
+      "shell-quote": ">=1.8.4",
+      "form-data": ">=4.0.6",
+      "dompurify": ">=3.4.9",
+      "@opentelemetry/core": ">=2.8.0",
+      "js-yaml": ">=4.2.0",
+      "tar": ">=7.5.16",
+      "brace-expansion@1": "^1.1.12",
+      "brace-expansion@2": "^2.0.2",
+      "brace-expansion@3": "^3.0.1",
+      "brace-expansion@4": "^4.0.1"
+    },
+    "onlyBuiltDependencies": [
+      "@tailwindcss/oxide",
+      "esbuild",
+      "sharp",
+      "supabase",
+      "unrs-resolver"
+    ]
+  }
+}

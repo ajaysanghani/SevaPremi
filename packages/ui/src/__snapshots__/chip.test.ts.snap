@@ -1,0 +1,28 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`chipVariants > snapshot of the tone map is stable 1`] = `
+{
+  "child_welfare": "inline-flex w-fit items-center gap-1 rounded-full px-2 py-0.5 text-xs font-semibold uppercase tracking-wider bg-violet-100 text-violet-800",
+  "cta": "inline-flex w-fit items-center gap-1 rounded-full px-2 py-0.5 text-xs font-semibold uppercase tracking-wider bg-sevapremi-indigoDeep/10 text-sevapremi-indigoDeep",
+  "education": "inline-flex w-fit items-center gap-1 rounded-full px-2 py-0.5 text-xs font-semibold uppercase tracking-wider bg-purple-100 text-purple-800",
+  "energy": "inline-flex w-fit items-center gap-1 rounded-full px-2 py-0.5 text-xs font-semibold uppercase tracking-wider bg-yellow-100 text-yellow-800",
+  "environment": "inline-flex w-fit items-center gap-1 rounded-full px-2 py-0.5 text-xs font-semibold uppercase tracking-wider bg-green-100 text-green-800",
+  "failure": "inline-flex w-fit items-center gap-1 rounded-full px-2 py-0.5 text-xs font-semibold uppercase tracking-wider bg-red-50 text-red-700",
+  "governance": "inline-flex w-fit items-center gap-1 rounded-full px-2 py-0.5 text-xs font-semibold uppercase tracking-wider bg-indigo-100 text-indigo-800",
+  "health": "inline-flex w-fit items-center gap-1 rounded-full px-2 py-0.5 text-xs font-semibold uppercase tracking-wider bg-red-100 text-red-800",
+  "housing": "inline-flex w-fit items-center gap-1 rounded-full px-2 py-0.5 text-xs font-semibold uppercase tracking-wider bg-lime-100 text-lime-800",
+  "interim": "inline-flex w-fit items-center gap-1 rounded-full px-2 py-0.5 text-xs font-semibold uppercase tracking-wider bg-amber-50 text-amber-700",
+  "label": "inline-flex w-fit items-center gap-1 rounded-full px-2 py-0.5 text-xs font-semibold uppercase tracking-wider bg-surface-sunken text-ink normal-case tracking-normal",
+  "livelihood": "inline-flex w-fit items-center gap-1 rounded-full px-2 py-0.5 text-xs font-semibold uppercase tracking-wider bg-success/10 text-success",
+  "neutral": "inline-flex w-fit items-center gap-1 rounded-full px-2 py-0.5 text-xs font-semibold uppercase tracking-wider bg-surface-sunken text-ink-muted",
+  "other": "inline-flex w-fit items-center gap-1 rounded-full px-2 py-0.5 text-xs font-semibold uppercase tracking-wider bg-gray-100 text-gray-800",
+  "public_safety": "inline-flex w-fit items-center gap-1 rounded-full px-2 py-0.5 text-xs font-semibold uppercase tracking-wider bg-orange-100 text-orange-800",
+  "role": "inline-flex w-fit items-center gap-1 rounded-full px-2 py-0.5 text-xs font-semibold uppercase tracking-wider bg-brand-50 text-brand-800",
+  "sanitation": "inline-flex w-fit items-center gap-1 rounded-full px-2 py-0.5 text-xs font-semibold uppercase tracking-wider bg-teal-100 text-teal-800",
+  "success": "inline-flex w-fit items-center gap-1 rounded-full px-2 py-0.5 text-xs font-semibold uppercase tracking-wider bg-success/10 text-success",
+  "transport": "inline-flex w-fit items-center gap-1 rounded-full px-2 py-0.5 text-xs font-semibold uppercase tracking-wider bg-slate-100 text-slate-800",
+  "waste": "inline-flex w-fit items-center gap-1 rounded-full px-2 py-0.5 text-xs font-semibold uppercase tracking-wider bg-amber-100 text-amber-800",
+  "water": "inline-flex w-fit items-center gap-1 rounded-full px-2 py-0.5 text-xs font-semibold uppercase tracking-wider bg-blue-100 text-blue-800",
+  "women_safety": "inline-flex w-fit items-center gap-1 rounded-full px-2 py-0.5 text-xs font-semibold uppercase tracking-wider bg-pink-100 text-pink-800",
+}
+`;

@@ -1,0 +1,118 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Semantic token layer (P3.6 design system v1) — single source of truth for
+ * colour. Values are space-separated RGB triples so Tailwind can apply
+ * opacity via `rgb(var(--token) / <alpha-value>)`.
+ *
+ * Light values only — dark mode is deferred post-pilot, but every token is
+ * named now so a future `.dark { … }` block drops in without renames.
+ *
+ * Surfaces + text + intent live here as semantic names. Fine-grained shading
+ * stays on the `brand.*` / `saffron.*` / `terracotta.*` ramps in
+ * tailwind.config.ts.
+ */
+:root {
+  /* Surfaces */
+  --surface: 255 255 255; /* page background */
+  --surface-raised: 255 255 255; /* cards, header */
+  --surface-sunken: 250 246 238; /* khadi — section tone bands */
+
+  /* Text */
+  --ink: 20 24 31; /* primary text — #14181F */
+  --ink-muted: 85 85 95; /* secondary text */
+
+  /* Intent */
+  --primary: 23 104 101; /* brand teal — brand-700 #176865 */
+  --primary-foreground: 255 255 255;
+  --accent-terracotta: 196 90 58; /* #C45A3A */
+  --accent-saffron: 227 118 51; /* #E37633 */
+  --accent-indigo: 30 42 94; /* #1E2A5E */
+  --accent-success: 4 120 87; /* emerald-700 — success stories */
+  --danger: 220 38 38; /* red-600 — crisis */
+
+  /* Lines + focus */
+  --border: 228 228 232;
+  --ring: 227 118 51; /* focus ring — saffronRule */
+
+  /* External brand carve-out (not part of the palette) */
+  --brand-whatsapp: 37 211 102; /* #25D366 */
+  --brand-whatsapp-hover: 30 190 93; /* #1ebe5d */
+
+  /*
+   * Header height — owned by the fixed site-header (logo row + mobile nav
+   * strip). Consumed by app-shell's main padding so the offset is no longer a
+   * magic number. Mobile = row 1 + nav strip; md+ collapses to a single row.
+   */
+  --header-h: 6.25rem;
+
+  /*
+   * Legacy aliases — kept so unconverted shell code (rgb(var(--background)) …)
+   * keeps rendering during the token migration. Re-point to the semantic
+   * names; remove once every caller is converted.
+   */
+  --background: var(--surface);
+  --foreground: var(--ink);
+  --muted: 245 245 247;
+  --muted-foreground: var(--ink-muted);
+}
+
+@media (min-width: 768px) {
+  :root {
+    --header-h: 3.5rem;
+  }
+}
+
+/* C2: when the mobile nav strip is hidden (scroll-down), shrink the header
+   offset to Row 1 only. Scoped to mobile so desktop md+ is never affected. */
+@media (max-width: 767px) {
+  html[data-nav-hidden] {
+    --header-h: 3rem;
+  }
+}
+
+html {
+  color-scheme: light;
+}
+
+/*
+ * Print handout (P4.22). A page opts in by putting `.print-handout` on its
+ * root element; printing it then drops the app chrome — fixed header, footer,
+ * mobile nav — and the offsets those reserve. Pages that do not opt in print
+ * exactly as before.
+ */
+@media print {
+  /* Tailwind sizes in rem, so one root step shrinks the whole handout to fit
+     two A4 pages without touching a single utility class. */
+  html:has(.print-handout) {
+    font-size: 13px;
+  }
+
+  body:has(.print-handout) > div > header,
+  body:has(.print-handout) > div > nav,
+  body:has(.print-handout) footer {
+    display: none !important;
+  }
+
+  body:has(.print-handout) main {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+  }
+
+  .print-handout {
+    background: #fff !important;
+  }
+}
+
+body {
+  background: rgb(var(--surface));
+  color: rgb(var(--ink));
+  font-family:
+    var(--font-inter),
+    system-ui,
+    -apple-system,
+    sans-serif;
+  text-rendering: optimizeLegibility;
+}
