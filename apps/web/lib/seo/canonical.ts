@@ -16,7 +16,7 @@ export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.sevapre
  * Apply the next-intl `localePrefix: 'as-needed'` rule (see `i18n/routing.ts`)
  * to a root-relative path:
  *
- *   - the default locale (`en`) serves un-prefixed — a `/en/x` URL always 307s
+ *   - the default locale (`en`) serves un-prefixed — a `/en/x` URL always 308s
  *     to `/x`, so a canonical must never contain `/en`
  *   - every other locale keeps its `/xx` prefix
  *

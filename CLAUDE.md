@@ -6,7 +6,7 @@ A DB-free, static, secure, SEO-complete version of sevapremi.com. Plan: [.claude
 
 1. **No runtime database, auth, payments or AI.** No Supabase, Razorpay, Anthropic or similar SDKs. No server actions, no writable endpoints, no forms that post. Contact = `wa.me` / `mailto:` links.
 2. **No server secrets** in code, `.env*` or any environment. Only `NEXT_PUBLIC_SITE_URL` and the PostHog keys exist.
-3. **No real old public URL 404s.** Every old URL renders a live page or redirects (`next.config.ts`). `/admin`, `/auth`, `/verify`, `/api/*` (except `og`, `health`) and scanner probes stay 404.
+3. **No real old public URL 404s.** Every old URL renders a live page or 308s (`next.config.ts`; dynamic features' old routes and concept pages come from `lib/features.ts`, reactivation steps in `docs/reactivation.md`). `/admin`, `/auth`, `/verify`, `/api/*` (except `og`, `health`) and scanner probes stay 404.
 4. **One route list.** `apps/web/lib/routes.ts` drives the middleware allowlist, `sitemap.xml` and `llms.txt`. A new page goes there, in `scripts/smoke.mjs`, and in nav/footer (`lib/nav/registry.ts`) if it belongs there.
 5. **SEO is first-class.** Every public route: canonical via `alternatesFor()` / `canonicalUrl()` in `lib/seo/canonical.ts`, JSON-LD, OG image. Smart Human EN/HI/MR/GU share one hreflang group (`lib/page-language.ts`). Sitemap lists only live, indexable pages.
 6. **Security headers** live in `next.config.ts` (CSP, HSTS, nosniff, X-Frame-Options DENY, Referrer-Policy, Permissions-Policy). Adding a third-party host means editing the CSP deliberately.

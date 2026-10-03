@@ -114,7 +114,7 @@ export async function generateMetadata({
       siteName: 'SevaPremi',
       locale,
       // Pinned to the un-prefixed absolute URL: the file-convention default
-      // resolves to `/en/…/opengraph-image`, which 307s to the same image.
+      // resolves to `/en/…/opengraph-image`, which 308s to the same image.
       images: [{ url: ogImage(locale), width: 1200, height: 630, alt: c.seo.ogAlt }],
     },
     twitter: {

@@ -41,7 +41,11 @@ export function middleware(request: NextRequest) {
 
   if (!isAllowedPath(bare)) return notFound();
 
-  return intlMiddleware(request);
+  // next-intl collapses /en/x to /x with a 307; the move is permanent.
+  const response = intlMiddleware(request);
+  const location = response.headers.get('location');
+  if (response.status === 307 && location) return NextResponse.redirect(location, 308);
+  return response;
 }
 
 export const config = {

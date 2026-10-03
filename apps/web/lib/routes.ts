@@ -1,3 +1,4 @@
+import { CONCEPT_FEATURES, conceptPath } from './features';
 import { SNEH_MILAN_FORMATS } from './sneh-milan';
 
 /**
@@ -209,7 +210,26 @@ const PART_2_PAGES: LivePage[] = [
   { path: '/intro', title: 'Introduction', description: 'A guided introduction.', indexed: false },
 ];
 
-export const LIVE_PAGES: LivePage[] = [...CORE_PAGES, ...PART_2_PAGES];
+/** Concept pages for features not yet running (lib/features.ts). */
+const CONCEPT_PAGES: LivePage[] = [
+  {
+    path: '/coming-soon/learn-and-grow',
+    title: 'Learn and Grow',
+    description:
+      'A preview of the 10 lifelong-learning tracks SevaPremi will host: health, sustainability, nature, sustainable living, farming, education, community, livelihoods, technology for good, and arts.',
+    indexed: true,
+    priority: 0.4,
+  },
+  ...CONCEPT_FEATURES.map((f) => ({
+    path: conceptPath(f.key),
+    title: `${f.title} (coming soon)`,
+    description: f.summary,
+    indexed: true,
+    priority: 0.3,
+  })),
+];
+
+export const LIVE_PAGES: LivePage[] = [...CORE_PAGES, ...PART_2_PAGES, ...CONCEPT_PAGES];
 
 /**
  * Route segments that pass the middleware without being a LivePage.
