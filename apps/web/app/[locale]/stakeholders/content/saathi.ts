@@ -73,11 +73,11 @@ const saathi = {
     body: "SevaSaathi is a real role with structure behind it — training, a clear mandate and recognition — so you're never improvising alone.",
   },
   units: [
-    { label: 'SevaSaathi', href: '/saathi' },
+    { label: 'SevaSaathi', href: '/coming-soon/saathi' },
     { label: 'Sneh Milan', href: '/sneh-milan' },
   ],
   whatsappMessage: "Hi SevaPremi — I'd like to become a SevaSaathi and operate in my area.",
-  primaryCta: { label: 'Become a SevaSaathi', href: '/saathi' },
+  primaryCta: { label: 'Become a SevaSaathi', href: '/coming-soon/saathi' },
   related: ['leader', 'mentor', 'volunteer', 'rwa'],
 } satisfies StakeholderPage;
 

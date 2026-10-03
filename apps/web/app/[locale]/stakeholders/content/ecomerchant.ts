@@ -82,12 +82,12 @@ const ecomerchant = {
     body: 'Stock your goods at a Local SevaKendra and Sahayog Bazaar runs the storefront, orders, delivery and returns — settling your earnings on a transparent weekly cycle. On consignment, the stock stays yours until it sells.',
   },
   units: [
-    { label: 'Sahayog Bazaar', href: '/sahayog-bazaar' },
-    { label: 'Membership', href: '/membership' },
+    { label: 'Sahayog Bazaar', href: '/coming-soon/sahayog-bazaar' },
+    { label: 'Membership', href: '/coming-soon/membership' },
   ],
   whatsappMessage:
     'Hi SevaPremi — I make eco-friendly / sustainable products and want to become an EcoMerchant and stock them at a SevaKendra.',
-  primaryCta: { label: 'List on Sahayog Bazaar', href: '/sahayog-bazaar' },
+  primaryCta: { label: 'List on Sahayog Bazaar', href: '/coming-soon/sahayog-bazaar' },
   related: ['business', 'saathi', 'ngo', 'volunteer'],
 } satisfies StakeholderPage;
 

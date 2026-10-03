@@ -55,6 +55,29 @@ export const FOOTER_GROUPS: FooterColumn[] = [
     ],
   },
   {
+    id: 'get-involved',
+    title: 'Get involved',
+    links: [
+      { kind: 'internal', label: 'Be a SevaPremi', href: '/be-a-sevapremi' },
+      { kind: 'internal', label: 'Saathi Fellowship', href: '/be-a-sevapremi-saathi' },
+      { kind: 'internal', label: 'Become a SevaMentor', href: '/be-a-seva-mentor' },
+      { kind: 'internal', label: 'Start a CoCreation Hub', href: '/cocreation-hub' },
+      { kind: 'internal', label: 'Find your role', href: '/stakeholders' },
+    ],
+  },
+  {
+    id: 'discover',
+    title: 'Discover',
+    links: [
+      { kind: 'internal', label: 'Explore SevaPremi', href: '/explore' },
+      { kind: 'internal', label: 'Sneh Milan', href: '/sneh-milan' },
+      { kind: 'internal', label: 'Samaj Vikas', href: '/samaj-vikas' },
+      { kind: 'internal', label: 'Seva Yatra', href: '/seva-yatra' },
+      { kind: 'internal', label: 'Charter', href: '/charter' },
+      { kind: 'internal', label: '10-Person Pledge', href: '/pledge' },
+    ],
+  },
+  {
     id: 'about',
     title: 'About',
     links: [

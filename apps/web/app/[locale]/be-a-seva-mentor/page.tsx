@@ -30,6 +30,8 @@ import {
 import { Card, SectionHeader, Chip, HelpAnchor, buttonVariants, cn } from '@sevapremi/ui';
 import { Link } from '@/i18n/routing';
 import { CONTACT_EMAIL, WHATSAPP_CONTACT_DISPLAY, waContactUrl } from '@/lib/constants';
+import { pageMetadata } from '@/lib/seo/page';
+import { canonicalUrl } from '@/lib/seo/canonical';
 import { mentorLanding } from './content';
 import { LandingViewedTracker } from './_components/LandingViewedTracker';
 import { StickyApplyBar } from './_components/StickyApplyBar';
@@ -94,30 +96,13 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const { seo } = mentorLanding;
-  const canonical = `/${locale}/be-a-seva-mentor`;
-  return {
+  return pageMetadata({
+    locale,
+    path: '/be-a-seva-mentor',
     title: seo.title,
     description: seo.description,
     keywords: seo.keywords,
-    alternates: {
-      canonical,
-      languages: {
-        'en-IN': '/en/be-a-seva-mentor',
-      },
-    },
-    openGraph: {
-      title: seo.title,
-      description: seo.description,
-      url: canonical,
-      type: 'website',
-      locale,
-    },
-    twitter: {
-      card: 'summary_large_image',
-      title: seo.title,
-      description: seo.description,
-    },
-  };
+  });
 }
 
 export default async function BeASevaMentorPage({
@@ -139,7 +124,7 @@ export default async function BeASevaMentorPage({
     author: { '@type': 'Organization', name: 'SevaPremi' },
     publisher: { '@type': 'Organization', name: 'SevaPremi', url: APP_URL },
     articleSection: 'Recruitment',
-    mainEntityOfPage: `${APP_URL}/${locale}/be-a-seva-mentor`,
+    mainEntityOfPage: canonicalUrl(locale, '/be-a-seva-mentor'),
   };
 
   const whatsappHref = waContactUrl(c.expressInterest.whatsappMessage);

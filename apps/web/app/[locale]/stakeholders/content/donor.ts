@@ -73,13 +73,13 @@ const donor = {
     body: "SevaPremi is non-custody by design. You pay the NGO directly; we only record the referral. We can't hold, delay or skim a donation — because it never reaches us.",
   },
   units: [
-    { label: 'Missions', href: '/missions' },
+    { label: 'Missions', href: '/coming-soon/missions' },
     { label: 'Funding', href: '/funding' },
-    { label: 'Membership', href: '/membership' },
+    { label: 'Membership', href: '/coming-soon/membership' },
   ],
   whatsappMessage:
     "Hi SevaPremi — I'd like to fund verified local missions and understand how donations reach NGOs directly.",
-  primaryCta: { label: 'Browse verified missions', href: '/missions' },
+  primaryCta: { label: 'Browse verified missions', href: '/coming-soon/missions' },
   related: ['csr', 'ngo', 'investor', 'diaspora'],
 } satisfies StakeholderPage;
 

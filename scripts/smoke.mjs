@@ -36,13 +36,23 @@ const CHECKS = [
   ['/stakeholders', LIVE],
   ['/stakeholders/ngo', LIVE],
   ['/be-a-sevapremi', LIVE],
+  ['/stakeholders/csr', LIVE],
+  ['/be-a-sevapremi-saathi', LIVE],
   ['/be-a-seva-mentor', LIVE],
+  ['/cocreation-hub', LIVE],
+  ['/explore', LIVE],
+  ['/intro', LIVE],
+  ['/sneh-milan', LIVE],
+  ['/sneh-milan/formats/potluck', LIVE],
   ['/seva-yatra', LIVE],
   ['/samaj-vikas', LIVE],
   ['/funding', LIVE],
   ['/media', LIVE],
   ['/whats-new', LIVE],
   ['/coming-soon/learn-and-grow', LIVE],
+  ['/coming-soon/join', LIVE],
+  ['/coming-soon/problems', LIVE],
+  ['/coming-soon/missions', LIVE],
   // Metadata + kept API
   ['/robots.txt', LIVE],
   ['/sitemap.xml', LIVE],
@@ -71,13 +81,9 @@ const CHECKS = [
   ['/dashboard', REDIRECT],
   ['/saathi', REDIRECT],
   ['/sahayog-bazaar', REDIRECT],
-  ['/sneh-milan', REDIRECT],
-  ['/explore', REDIRECT],
-  ['/intro', REDIRECT],
-  ['/cocreation-hub', REDIRECT],
-  ['/be-a-sevapremi-saathi', REDIRECT],
   ['/samaj-vikas/circles', REDIRECT],
   ['/stakeholders/ngo/some-org', REDIRECT],
+  ['/sneh-milan/some-event', REDIRECT],
   // Legacy redirects
   ['/events', REDIRECT],
   ['/blueprints', REDIRECT],
@@ -111,6 +117,9 @@ const REQUIRED_HEADERS = {
     ['camera=()', 'microphone=()', 'geolocation=()'].every((p) => v.includes(p)),
 };
 
+/** Internal links found on live pages, checked afterwards: none may 404 or bounce home. */
+const foundLinks = new Set();
+
 async function check([path, expected]) {
   const errors = [];
   let res;
@@ -128,7 +137,14 @@ async function check([path, expected]) {
   const isHtml = (res.headers.get('content-type') ?? '').includes('text/html');
   if (res.status === 200 && isHtml) {
     const html = await res.text();
-    if (!/<link[^>]+rel="canonical"/.test(html)) errors.push(`${path}: no canonical link`);
+    const canonical = html.match(/<link[^>]+rel="canonical"[^>]*href="([^"]+)"/)?.[1];
+    if (!canonical) errors.push(`${path}: no canonical link`);
+    else if (new URL(canonical, base).pathname !== path)
+      errors.push(`${path}: canonical points at ${canonical}`);
+    const noindex = /<meta[^>]+name="robots"[^>]+noindex/.test(html);
+    if (!noindex && !html.includes('application/ld+json'))
+      errors.push(`${path}: no JSON-LD`);
+    for (const m of html.matchAll(/\shref="(\/[^"#?]*)/g)) foundLinks.add(m[1]);
     for (const [name, valid] of Object.entries(REQUIRED_HEADERS)) {
       const value = res.headers.get(name);
       if (!value || !valid(value)) errors.push(`${path}: bad ${name} header (${value ?? 'missing'})`);
@@ -152,8 +168,24 @@ async function checkSitemap() {
   return { count: urls.length, errors };
 }
 
+async function checkLinks() {
+  const known = new Set(CHECKS.filter(([, e]) => e === LIVE).map(([path]) => path));
+  const errors = [];
+  for (const link of foundLinks) {
+    const path = link.length > 1 ? link.replace(/\/+$/, '') : link;
+    if (known.has(path) || path.startsWith('/_next/')) continue;
+    known.add(path);
+    const r = await fetch(base + path, { redirect: 'manual' });
+    await r.body?.cancel();
+    if (r.status !== 200) errors.push(`link ${path}: got ${r.status}`);
+  }
+  return { count: foundLinks.size, errors };
+}
+
 const results = await Promise.all(CHECKS.map(check));
 const failures = results.flat();
+const links = await checkLinks();
+failures.push(...links.errors);
 const sitemap = await checkSitemap();
 failures.push(...sitemap.errors);
 
@@ -162,4 +194,4 @@ if (failures.length) {
   for (const f of failures) console.error(`  - ${f}`);
   process.exit(1);
 }
-console.log(`✓ smoke passed: ${CHECKS.length} paths + ${sitemap.count} sitemap URLs on ${base}`);
+console.log(`✓ smoke passed: ${CHECKS.length} paths + ${sitemap.count} sitemap URLs + ${links.count} internal links on ${base}`);

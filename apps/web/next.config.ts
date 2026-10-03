@@ -49,16 +49,12 @@ const PARKED_ROUTES = [
   'action-circles',
   'actions',
   'archive',
-  'be-a-sevapremi-saathi',
   'categories',
-  'cocreation-hub',
   'crisis',
   'dashboard',
   'experts',
-  'explore',
   'help',
   'inspiration',
-  'intro',
   'join',
   'limit-reached',
   'local-circles',
@@ -79,7 +75,6 @@ const PARKED_ROUTES = [
   'solution-experts',
   'solution-innovators',
   'solution-marketplace',
-  'sneh-milan',
   'solvers',
   'stories',
   'tags',
@@ -89,7 +84,11 @@ const PARKED_ROUTES = [
 ];
 
 /** Dynamic children of kept pages whose detail view needed the DB. */
-const PARKED_DETAIL_ROUTES = ['/samaj-vikas/circles/:path*', '/stakeholders/:kind/:slug'];
+const PARKED_DETAIL_ROUTES = [
+  '/samaj-vikas/circles/:path*',
+  '/stakeholders/:kind/:slug',
+  '/sneh-milan/:slug',
+];
 
 const parkedRedirects = [
   ...PARKED_ROUTES.map((r) => `/${r}/:path*`),

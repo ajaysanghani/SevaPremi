@@ -1,3 +1,5 @@
+import { SNEH_MILAN_FORMATS } from './sneh-milan';
+
 /**
  * Single source of truth for which public URLs the lite site serves.
  * Drives the middleware allowlist, sitemap.xml and llms.txt.
@@ -12,7 +14,7 @@ export type LivePage = {
   priority?: number;
 };
 
-export const LIVE_PAGES: LivePage[] = [
+const CORE_PAGES: LivePage[] = [
   {
     path: '/',
     title: 'SevaPremi',
@@ -66,27 +68,153 @@ export const LIVE_PAGES: LivePage[] = [
   { path: '/terms', title: 'Terms', description: 'Terms of use.', indexed: false },
 ];
 
-/**
- * Route segments that pass the middleware but are not (yet) in the sitemap —
- * the Part 2 brand pages that build without a database, kept as-is until they
- * are reviewed.
- */
-const EXTRA_ALLOWED_SEGMENTS = [
-  'charter',
-  'pledge',
-  'pratigya',
-  'pratidnya',
-  'pratigna',
-  'stakeholders',
-  'be-a-sevapremi',
-  'be-a-seva-mentor',
-  'seva-yatra',
-  'samaj-vikas',
-  'funding',
-  'media',
-  'whats-new',
-  'coming-soon',
+/** Stakeholder one-pagers at /stakeholders/<slug>; label is the audience name. */
+const STAKEHOLDER_KINDS: [slug: string, label: string][] = [
+  ['ngo', 'NGOs & Nonprofits'],
+  ['donor', 'Donors & Funders'],
+  ['csr', 'CSR & Companies'],
+  ['volunteer', 'Volunteers & Citizens'],
+  ['expert', 'Domain Experts'],
+  ['government', 'Government & Local Bodies'],
+  ['leader', 'Changemakers & SevaLeaders'],
+  ['college', 'Schools & Colleges'],
+  ['student', 'Students & Interns'],
+  ['mentor', 'Mentors'],
+  ['saathi', 'SevaSaathi Field Operators'],
+  ['rwa', 'RWAs & Community Groups'],
+  ['business', 'Local Businesses & Artisans'],
+  ['ecomerchant', 'Eco-Merchants & Green Producers'],
+  ['media', 'Media & Journalists'],
+  ['investor', 'Social-Impact Investors'],
+  ['diaspora', 'NRIs & Diaspora'],
 ];
+
+const PART_2_PAGES: LivePage[] = [
+  {
+    path: '/charter',
+    title: 'The SevaPremi Charter',
+    description: 'The principles SevaPremi members, mentors and fellows commit to.',
+    indexed: true,
+    priority: 0.7,
+  },
+  {
+    path: '/pledge',
+    title: 'The 10-Person Pledge (English)',
+    description: 'Take the pledge and invite nine people to take their attention back from the phone.',
+    indexed: true,
+    priority: 0.7,
+  },
+  {
+    path: '/pratigya',
+    title: 'The 10-Person Pledge (Hindi)',
+    description: 'The 10-Person Pledge in Hindi.',
+    indexed: true,
+    priority: 0.6,
+  },
+  {
+    path: '/pratidnya',
+    title: 'The 10-Person Pledge (Marathi)',
+    description: 'The 10-Person Pledge in Marathi.',
+    indexed: true,
+    priority: 0.6,
+  },
+  {
+    path: '/pratigna',
+    title: 'The 10-Person Pledge (Gujarati)',
+    description: 'The 10-Person Pledge in Gujarati.',
+    indexed: true,
+    priority: 0.6,
+  },
+  {
+    path: '/stakeholders',
+    title: 'Find your role on SevaPremi',
+    description: 'NGOs, donors, companies, volunteers, experts, government, students and more — how each participates.',
+    indexed: true,
+    priority: 0.7,
+  },
+  ...STAKEHOLDER_KINDS.map(([slug, label]) => ({
+    path: `/stakeholders/${slug}`,
+    title: `SevaPremi for ${label}`,
+    description: `How ${label} participate in and benefit from SevaPremi.`,
+    indexed: true,
+    priority: 0.5,
+  })),
+  {
+    path: '/be-a-sevapremi',
+    title: 'Be a SevaPremi',
+    description: 'Ways to take part in SevaPremi as a member of your community.',
+    indexed: true,
+    priority: 0.7,
+  },
+  {
+    path: '/be-a-sevapremi-saathi',
+    title: 'SevaPremi Saathi Fellowship',
+    description: 'A 500-hour community-leadership fellowship for field operators.',
+    indexed: true,
+    priority: 0.6,
+  },
+  {
+    path: '/be-a-seva-mentor',
+    title: 'Become a SevaMentor',
+    description: 'Guide the next generation of community leaders as a SevaMentor.',
+    indexed: true,
+    priority: 0.6,
+  },
+  {
+    path: '/cocreation-hub',
+    title: 'Start a CoCreation Hub',
+    description: 'Bring students, employees, experts and communities together to solve local problems.',
+    indexed: true,
+    priority: 0.6,
+  },
+  {
+    path: '/explore',
+    title: 'Explore SevaPremi',
+    description: 'Every SevaPremi module in one map, with all stakeholder types.',
+    indexed: true,
+    priority: 0.6,
+  },
+  {
+    path: '/sneh-milan',
+    title: 'Sneh Milan',
+    description: 'Open neighbourhood gatherings — potlucks, reading circles, open mics and more.',
+    indexed: true,
+    priority: 0.6,
+  },
+  ...SNEH_MILAN_FORMATS.map((f) => ({
+    path: `/sneh-milan/formats/${f.slug}`,
+    title: `${f.name} · Sneh Milan`,
+    description: `${f.tagline}.`,
+    indexed: true,
+    priority: 0.4,
+  })),
+  {
+    path: '/samaj-vikas',
+    title: 'Samaj Vikas',
+    description: 'A preview of life-skills learning programmes on healthy food, parenting, mental well-being, civic leadership and money.',
+    indexed: true,
+    priority: 0.5,
+  },
+  {
+    path: '/seva-yatra',
+    title: 'Seva Yatra',
+    description: 'A preview of the SevaYatra categories — volunteer travel, rural immersions, fellowships, learning journeys and more.',
+    indexed: true,
+    priority: 0.5,
+  },
+  // Placeholders with no real content yet: reachable, kept out of the index.
+  { path: '/funding', title: 'Funding', description: 'Funding.', indexed: false },
+  { path: '/media', title: 'Media', description: 'Media.', indexed: false },
+  { path: '/whats-new', title: "What's New", description: "What's new.", indexed: false },
+  { path: '/intro', title: 'Introduction', description: 'A guided introduction.', indexed: false },
+];
+
+export const LIVE_PAGES: LivePage[] = [...CORE_PAGES, ...PART_2_PAGES];
+
+/**
+ * Route segments that pass the middleware without being a LivePage.
+ */
+const EXTRA_ALLOWED_SEGMENTS = ['coming-soon'];
 
 /** Root-level metadata routes Next serves without a file extension. */
 const METADATA_ROUTES = new Set(['/icon', '/apple-icon', '/opengraph-image', '/twitter-image']);

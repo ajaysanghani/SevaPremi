@@ -78,13 +78,13 @@ const ngo = {
   },
   units: [
     { label: 'CoCreation Hub', href: '/cocreation-hub' },
-    { label: 'Missions', href: '/missions' },
-    { label: 'Organizations', href: '/organizations' },
-    { label: 'Sahayog Bazaar', href: '/sahayog-bazaar' },
+    { label: 'Missions', href: '/coming-soon/missions' },
+    { label: 'Organizations', href: '/coming-soon/organizations' },
+    { label: 'Sahayog Bazaar', href: '/coming-soon/sahayog-bazaar' },
   ],
   whatsappMessage:
     "Hi SevaPremi — I'm from an NGO and I'd like to list our work, find volunteers, and partner on local missions.",
-  primaryCta: { label: 'Browse open problems', href: '/problems' },
+  primaryCta: { label: 'Browse open problems', href: '/coming-soon/problems' },
   related: ['donor', 'csr', 'government', 'expert'],
 } satisfies StakeholderPage;
 

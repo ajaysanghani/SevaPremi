@@ -73,13 +73,13 @@ const expert = {
     body: 'Support on SevaPremi is weighted by verified, domain-scoped authority. An endorsement from you means something a reaction never could — trust earned with evidence, not bought.',
   },
   units: [
-    { label: 'Solution Blueprints', href: '/solution-blueprints' },
-    { label: 'Experts', href: '/experts' },
-    { label: 'Missions', href: '/missions' },
+    { label: 'Solution Blueprints', href: '/coming-soon/solution-blueprints' },
+    { label: 'Experts', href: '/coming-soon/experts' },
+    { label: 'Missions', href: '/coming-soon/missions' },
   ],
   whatsappMessage:
     "Hi SevaPremi — I'm a domain expert and I'd like to verify solutions and guide Action Circles in my field.",
-  primaryCta: { label: 'Verify a solution blueprint', href: '/solution-blueprints' },
+  primaryCta: { label: 'Verify a solution blueprint', href: '/coming-soon/solution-blueprints' },
   related: ['mentor', 'leader', 'ngo', 'college'],
 } satisfies StakeholderPage;
 

@@ -78,9 +78,9 @@ const csr = {
   },
   units: [
     { label: 'CoCreation Hub', href: '/cocreation-hub' },
-    { label: 'Missions', href: '/missions' },
+    { label: 'Missions', href: '/coming-soon/missions' },
     { label: 'Funding', href: '/funding' },
-    { label: 'Membership', href: '/membership' },
+    { label: 'Membership', href: '/coming-soon/membership' },
   ],
   whatsappMessage:
     "Hi SevaPremi — our company has a CSR budget and we'd like matched local missions plus employee engagement.",

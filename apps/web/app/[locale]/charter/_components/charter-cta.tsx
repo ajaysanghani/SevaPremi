@@ -13,7 +13,7 @@ export function CharterCta({ locale }: { locale: string }) {
   return (
     <div className="flex flex-col items-stretch justify-center gap-3 sm:flex-row sm:items-center">
       <Link
-        href="/join"
+        href="/coming-soon/join"
         onClick={() =>
           track({
             event: 'charter_join_clicked',

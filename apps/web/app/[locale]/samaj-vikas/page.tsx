@@ -1,7 +1,9 @@
 import type { Metadata } from 'next';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
+import { JsonLd } from '@/components/json-ld';
+import { alternatesFor, canonicalUrl } from '@/lib/seo/canonical';
 import { PERSONA_KEYS } from '@sevapremi/validators';
-import { WaitlistForm } from '@/components/waitlist-form';
+import { WaitlistLinks } from '@/components/waitlist-links';
 import { SWAVIKAS_CATEGORIES, programCount } from '@/lib/samaj-vikas/programs';
 import { SamajVikasCatalog } from './_components/Catalog';
 import { FilterRail, type FilterGroup } from '@/components/filter-rail';
@@ -22,14 +24,10 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'comingSoon.swaVikas' });
-  const path = locale === 'en' ? '/samaj-vikas' : `/${locale}/samaj-vikas`;
   return {
     title: t('seoTitle'),
     description: t('seoDescription'),
-    alternates: {
-      canonical: path,
-      languages: { 'en-IN': '/samaj-vikas', 'x-default': '/samaj-vikas' },
-    },
+    alternates: alternatesFor(locale, '/samaj-vikas'),
   };
 }
 
@@ -68,6 +66,16 @@ export default async function SamajVikasPage({
 
   return (
     <main className="bg-gradient-to-b from-emerald-50/60 via-white to-white pb-20">
+      <JsonLd
+        data={{
+          '@context': 'https://schema.org',
+          '@type': 'CollectionPage',
+          name: t('seoTitle'),
+          description: t('seoDescription'),
+          url: canonicalUrl(locale, '/samaj-vikas'),
+          isPartOf: { '@type': 'WebSite', name: 'SevaPremi' },
+        }}
+      />
       {/* ── Header ─────────────────────────────────────────────── */}
       <header className="mx-auto max-w-3xl px-6 pb-10 pt-16 text-center sm:pt-20">
         <h1 className="text-4xl font-bold tracking-tight text-emerald-900 sm:text-5xl">
@@ -111,7 +119,7 @@ export default async function SamajVikasPage({
         </h2>
         <p className="mt-3 text-sm leading-relaxed text-gray-600">{t('waitlistBody')}</p>
         <div className="mt-6">
-          <WaitlistForm topic="swa-vikas" />
+          <WaitlistLinks topic="swa-vikas" label="Samaj Vikas" />
         </div>
       </section>
     </main>
