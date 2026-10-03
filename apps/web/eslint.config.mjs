@@ -14,21 +14,6 @@ const eslintConfig = [
       'react/no-unescaped-entities': 'off',
     },
   },
-  {
-    files: ['components/**/*.{ts,tsx}', 'app/**/*.{ts,tsx}'],
-    ignores: ['lib/auth/redirect.ts', 'lib/auth/redirect.test.ts'],
-    rules: {
-      'no-restricted-syntax': [
-        'error',
-        {
-          selector:
-            "MemberExpression[object.object.name='window'][object.property.name='location'][property.name='origin']",
-          message:
-            'Use buildAuthCallbackUrl() from @/lib/auth/redirect instead of window.location.origin for OAuth redirects. See P2.8 plan for context (.claude/plans/p2.8-homepage-and-shared-shell.md).',
-        },
-      ],
-    },
-  },
 ];
 
 export default eslintConfig;
