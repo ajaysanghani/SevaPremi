@@ -5,8 +5,13 @@
 //
 // Checks each path's status; a 308 is followed one hop and must land on a 200.
 // Every 200 HTML page must carry a canonical link and the security headers, and
-// indexable ones JSON-LD and og:image. Every sitemap URL must answer 200, and the
-// Smart Human hreflang group must be reciprocal. Exits 1 on any failure.
+// indexable ones JSON-LD and og:image. Every sitemap URL must answer 200, the
+// Smart Human hreflang group must be reciprocal, and no /coming-soon/ href may
+// remain in apps/web outside the redirect sources. Exits 1 on any failure.
+
+import { readFileSync, readdirSync } from 'node:fs';
+import { join, relative } from 'node:path';
+import { fileURLToPath } from 'node:url';
 
 const base = (process.argv[2] ?? process.env.SMOKE_BASE_URL ?? 'http://localhost:3000').replace(
   /\/+$/,
@@ -17,6 +22,8 @@ const LIVE = 200;
 const REDIRECT = 308; // permanent, and its target must answer 200 (no chains, no 404s)
 const BLOCKED = 404;
 const OLD = 'old'; // 200, or 308 to a 200
+/** 308 whose Location is exactly `target` (path plus optional #fragment), in one hop. */
+const to = (target) => ({ to: target });
 
 /**
  * One example path per public route of the original site, generated with
@@ -160,7 +167,36 @@ const OLD_ROUTES = [
   '/api/og/milan-event/example',
 ];
 
-/** [path, expected] — expected is a status code, REDIRECT or OLD. */
+/** The 24 static feature pages (lib/features.ts) plus the merged Samaj Vikas page. */
+const FEATURE_PAGES = [
+  '/problems',
+  '/problem-categories',
+  '/tags',
+  '/solution-marketplace',
+  '/solution-blueprints',
+  '/solution-experts',
+  '/solution-innovators',
+  '/experts',
+  '/solvers',
+  '/organizations',
+  '/action-circles',
+  '/local-circles',
+  '/missions',
+  '/localities',
+  '/stories',
+  '/sahayog-bazaar',
+  '/crisis',
+  '/members',
+  '/help',
+  '/membership',
+  '/join',
+  '/login',
+  '/ideas',
+  '/impact',
+  '/samaj-vikas',
+];
+
+/** [path, expected] — expected is a status code, REDIRECT, OLD or to(target). */
 const CHECKS = [
   ...OLD_ROUTES.map((path) => [path, OLD]),
   ...OLD_ROUTES.filter((p) => p !== '/' && !p.startsWith('/api/') && !p.includes('.')).map(
@@ -169,9 +205,22 @@ const CHECKS = [
   // Lite-only pages
   ['/sneh-milan/formats/open-mic', LIVE],
   ['/stakeholders/csr', LIVE],
-  ['/coming-soon/problems', LIVE],
-  ['/coming-soon/join', LIVE],
-  ['/coming-soon/saathi', LIVE],
+  ...FEATURE_PAGES.map((path) => [path, LIVE]),
+  // Feature redirects land on the final page in one hop; live base paths never loop.
+  ['/problems/x', to('/problems')],
+  ['/problems/x/y', to('/problems')],
+  ['/coming-soon/problems', to('/problems')],
+  ['/coming-soon/join', to('/join')],
+  ['/coming-soon/polls', to('/explore')],
+  ['/coming-soon/saathi', to('/be-a-sevapremi-saathi')],
+  ['/coming-soon/idea-new', to('/ideas')],
+  ['/coming-soon/impact', to('/impact')],
+  ['/coming-soon/learn-and-grow', to('/samaj-vikas#learning-tracks')],
+  ['/en/coming-soon/problems', to('/problems')],
+  ['/inspiration/x', to('/stories')],
+  ['/trending', to('/problems')],
+  ['/coming-soon', BLOCKED],
+  ['/coming-soon/no-such-feature', BLOCKED],
   // Metadata + kept API
   ['/robots.txt', LIVE],
   ['/sitemap.xml', LIVE],
@@ -254,10 +303,18 @@ async function check([path, expected]) {
   const ok =
     expected === OLD
       ? res.status === 200 || isRedirect
-      : expected === REDIRECT
+      : expected === REDIRECT || typeof expected === 'object'
         ? isRedirect
         : res.status === expected;
-  if (!ok) errors.push(`${path}: expected ${expected}, got ${res.status}`);
+  if (!ok) errors.push(`${path}: expected ${JSON.stringify(expected)}, got ${res.status}`);
+  if (isRedirect && typeof expected === 'object') {
+    const target = new URL(res.headers.get('location') ?? '', base + path);
+    const want = new URL(expected.to, base);
+    if (target.pathname !== want.pathname || target.hash !== want.hash)
+      errors.push(
+        `${path}: redirects to ${target.pathname}${target.hash}, expected ${expected.to}`,
+      );
+  }
 
   if (res.headers.get('x-powered-by')) errors.push(`${path}: x-powered-by header present`);
 
@@ -278,11 +335,13 @@ async function check([path, expected]) {
       errors.push(`${path}: canonical points at ${canonical}`);
     const noindex = /<meta[^>]+name="robots"[^>]+noindex/.test(html);
     if (!noindex && !html.includes('application/ld+json')) errors.push(`${path}: no JSON-LD`);
-    if (!noindex && !/<meta[^>]+property="og:image"/.test(html)) errors.push(`${path}: no og:image`);
+    if (!noindex && !/<meta[^>]+property="og:image"/.test(html))
+      errors.push(`${path}: no og:image`);
     for (const m of html.matchAll(/\shref="(\/[^"#?]*)/g)) foundLinks.add(m[1]);
     for (const [name, valid] of Object.entries(REQUIRED_HEADERS)) {
       const value = res.headers.get(name);
-      if (!value || !valid(value)) errors.push(`${path}: bad ${name} header (${value ?? 'missing'})`);
+      if (!value || !valid(value))
+        errors.push(`${path}: bad ${name} header (${value ?? 'missing'})`);
     }
   } else {
     await res.body?.cancel();
@@ -310,7 +369,8 @@ async function checkHreflang() {
   }
   const first = JSON.stringify(maps[0]);
   maps.forEach((m, i) => {
-    if (JSON.stringify(m) !== first) errors.push(`hreflang ${HREFLANG_GROUP[i]}: differs from ${HREFLANG_GROUP[0]}`);
+    if (JSON.stringify(m) !== first)
+      errors.push(`hreflang ${HREFLANG_GROUP[i]}: differs from ${HREFLANG_GROUP[0]}`);
   });
   return errors;
 }
@@ -342,6 +402,28 @@ async function checkLinks() {
   return { count: foundLinks.size, errors };
 }
 
+/** Retired /coming-soon/ URLs may appear only as redirect sources and in this script. */
+function checkNoComingSoonHrefs() {
+  const root = fileURLToPath(new URL('..', import.meta.url));
+  const web = join(root, 'apps', 'web');
+  const allowed = new Set(['apps/web/next.config.ts', 'apps/web/lib/features.ts']);
+  const errors = [];
+  const walk = (dir) => {
+    for (const entry of readdirSync(dir, { withFileTypes: true })) {
+      if (['node_modules', '.next', '.turbo'].includes(entry.name)) continue;
+      const full = join(dir, entry.name);
+      if (entry.isDirectory()) walk(full);
+      else if (/\.(tsx?|mjs|js|json|md)$/.test(entry.name)) {
+        const rel = relative(root, full).replaceAll('\\', '/');
+        if (!allowed.has(rel) && readFileSync(full, 'utf8').includes('/coming-soon/'))
+          errors.push(`${rel}: still references /coming-soon/`);
+      }
+    }
+  };
+  walk(web);
+  return errors;
+}
+
 const results = await Promise.all(CHECKS.map(check));
 const failures = results.flat();
 const links = await checkLinks();
@@ -349,10 +431,13 @@ failures.push(...links.errors);
 const sitemap = await checkSitemap();
 failures.push(...sitemap.errors);
 failures.push(...(await checkHreflang()));
+failures.push(...checkNoComingSoonHrefs());
 
 if (failures.length) {
   console.error(`✗ smoke failed against ${base} (${failures.length}):`);
   for (const f of failures) console.error(`  - ${f}`);
   process.exit(1);
 }
-console.log(`✓ smoke passed: ${CHECKS.length} paths + ${sitemap.count} sitemap URLs + ${links.count} internal links on ${base}`);
+console.log(
+  `✓ smoke passed: ${CHECKS.length} paths + ${sitemap.count} sitemap URLs + ${links.count} internal links on ${base}`,
+);
