@@ -49,22 +49,6 @@
     }
   },
   "comingSoon": {
-    "ideaNew": {
-      "title": "Quick-add an idea",
-      "body": "A one-tap surface for sharing an early idea on a problem — no template required. Currently shipped under each problem's detail page; this top-level shortcut launches in P2.5. Drop your email to be notified."
-    },
-    "templateNew": {
-      "title": "Author a Solution Blueprint",
-      "body": "Solution Blueprints are reviewed action plans that travel across localities. Authoring tools land in P2.5 — until then, share an Inspiration or open a problem to start the conversation."
-    },
-    "polls": {
-      "title": "Polls open in your locality",
-      "body": "Lightweight community polls — close-lifecycle, one vote per user, scoped to your cluster. Lands in P4.5. Tell us what you'd want to poll on first."
-    },
-    "eventNew": {
-      "title": "Organize a Sneh Milan",
-      "body": "Hosts will soon be able to publish their own Sneh Milans — a potluck, study circle, clean-up drive, anything that brings neighbours together. Join the waitlist and we'll notify you when hosting opens."
-    },
     "learnAndGrow": {
       "title": "Learn and Grow",
       "body": "Civic learning that grows out of Sneh Milans — curated tutorials, skill-shares, and mentor-led modules from neighbours who've already done the work. We'll notify you when it opens.",
@@ -121,26 +105,6 @@
       "errorTitle": "We couldn't load the yatra roadmap",
       "errorBody": "Something went wrong rendering the taxonomy. Try again, and if it keeps failing, drop us a line.",
       "errorRetry": "Try again"
-    },
-    "amplifyQueue": {
-      "title": "Amplify queue",
-      "body": "A working surface for public figures, media outlets, and verified journalists to amplify high-priority problems and missions in their reach. Authority Badges land in P3.0."
-    },
-    "impact": {
-      "title": "Impact dashboard",
-      "body": "Live progress, funds pledged, milestones hit, and outcomes published — across every Action Circle in your scope. Lands with Mission Circles in P3.0."
-    },
-    "myContributions": {
-      "title": "Your contributions",
-      "body": "Everything you've authored, joined, verified, endorsed, or funded — in one timeline. Surfaces with the persona-shaped home feed, scheduled in P3.0."
-    },
-    "schemes": {
-      "title": "Government & schemes catalog",
-      "body": "Searchable directory of central, state, and local government schemes — with eligibility, application links, and locality overlays. Editorial-curated. Lands in P4.0."
-    },
-    "validateQueue": {
-      "title": "Validate queue",
-      "body": "The expert work surface — problems and Solution Blueprints awaiting domain validation. Visible only to users carrying a verified domain badge. Authority Badges land in P3.0."
     }
   },
   "nav": {

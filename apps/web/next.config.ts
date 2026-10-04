@@ -94,7 +94,7 @@ const nextConfig: NextConfig = {
     ];
   },
   async redirects() {
-    // All 308. Old dynamic-feature routes land on their concept page (lib/features.ts).
+    // All 308. Old dynamic-feature routes and /coming-soon/* land on their feature page (lib/features.ts).
     return [...legacyRedirects, ...featureRedirects()];
   },
 };

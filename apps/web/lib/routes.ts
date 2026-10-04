@@ -1,4 +1,4 @@
-import { CONCEPT_FEATURES, conceptPath } from './features';
+import { FEATURES } from './features';
 import { SNEH_MILAN_FORMATS } from './sneh-milan';
 
 /**
@@ -210,31 +210,16 @@ const PART_2_PAGES: LivePage[] = [
   { path: '/intro', title: 'Introduction', description: 'A guided introduction.', indexed: false },
 ];
 
-/** Concept pages for features not yet running (lib/features.ts). */
-const CONCEPT_PAGES: LivePage[] = [
-  {
-    path: '/coming-soon/learn-and-grow',
-    title: 'Learn and Grow',
-    description:
-      'A preview of the 10 lifelong-learning tracks SevaPremi will host: health, sustainability, nature, sustainable living, farming, education, community, livelihoods, technology for good, and arts.',
-    indexed: true,
-    priority: 0.4,
-  },
-  ...CONCEPT_FEATURES.map((f) => ({
-    path: conceptPath(f.key),
-    title: `${f.title} (coming soon)`,
-    description: f.summary,
-    indexed: true,
-    priority: 0.3,
-  })),
-];
+/** Static explainer pages for the platform's dynamic features (lib/features.ts). */
+const FEATURE_PAGES: LivePage[] = FEATURES.map((f) => ({
+  path: f.path,
+  title: f.title,
+  description: f.summary,
+  indexed: f.indexed,
+  priority: 0.6,
+}));
 
-export const LIVE_PAGES: LivePage[] = [...CORE_PAGES, ...PART_2_PAGES, ...CONCEPT_PAGES];
-
-/**
- * Route segments that pass the middleware without being a LivePage.
- */
-const EXTRA_ALLOWED_SEGMENTS = ['coming-soon'];
+export const LIVE_PAGES: LivePage[] = [...CORE_PAGES, ...PART_2_PAGES, ...FEATURE_PAGES];
 
 /** Root-level metadata routes Next serves without a file extension. */
 const METADATA_ROUTES = new Set(['/icon', '/apple-icon', '/opengraph-image', '/twitter-image']);
@@ -244,10 +229,7 @@ export function isRootMetadataPath(pathname: string): boolean {
   return METADATA_ROUTES.has(pathname);
 }
 
-const ALLOWED_SEGMENTS = new Set([
-  ...LIVE_PAGES.map((p) => p.path.split('/')[1]).filter(Boolean),
-  ...EXTRA_ALLOWED_SEGMENTS,
-]);
+const ALLOWED_SEGMENTS = new Set(LIVE_PAGES.map((p) => p.path.split('/')[1]).filter(Boolean));
 
 /** `bare` is a pathname with any locale prefix already stripped. */
 export function isAllowedPath(bare: string): boolean {
