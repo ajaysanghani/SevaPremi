@@ -73,12 +73,12 @@ const leader = {
     body: 'You clone a verified one and execute. Solution Blueprints are AI-screened and expert-verified before you ever build an Action Circle on top of them.',
   },
   units: [
-    { label: 'Missions', href: '/coming-soon/missions' },
+    { label: 'Missions', href: '/missions' },
     { label: 'Samaj Vikas', href: '/samaj-vikas' },
-    { label: 'Solution Blueprints', href: '/coming-soon/solution-blueprints' },
+    { label: 'Solution Blueprints', href: '/solution-blueprints' },
   ],
   whatsappMessage: 'Hi SevaPremi — I want to lead a local mission. Help me start an Action Circle.',
-  primaryCta: { label: 'Start an Action Circle', href: '/coming-soon/action-circles' },
+  primaryCta: { label: 'Start an Action Circle', href: '/action-circles' },
   related: ['volunteer', 'expert', 'ngo', 'saathi'],
 } satisfies StakeholderPage;
 

@@ -73,13 +73,13 @@ const media = {
     body: 'Every story sits on a verifiable trail — problem, action, evidence, impact. Your reporting rests on the record, not a press release.',
   },
   units: [
-    { label: 'Stories', href: '/coming-soon/stories' },
-    { label: 'Missions', href: '/coming-soon/missions' },
+    { label: 'Stories', href: '/stories' },
+    { label: 'Missions', href: '/missions' },
     { label: 'Media', href: '/media' },
   ],
   whatsappMessage:
     "Hi SevaPremi — I'm with the media and want access to local civic stories and data.",
-  primaryCta: { label: 'Explore stories', href: '/coming-soon/stories' },
+  primaryCta: { label: 'Explore stories', href: '/stories' },
   related: ['government', 'ngo', 'leader', 'investor'],
 } satisfies StakeholderPage;
 

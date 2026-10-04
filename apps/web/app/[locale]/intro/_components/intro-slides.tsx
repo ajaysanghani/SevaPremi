@@ -347,14 +347,14 @@ function CoverSlide() {
       </div>
       <div className="mt-7 flex flex-col items-center gap-3 sm:flex-row">
         <Link
-          href="/coming-soon/join"
+          href="/join"
           className={buttonVariants({ variant: 'solid', tone: 'primary', size: 'lg' })}
         >
           {C.cover.joinCta}
           <ArrowRight className="h-4 w-4" aria-hidden="true" />
         </Link>
         <Link
-          href="/coming-soon/problems"
+          href="/problems"
           className={buttonVariants({ variant: 'outline', tone: 'primary', size: 'lg' })}
         >
           {C.cover.browseCta}
@@ -483,18 +483,18 @@ function GateSlide() {
       <Lede tone="dark">{C.gate.lede}</Lede>
       <div className="mt-7 flex flex-col gap-3 sm:flex-row">
         <Link
-          href="/coming-soon/join"
+          href="/join"
           className={buttonVariants({ variant: 'solid', tone: 'saffron', size: 'lg' })}
         >
           {C.gate.joinCta}
           <ArrowRight className="h-4 w-4" aria-hidden="true" />
         </Link>
-        <Link href="/coming-soon/login" className={DARK_OUTLINE_BTN}>
+        <Link href="/login" className={DARK_OUTLINE_BTN}>
           {C.gate.loginCta}
         </Link>
       </div>
       <Link
-        href="/coming-soon/problems"
+        href="/problems"
         className={cn(
           buttonVariants({ variant: 'link', tone: 'saffron' }),
           'text-saffron-200 mt-5',
@@ -529,7 +529,7 @@ function RolesSlide() {
         ))}
       </div>
       <Link
-        href="/coming-soon/join"
+        href="/join"
         className={cn(buttonVariants({ variant: 'solid', tone: 'primary', size: 'lg' }), 'mt-7')}
       >
         {C.roles.cta}
@@ -568,14 +568,14 @@ function RegisterSlide() {
       <Lede tone="sand">{C.register.lede}</Lede>
       <div className="mt-7 flex flex-col gap-3 sm:flex-row">
         <Link
-          href="/coming-soon/join"
+          href="/join"
           className={buttonVariants({ variant: 'solid', tone: 'primary', size: 'lg' })}
         >
           {C.register.joinCta}
           <ArrowRight className="h-4 w-4" aria-hidden="true" />
         </Link>
         <Link
-          href="/coming-soon/login"
+          href="/login"
           className={buttonVariants({ variant: 'outline', tone: 'primary', size: 'lg' })}
         >
           {C.register.loginCta}
@@ -639,7 +639,7 @@ function ShareSlide() {
           <div className="mt-1 text-sm text-white/60">{C.share.taglineSub}</div>
         </div>
         <Link
-          href="/coming-soon/join"
+          href="/join"
           className={buttonVariants({ variant: 'solid', tone: 'primary', size: 'lg' })}
         >
           {C.share.joinCta}

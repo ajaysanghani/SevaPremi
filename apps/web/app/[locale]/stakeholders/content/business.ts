@@ -74,12 +74,12 @@ const business = {
   },
   units: [
     { label: 'CoCreation Hub', href: '/cocreation-hub' },
-    { label: 'Sahayog Bazaar', href: '/coming-soon/sahayog-bazaar' },
-    { label: 'Membership', href: '/coming-soon/membership' },
+    { label: 'Sahayog Bazaar', href: '/sahayog-bazaar' },
+    { label: 'Membership', href: '/membership' },
   ],
   whatsappMessage:
     'Hi SevaPremi — I run a local / sustainable business and want to sell on Sahayog Bazaar or operate a Kendra.',
-  primaryCta: { label: 'List on Sahayog Bazaar', href: '/coming-soon/sahayog-bazaar' },
+  primaryCta: { label: 'List on Sahayog Bazaar', href: '/sahayog-bazaar' },
   related: ['ngo', 'saathi', 'volunteer', 'diaspora'],
 } satisfies StakeholderPage;
 

@@ -73,12 +73,12 @@ const mentor = {
     body: 'Scope, cadence and hours are explicit from the start — so mentorship stays light for you and clear for your mentee.',
   },
   units: [
-    { label: 'SevaSaathi', href: '/coming-soon/saathi' },
+    { label: 'SevaSaathi', href: '/be-a-sevapremi-saathi' },
     { label: 'Samaj Vikas', href: '/samaj-vikas' },
-    { label: 'Experts', href: '/coming-soon/experts' },
+    { label: 'Experts', href: '/experts' },
   ],
   whatsappMessage: "Hi SevaPremi — I'd like to mentor changemakers through SevaMentor.",
-  primaryCta: { label: 'See the Saathi & Mentor path', href: '/coming-soon/saathi' },
+  primaryCta: { label: 'See the Saathi & Mentor path', href: '/be-a-sevapremi-saathi' },
   related: ['expert', 'leader', 'saathi', 'college'],
 } satisfies StakeholderPage;
 

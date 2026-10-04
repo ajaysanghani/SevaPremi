@@ -156,7 +156,7 @@ export default async function SaathiFellowshipPage({
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </a>
             <Link
-              href="/coming-soon/saathi"
+              href="/be-a-sevapremi-saathi#express-interest"
               data-cta="hero-apply"
               className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-md border border-indigo-300 bg-white px-6 py-3 text-sm font-semibold text-indigo-900 hover:bg-indigo-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-indigo-400"
             >
@@ -171,7 +171,7 @@ export default async function SaathiFellowshipPage({
               {c.hero.secondaryCta}
             </a>
             <Link
-              href="/coming-soon/help"
+              href="/help"
               className="inline-flex min-h-[44px] items-center justify-center px-2 py-3 text-sm font-medium text-indigo-900 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-indigo-400"
             >
               {c.hero.tertiaryCta}

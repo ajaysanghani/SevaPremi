@@ -75,12 +75,12 @@ const college = {
   units: [
     { label: 'CoCreation Hub', href: '/cocreation-hub' },
     { label: 'Samaj Vikas', href: '/samaj-vikas' },
-    { label: 'Missions', href: '/coming-soon/missions' },
+    { label: 'Missions', href: '/missions' },
     { label: 'Sneh Milan', href: '/sneh-milan' },
   ],
   whatsappMessage:
     'Hi SevaPremi — I am from a school / college and want to run student-led Circles and Samaj Vikas courses.',
-  primaryCta: { label: 'Start a student Action Circle', href: '/coming-soon/action-circles' },
+  primaryCta: { label: 'Start a student Action Circle', href: '/action-circles' },
   related: ['student', 'leader', 'mentor', 'expert'],
 } satisfies StakeholderPage;
 

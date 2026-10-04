@@ -63,7 +63,6 @@ import { TrackedCta } from './_components/TrackedCta';
 // Personas this route serves — drives Smart Visibility / persona-aware UX (rule 11).
 export const personas: PersonaKey[] = ['leader', 'connector', 'expert'];
 
-
 const ICONS: Record<string, LucideIcon> = {
   Award,
   BookOpen,
@@ -274,10 +273,10 @@ export default async function CoCreationHubPage({
           </p>
           <div className="mt-3 flex flex-wrap gap-2.5">
             {[
-              { label: 'Problem Library', href: '/coming-soon/problems' },
-              { label: 'Solution Blueprints', href: '/coming-soon/solution-blueprints' },
-              { label: 'Action Circles', href: '/coming-soon/action-circles' },
-              { label: 'Community Stories', href: '/coming-soon/stories' },
+              { label: 'Problem Library', href: '/problems' },
+              { label: 'Solution Blueprints', href: '/solution-blueprints' },
+              { label: 'Action Circles', href: '/action-circles' },
+              { label: 'Community Stories', href: '/stories' },
             ].map((l) => (
               <Link
                 key={l.href}

@@ -4,7 +4,7 @@ import { CONTACT_EMAIL, WHATSAPP_COMMUNITY_URL } from '@/lib/constants';
  * Icon keys map to a lucide-react icon in the component file. Keeping the
  * key here (rather than the icon itself) keeps this module serialisable.
  */
-export type IconKey = 'home' | 'sparkles' | 'smartphone' | 'info';
+export type IconKey = 'home' | 'sparkles' | 'smartphone' | 'compass' | 'info';
 
 export type NavEntry = {
   id: string;
@@ -22,8 +22,12 @@ export const NAV_TOP_BAR: NavEntry[] = [
     href: '/kids-zero-mobile-phone',
     iconKey: 'smartphone',
   },
+  { id: 'explore', label: 'Explore', href: '/explore', iconKey: 'compass' },
   { id: 'about', label: 'About', href: '/about', iconKey: 'info' },
 ];
+
+/** The header's call to action, beside the nav. */
+export const NAV_JOIN = { label: 'Join', href: '/join' } as const;
 
 /** Mobile bottom-bar tabs — every tab is a plain link. */
 export const BOTTOM_TABS: NavEntry[] = [
@@ -55,9 +59,43 @@ export const FOOTER_GROUPS: FooterColumn[] = [
     ],
   },
   {
+    id: 'solve',
+    title: 'Solve',
+    links: [
+      { kind: 'internal', label: 'Problem Directory', href: '/problems' },
+      { kind: 'internal', label: 'Problem Categories', href: '/problem-categories' },
+      { kind: 'internal', label: 'Tags', href: '/tags' },
+      { kind: 'internal', label: 'Share an Idea', href: '/ideas' },
+      { kind: 'internal', label: 'Solution Marketplace', href: '/solution-marketplace' },
+      { kind: 'internal', label: 'Solution Blueprints', href: '/solution-blueprints' },
+      { kind: 'internal', label: 'Solution Experts', href: '/solution-experts' },
+      { kind: 'internal', label: 'Solution Innovators', href: '/solution-innovators' },
+      { kind: 'internal', label: 'Subject Experts', href: '/experts' },
+    ],
+  },
+  {
+    id: 'community',
+    title: 'Community',
+    links: [
+      { kind: 'internal', label: 'Members', href: '/members' },
+      { kind: 'internal', label: 'Organizations', href: '/organizations' },
+      { kind: 'internal', label: 'Solvers', href: '/solvers' },
+      { kind: 'internal', label: 'Localities', href: '/localities' },
+      { kind: 'internal', label: 'Action Circles', href: '/action-circles' },
+      { kind: 'internal', label: 'Local Circles', href: '/local-circles' },
+      { kind: 'internal', label: 'Missions', href: '/missions' },
+      { kind: 'internal', label: 'Impact Stories', href: '/stories' },
+      { kind: 'internal', label: 'Impact', href: '/impact' },
+      { kind: 'internal', label: 'Sahayog Bazaar', href: '/sahayog-bazaar' },
+      { kind: 'internal', label: 'Crisis Helplines', href: '/crisis' },
+    ],
+  },
+  {
     id: 'get-involved',
     title: 'Get involved',
     links: [
+      { kind: 'internal', label: 'Join SevaPremi', href: '/join' },
+      { kind: 'internal', label: 'Membership', href: '/membership' },
       { kind: 'internal', label: 'Be a SevaPremi', href: '/be-a-sevapremi' },
       { kind: 'internal', label: 'Saathi Fellowship', href: '/be-a-sevapremi-saathi' },
       { kind: 'internal', label: 'Become a SevaMentor', href: '/be-a-seva-mentor' },
@@ -82,6 +120,7 @@ export const FOOTER_GROUPS: FooterColumn[] = [
     title: 'About',
     links: [
       { kind: 'internal', label: 'About SevaPremi', href: '/about' },
+      { kind: 'internal', label: 'Help Centre', href: '/help' },
       { kind: 'external', label: 'WhatsApp community', href: WHATSAPP_COMMUNITY_URL },
       { kind: 'mailto', address: CONTACT_EMAIL },
     ],

@@ -113,10 +113,10 @@ export type MandalaPetal = {
 
 // Inner ring — the core loop, clockwise from 12 o'clock, people first.
 export const INNER_PETALS: MandalaPetal[] = [
-  { key: 'members', href: '/coming-soon/members', t1: 'SevaPremi', t2: 'Members', role: 'The people powering every solution.', r1: 'The people powering', r2: 'every solution.', family: 'saffron', layer: 'inner', rot: 0, Icon: PeopleIcon }, // prettier-ignore
-  { key: 'problems', href: '/coming-soon/problems', t1: 'Problem', t2: 'Directory', role: 'Report & verify local problems.', r1: 'Report & verify', r2: 'local problems.', family: 'gold', layer: 'inner', rot: 45, Icon: MegaphoneIcon }, // prettier-ignore
-  { key: 'blueprints', href: '/coming-soon/solution-marketplace', t1: 'Solution', t2: 'Blueprints', role: 'Proven, replicable solutions.', r1: 'Proven, replicable', r2: 'solutions.', family: 'teal', layer: 'inner', rot: 90, Icon: BulbIcon }, // prettier-ignore
-  { key: 'circles', href: '/coming-soon/action-circles', t1: 'Action', t2: 'Circles', role: 'Teams that act on the ground.', r1: 'Teams that act', r2: 'on the ground.', family: 'terracotta', layer: 'inner', rot: 135, Icon: TargetIcon }, // prettier-ignore
+  { key: 'members', href: '/members', t1: 'SevaPremi', t2: 'Members', role: 'The people powering every solution.', r1: 'The people powering', r2: 'every solution.', family: 'saffron', layer: 'inner', rot: 0, Icon: PeopleIcon }, // prettier-ignore
+  { key: 'problems', href: '/problems', t1: 'Problem', t2: 'Directory', role: 'Report & verify local problems.', r1: 'Report & verify', r2: 'local problems.', family: 'gold', layer: 'inner', rot: 45, Icon: MegaphoneIcon }, // prettier-ignore
+  { key: 'blueprints', href: '/solution-blueprints', t1: 'Solution', t2: 'Blueprints', role: 'Proven, replicable solutions.', r1: 'Proven, replicable', r2: 'solutions.', family: 'teal', layer: 'inner', rot: 90, Icon: BulbIcon }, // prettier-ignore
+  { key: 'circles', href: '/action-circles', t1: 'Action', t2: 'Circles', role: 'Teams that act on the ground.', r1: 'Teams that act', r2: 'on the ground.', family: 'terracotta', layer: 'inner', rot: 135, Icon: TargetIcon }, // prettier-ignore
   { key: 'hubs', href: '/cocreation-hub', t1: 'CoCreation', t2: 'Hubs', role: 'Campus & community chapters.', r1: 'Campus & community', r2: 'chapters.', family: 'sky', layer: 'inner', rot: 180, Icon: RocketIcon }, // prettier-ignore
   { key: 'fellowship', href: '/be-a-sevapremi-saathi', t1: 'SevaSaathi', t2: 'Fellowship', role: 'Grow as a changemaker.', r1: 'Grow as a', r2: 'changemaker.', family: 'indigo', layer: 'inner', rot: 225, Icon: GraduationIcon }, // prettier-ignore
   { key: 'snehmilan', href: '/sneh-milan', t1: 'Sneh Milan', role: 'Gatherings that build bonds.', r1: 'Gatherings that', r2: 'build bonds.', family: 'rose', layer: 'inner', rot: 270, Icon: HeartIcon }, // prettier-ignore
@@ -125,14 +125,14 @@ export const INNER_PETALS: MandalaPetal[] = [
 
 // Outer ring — nestled in the gaps, each petal in its family's hue.
 export const OUTER_PETALS: MandalaPetal[] = [
-  { key: 'crisis', href: '/coming-soon/crisis', t1: 'Crisis', t2: 'Response', role: 'SOS help, now.', orole: 'SOS help, now.', family: 'gold', layer: 'outer', rot: 22.5, Icon: ShieldIcon }, // prettier-ignore
-  { key: 'solvers', href: '/coming-soon/solvers', t1: 'Solvers', role: 'Experts & innovators.', orole: 'Experts & innovators.', family: 'teal', layer: 'outer', rot: 67.5, Icon: SparklesIcon }, // prettier-ignore
+  { key: 'crisis', href: '/crisis', t1: 'Crisis', t2: 'Response', role: 'SOS help, now.', orole: 'SOS help, now.', family: 'gold', layer: 'outer', rot: 22.5, Icon: ShieldIcon }, // prettier-ignore
+  { key: 'solvers', href: '/solvers', t1: 'Solvers', role: 'Experts & innovators.', orole: 'Experts & innovators.', family: 'teal', layer: 'outer', rot: 67.5, Icon: SparklesIcon }, // prettier-ignore
   { key: 'funding', href: '/funding', t1: 'Pledge', t2: 'Funding', role: 'Back proven solutions.', orole: 'Back proven solutions.', family: 'terracotta', layer: 'outer', rot: 112.5, Icon: HandCoinsIcon }, // prettier-ignore
-  { key: 'missions', href: '/coming-soon/missions', t1: 'Missions', role: 'Campaigns at scale.', orole: 'Campaigns at scale.', family: 'terracotta', layer: 'outer', rot: 157.5, Icon: FlameIcon }, // prettier-ignore
+  { key: 'missions', href: '/missions', t1: 'Missions', role: 'Campaigns at scale.', orole: 'Campaigns at scale.', family: 'terracotta', layer: 'outer', rot: 157.5, Icon: FlameIcon }, // prettier-ignore
   { key: 'mentor', href: '/be-a-seva-mentor', t1: 'SevaMentor', role: 'Guides for growth.', orole: 'Guides for growth.', family: 'indigo', layer: 'outer', rot: 202.5, Icon: CompassIcon }, // prettier-ignore
   { key: 'yatra', href: '/seva-yatra', t1: 'Seva Yatra', role: 'Journeys with purpose.', orole: 'Journeys with purpose.', family: 'rose', layer: 'outer', rot: 247.5, Icon: RouteIcon }, // prettier-ignore
-  { key: 'bazaar', href: '/coming-soon/sahayog-bazaar', t1: 'Sahayog', t2: 'Bazaar', role: 'Community commerce.', orole: 'Community commerce.', family: 'green', layer: 'outer', rot: 292.5, Icon: BagIcon }, // prettier-ignore
-  { key: 'stories', href: '/coming-soon/stories', t1: 'Impact', t2: 'Stories', role: 'What worked & why.', orole: 'What worked & why.', family: 'stone', layer: 'outer', rot: 337.5, Icon: BookIcon }, // prettier-ignore
+  { key: 'bazaar', href: '/sahayog-bazaar', t1: 'Sahayog', t2: 'Bazaar', role: 'Community commerce.', orole: 'Community commerce.', family: 'green', layer: 'outer', rot: 292.5, Icon: BagIcon }, // prettier-ignore
+  { key: 'stories', href: '/stories', t1: 'Impact', t2: 'Stories', role: 'What worked & why.', orole: 'What worked & why.', family: 'stone', layer: 'outer', rot: 337.5, Icon: BookIcon }, // prettier-ignore
 ];
 
 // Wheel order (by angle) — used by the mobile tile grid so families group.

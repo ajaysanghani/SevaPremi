@@ -75,8 +75,8 @@ const rwa = {
   units: [
     { label: 'CoCreation Hub', href: '/cocreation-hub' },
     { label: 'Sneh Milan', href: '/sneh-milan' },
-    { label: 'Local Circles', href: '/coming-soon/local-circles' },
-    { label: 'Missions', href: '/coming-soon/missions' },
+    { label: 'Local Circles', href: '/local-circles' },
+    { label: 'Missions', href: '/missions' },
   ],
   whatsappMessage:
     "Hi SevaPremi — I'm from an RWA / community group and want to mobilise our residents.",

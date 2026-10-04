@@ -211,7 +211,7 @@ export function LocalityExplainer() {
 
       <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-1">
         <Link
-          href={'/coming-soon/localities' as never}
+          href={'/localities' as never}
           className="text-accent-indigo inline-flex min-h-[44px] items-center text-sm font-medium underline decoration-1 underline-offset-4 hover:text-[rgb(var(--brand-700))] sm:min-h-0"
         >
           Browse localities →

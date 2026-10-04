@@ -74,12 +74,12 @@ const government = {
   },
   units: [
     { label: 'CoCreation Hub', href: '/cocreation-hub' },
-    { label: 'Missions', href: '/coming-soon/missions' },
-    { label: 'Organizations', href: '/coming-soon/organizations' },
+    { label: 'Missions', href: '/missions' },
+    { label: 'Organizations', href: '/organizations' },
   ],
   whatsappMessage:
     'Hi SevaPremi — I represent a government / local body and want to publish priorities and adopt missions.',
-  primaryCta: { label: 'See missions in your area', href: '/coming-soon/missions' },
+  primaryCta: { label: 'See missions in your area', href: '/missions' },
   related: ['ngo', 'csr', 'leader', 'rwa'],
 } satisfies StakeholderPage;
 

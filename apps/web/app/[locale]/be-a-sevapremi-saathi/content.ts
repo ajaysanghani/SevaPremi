@@ -35,9 +35,9 @@ export const fellowship = {
   programName: 'SevaPremi Saathi Fellowship',
   fellowTitle: 'SevaPremi Saathi Fellow',
   contactEmail: 'saathi-fellowship@sevapremi.org',
-  applyHref: '/coming-soon/saathi',
+  applyHref: '/be-a-sevapremi-saathi#express-interest',
   mentorHref: '/be-a-seva-mentor',
-  helpHref: '/coming-soon/help',
+  helpHref: '/help',
 
   meta: {
     title: 'SevaPremi Saathi Fellowship — Experiential Learning for Changemakers',

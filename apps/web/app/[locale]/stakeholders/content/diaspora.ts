@@ -73,12 +73,12 @@ const diaspora = {
     body: 'Your support reaches your hometown directly and stays anchored to it — you can follow exactly where it went and what it changed.',
   },
   units: [
-    { label: 'Missions', href: '/coming-soon/missions' },
+    { label: 'Missions', href: '/missions' },
     { label: 'SevaYatra', href: '/seva-yatra' },
-    { label: 'Membership', href: '/coming-soon/membership' },
+    { label: 'Membership', href: '/membership' },
   ],
   whatsappMessage: "Hi SevaPremi — I'm an NRI and want to support missions in my home locality.",
-  primaryCta: { label: 'Fund a home-locality mission', href: '/coming-soon/missions' },
+  primaryCta: { label: 'Fund a home-locality mission', href: '/missions' },
   related: ['donor', 'csr', 'mentor', 'investor'],
 } satisfies StakeholderPage;
 

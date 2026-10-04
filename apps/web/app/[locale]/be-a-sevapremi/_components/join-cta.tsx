@@ -32,7 +32,7 @@ export function JoinCta({
 
   return (
     <Link
-      href="/coming-soon/join"
+      href="/join"
       data-testid={`join-cta-${position}`}
       onClick={() => {
         track({

@@ -32,20 +32,17 @@ export default async function ExplorePage({ params }: { params: Promise<{ locale
   setRequestLocale(locale);
 
   // Machine-readable twin of the guide, derived from the same group data the
-  // page renders — the two can never desync (hard rule 4). Modules that are
-  // still coming soon are left out; they are not indexable pages.
+  // page renders — the two can never desync (hard rule 4).
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
     name: 'SevaPremi modules',
-    itemListElement: EXPLORE_GROUPS.flatMap((g) => g.modules)
-      .filter((m) => !m.href.startsWith('/coming-soon/'))
-      .map((m, i) => ({
-        '@type': 'ListItem',
-        position: i + 1,
-        name: m.name,
-        url: canonicalUrl(locale, m.href),
-      })),
+    itemListElement: EXPLORE_GROUPS.flatMap((g) => g.modules).map((m, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      name: m.name,
+      url: canonicalUrl(locale, m.href),
+    })),
   };
 
   return (

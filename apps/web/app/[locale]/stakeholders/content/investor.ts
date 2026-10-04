@@ -73,12 +73,12 @@ const investor = {
     body: 'Outcomes live on a public ledger. You diligence the evidence directly instead of relying on a pitch — because the record is the pitch.',
   },
   units: [
-    { label: 'Missions', href: '/coming-soon/missions' },
+    { label: 'Missions', href: '/missions' },
     { label: 'Funding', href: '/funding' },
   ],
   whatsappMessage:
     "Hi SevaPremi — I'm an impact investor looking for investable, verified local missions.",
-  primaryCta: { label: 'Filter investable missions', href: '/coming-soon/missions' },
+  primaryCta: { label: 'Filter investable missions', href: '/missions' },
   related: ['donor', 'csr', 'ngo', 'business'],
 } satisfies StakeholderPage;
 

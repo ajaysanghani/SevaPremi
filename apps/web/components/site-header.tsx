@@ -4,8 +4,9 @@ import Image from 'next/image';
 import { MessageCircle } from 'lucide-react';
 import { useEffect } from 'react';
 import { Link } from '@/i18n/routing';
-import { cn } from '@sevapremi/ui';
+import { buttonVariants, cn } from '@sevapremi/ui';
 import { WHATSAPP_CONTACT_URL } from '@/lib/constants';
+import { NAV_JOIN } from '@/lib/nav/registry';
 import { TopNavBar } from './top-nav-bar';
 import { useScrollDirection } from '@/lib/hooks/use-scroll-direction';
 
@@ -47,11 +48,21 @@ export function SiteHeader() {
           href={WHATSAPP_CONTACT_URL}
           target="_blank"
           rel="noopener noreferrer"
-          className="bg-brand-700 hover:bg-brand-800 inline-flex min-h-[44px] shrink-0 items-center gap-1.5 rounded-full px-4 text-sm font-semibold text-white"
+          aria-label="WhatsApp us"
+          title="WhatsApp us"
+          className="text-brand-800 ring-brand-600/40 hover:bg-brand-50 inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full ring-1"
         >
-          <MessageCircle size={16} aria-hidden="true" />
-          WhatsApp us
+          <MessageCircle size={18} aria-hidden="true" />
         </a>
+        <Link
+          href={NAV_JOIN.href}
+          className={cn(
+            buttonVariants({ variant: 'solid', tone: 'primary', size: 'sm' }),
+            'shrink-0',
+          )}
+        >
+          {NAV_JOIN.label}
+        </Link>
       </div>
 
       {/* Row 2 — nav strip on mobile only. Slides away on scroll-down. */}

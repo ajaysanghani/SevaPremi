@@ -271,7 +271,7 @@ export const hubLanding: HubLandingContent = {
         title: 'Choose local challenges',
         body: 'Pick 1–3 problems that matter within walking distance of your organization.',
         icon: 'MapPin',
-        href: '/coming-soon/problems',
+        href: '/problems',
       },
       {
         title: 'Form Working Circles',
@@ -282,13 +282,13 @@ export const hubLanding: HubLandingContent = {
         title: 'Design solutions',
         body: 'Research root causes and shape Solution Blueprints, with AI screening and expert review.',
         icon: 'PenTool',
-        href: '/coming-soon/solution-blueprints',
+        href: '/solution-blueprints',
       },
       {
         title: 'Implement projects',
         body: 'Run pilots and projects as Action Circles with named owners and subprojects.',
         icon: 'Hammer',
-        href: '/coming-soon/action-circles',
+        href: '/action-circles',
       },
       {
         title: 'Measure impact',
@@ -299,7 +299,7 @@ export const hubLanding: HubLandingContent = {
         title: 'Share learnings',
         body: 'Publish success and failure stories so every Hub in India learns from your cycle.',
         icon: 'BookOpen',
-        href: '/coming-soon/stories',
+        href: '/stories',
       },
       {
         title: 'Repeat',
@@ -328,7 +328,7 @@ export const hubLanding: HubLandingContent = {
           'Solution design',
           'Playbooks',
         ],
-        link: { label: 'See Solution Blueprints', href: '/coming-soon/solution-blueprints' },
+        link: { label: 'See Solution Blueprints', href: '/solution-blueprints' },
       },
       {
         name: 'Action Circle',
@@ -341,7 +341,7 @@ export const hubLanding: HubLandingContent = {
           'Awareness campaigns',
           'Volunteering',
         ],
-        link: { label: 'Browse Action Circles', href: '/coming-soon/action-circles' },
+        link: { label: 'Browse Action Circles', href: '/action-circles' },
       },
       {
         name: 'Platform & AI Circle',
@@ -367,7 +367,7 @@ export const hubLanding: HubLandingContent = {
         icon: 'Clapperboard',
         purpose: 'Document the work and inspire the next hundred members.',
         activities: ['Graphic design', 'Video', 'Photography', 'Social media', 'Content'],
-        link: { label: 'Read community stories', href: '/coming-soon/stories' },
+        link: { label: 'Read community stories', href: '/stories' },
       },
       {
         name: 'Knowledge Circle',
@@ -380,7 +380,7 @@ export const hubLanding: HubLandingContent = {
           'Documentation',
           'Website content',
         ],
-        link: { label: 'Explore the problem library', href: '/coming-soon/problems' },
+        link: { label: 'Explore the problem library', href: '/problems' },
       },
       {
         name: 'Community Outreach Circle',
@@ -399,7 +399,7 @@ export const hubLanding: HubLandingContent = {
         icon: 'Network',
         purpose: 'Build the collaborations that make solutions stick.',
         activities: ['NGOs', 'Government', 'Experts', 'Corporate partners', 'Influencers'],
-        link: { label: 'See the solver network', href: '/coming-soon/solvers' },
+        link: { label: 'See the solver network', href: '/solvers' },
       },
       {
         name: 'Impact & Insights Circle',
@@ -418,7 +418,7 @@ export const hubLanding: HubLandingContent = {
         icon: 'ShoppingBag',
         purpose: 'Support eco-friendly local livelihoods through the Sahayog Bazaar marketplace.',
         activities: ['Vendor onboarding', 'SHGs', 'Artisans', 'FPOs', 'Catalog management'],
-        link: { label: 'Visit Sahayog Bazaar', href: '/coming-soon/sahayog-bazaar' },
+        link: { label: 'Visit Sahayog Bazaar', href: '/sahayog-bazaar' },
       },
     ],
   },
@@ -452,9 +452,9 @@ export const hubLanding: HubLandingContent = {
     roles: [
       { label: 'Faculty Coordinators' },
       { label: 'Corporate Champions' },
-      { label: 'Community Leaders', href: '/coming-soon/members' },
+      { label: 'Community Leaders', href: '/members' },
       { label: 'SevaMentors', href: '/be-a-seva-mentor' },
-      { label: 'Subject Experts', href: '/coming-soon/solution-experts' },
+      { label: 'Subject Experts', href: '/solution-experts' },
       { label: 'Volunteers' },
     ],
   },
@@ -561,7 +561,7 @@ export const hubLanding: HubLandingContent = {
       { label: 'Community Hubs', icon: 'Home' },
       { label: 'NGO Hubs', icon: 'HeartHandshake' },
       { label: 'Government Hubs', icon: 'Landmark' },
-      { label: 'SevaLeader Network', icon: 'Award', href: '/coming-soon/solvers' },
+      { label: 'SevaLeader Network', icon: 'Award', href: '/solvers' },
       { label: 'Donor Network', icon: 'HandCoins', href: '/funding' },
     ],
     connectorsTitle: 'All connected through',

@@ -73,13 +73,13 @@ const volunteer = {
     body: 'There is no commitment to begin. Follow a problem, verify a report, or show up once — and graduate to more only when you want to.',
   },
   units: [
-    { label: 'Membership', href: '/coming-soon/membership' },
+    { label: 'Membership', href: '/membership' },
     { label: 'Sneh Milan', href: '/sneh-milan' },
-    { label: 'Missions', href: '/coming-soon/missions' },
+    { label: 'Missions', href: '/missions' },
   ],
   whatsappMessage:
     'Hi SevaPremi — I want to help fix problems in my neighbourhood. How do I get started?',
-  primaryCta: { label: 'Report a problem', href: '/coming-soon/problems' },
+  primaryCta: { label: 'Report a problem', href: '/problems' },
   related: ['leader', 'rwa', 'student', 'expert'],
 } satisfies StakeholderPage;
 

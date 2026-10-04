@@ -76,7 +76,7 @@ const student = {
     { label: 'CoCreation Hub', href: '/cocreation-hub' },
     { label: 'Samaj Vikas', href: '/samaj-vikas' },
     { label: 'Sneh Milan', href: '/sneh-milan' },
-    { label: 'Missions', href: '/coming-soon/missions' },
+    { label: 'Missions', href: '/missions' },
   ],
   whatsappMessage: "Hi SevaPremi — I'm a student and want to volunteer and join a learning track.",
   primaryCta: { label: 'Explore Samaj Vikas', href: '/samaj-vikas' },
