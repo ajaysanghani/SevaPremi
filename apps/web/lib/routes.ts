@@ -26,7 +26,8 @@ const CORE_PAGES: LivePage[] = [
   {
     path: '/smart-human',
     title: 'Smart Human (English)',
-    description: 'Pocket Superpower for adults — a free talk on taking your attention back from the phone.',
+    description:
+      'Pocket Superpower for adults — a free talk on taking your attention back from the phone.',
     indexed: true,
     priority: 0.9,
   },
@@ -54,7 +55,8 @@ const CORE_PAGES: LivePage[] = [
   {
     path: '/kids-zero-mobile-phone',
     title: 'Zero Mobile Phone for Kids',
-    description: 'A campaign for parents, schools and communities to keep young children phone-free.',
+    description:
+      'A campaign for parents, schools and communities to keep young children phone-free.',
     indexed: true,
     priority: 0.9,
   },
@@ -101,7 +103,8 @@ const PART_2_PAGES: LivePage[] = [
   {
     path: '/pledge',
     title: 'The 10-Person Pledge (English)',
-    description: 'Take the pledge and invite nine people to take their attention back from the phone.',
+    description:
+      'Take the pledge and invite nine people to take their attention back from the phone.',
     indexed: true,
     priority: 0.7,
   },
@@ -129,7 +132,8 @@ const PART_2_PAGES: LivePage[] = [
   {
     path: '/stakeholders',
     title: 'Find your role on SevaPremi',
-    description: 'NGOs, donors, companies, volunteers, experts, government, students and more — how each participates.',
+    description:
+      'NGOs, donors, companies, volunteers, experts, government, students and more — how each participates.',
     indexed: true,
     priority: 0.7,
   },
@@ -164,7 +168,8 @@ const PART_2_PAGES: LivePage[] = [
   {
     path: '/cocreation-hub',
     title: 'Start a CoCreation Hub',
-    description: 'Bring students, employees, experts and communities together to solve local problems.',
+    description:
+      'Bring students, employees, experts and communities together to solve local problems.',
     indexed: true,
     priority: 0.6,
   },
@@ -200,7 +205,8 @@ const PART_2_PAGES: LivePage[] = [
   {
     path: '/seva-yatra',
     title: 'Seva Yatra',
-    description: 'A preview of the SevaYatra categories — volunteer travel, rural immersions, fellowships, learning journeys and more.',
+    description:
+      'A preview of the SevaYatra categories — volunteer travel, rural immersions, fellowships, learning journeys and more.',
     indexed: true,
     priority: 0.5,
   },
