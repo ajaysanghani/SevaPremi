@@ -1,14 +1,9 @@
-// Learn and Grow — coming-soon taxonomy.
+// Samaj Vikas learning tracks.
 //
-// 10 editorial categories × ~20 topics each ≈ 200 lifelong-learning tracks
-// that the platform will host as tutorials, skill-shares, and mentor-led
-// modules. Source of truth for the /coming-soon/learn-and-grow surface
-// until the real CMS/DB ships. English only at this stage — translations
-// land when the tracks themselves do.
-//
-// Pattern mirrors `apps/web/lib/tag-content.ts`: editorial copy lives in a
-// typed TS module rather than the i18n catalog so the catalog stays small
-// and translatable while editorial keeps full control of the wording.
+// 10 areas x ~20 topics each: the wider library of topics that Samaj Vikas
+// programmes will be built from, and that people will be able to learn, teach
+// or start a circle around. Rendered on /samaj-vikas#learning-tracks.
+// English only at this stage; translations land when the tracks themselves do.
 
 export type LearnTopic = {
   /** kebab-case stable id; never displayed. */
@@ -18,7 +13,7 @@ export type LearnTopic = {
 };
 
 export type LearnCategory = {
-  /** kebab-case stable id; URL fragment when we deep-link in P3. */
+  /** kebab-case stable id; the section anchor on /samaj-vikas. */
   slug: string;
   /** Headline shown above the topic grid. */
   label_en: string;
@@ -28,7 +23,7 @@ export type LearnCategory = {
   topics: readonly LearnTopic[];
 };
 
-export const LEARN_AND_GROW_CATEGORIES: readonly LearnCategory[] = [
+export const LEARNING_TRACKS: readonly LearnCategory[] = [
   {
     slug: 'health-and-wellbeing',
     label_en: 'Health & Wellbeing',
@@ -319,10 +314,10 @@ export const LEARN_AND_GROW_CATEGORIES: readonly LearnCategory[] = [
  * for sitemap entries when topics get their own pages.
  */
 export function allLearnTopicSlugs(): string[] {
-  return LEARN_AND_GROW_CATEGORIES.flatMap((c) => c.topics.map((t) => `${c.slug}/${t.slug}`));
+  return LEARNING_TRACKS.flatMap((c) => c.topics.map((t) => `${c.slug}/${t.slug}`));
 }
 
 /** Total topic count — surfaced in the page header. */
 export function learnTopicCount(): number {
-  return LEARN_AND_GROW_CATEGORIES.reduce((acc, c) => acc + c.topics.length, 0);
+  return LEARNING_TRACKS.reduce((acc, c) => acc + c.topics.length, 0);
 }

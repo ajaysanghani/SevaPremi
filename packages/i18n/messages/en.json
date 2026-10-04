@@ -49,19 +49,6 @@
     }
   },
   "comingSoon": {
-    "learnAndGrow": {
-      "title": "Learn and Grow",
-      "body": "Civic learning that grows out of Sneh Milans — curated tutorials, skill-shares, and mentor-led modules from neighbours who've already done the work. We'll notify you when it opens.",
-      "seoTitle": "Learn and Grow · SevaPremi",
-      "seoDescription": "A preview of the 10 lifelong-learning tracks SevaPremi will host: health, sustainability, nature, sustainable living, farming, education, community, livelihoods, technology for good, and arts.",
-      "roadmapTeaser": "{count} tracks across {categories} editorial categories — a map of what's coming.",
-      "tracksPlanned": "{count, plural, one {# track planned} other {# tracks planned}}",
-      "waitlistHeading": "Tell us what to build first",
-      "waitlistBody": "Message us the category you care most about — we'll prioritise tracks where the audience is already waiting.",
-      "errorTitle": "We couldn't load the learning roadmap",
-      "errorBody": "Something went wrong rendering the taxonomy. Try again, and if it keeps failing, drop us a line.",
-      "errorRetry": "Try again"
-    },
     "sevashop": {
       "title": "Sahayog Bazaar",
       "body": "A marketplace for eco-friendly goods, ethical sellers, and conscious-consumption swaps — handmade, repairable, low-waste. Join the waitlist to be first in when Sahayog Bazaar opens.",
@@ -82,7 +69,7 @@
       "title": "Samaj Vikas",
       "body": "Life-skills programs from learning partners across India — nutrition, parenting, mental well-being, sustainable living, civic leadership and money. Free to learn, run with vetted partners.",
       "seoTitle": "Samaj Vikas · SevaPremi",
-      "seoDescription": "A preview of Samaj Vikas — life-skills learning programs from partner organisations on healthy food, kids' education, parenting, mental well-being, sustainable living, civic leadership and money.",
+      "seoDescription": "Life-skills programmes on food, parenting, mental well-being, sustainable living, civic leadership and money, plus 200 learning-track topics across 10 areas.",
       "roadmapTeaser": "{count} sample programs across {categories} categories — a glimpse of the shelf.",
       "byPartner": "by {partner}",
       "soonBadge": "Coming soon",

@@ -192,7 +192,8 @@ const PART_2_PAGES: LivePage[] = [
   {
     path: '/samaj-vikas',
     title: 'Samaj Vikas',
-    description: 'A preview of life-skills learning programmes on healthy food, parenting, mental well-being, civic leadership and money.',
+    description:
+      'Life-skills programmes on healthy food, parenting, mental well-being, civic leadership and money, plus learning tracks: 200 topics across 10 areas.',
     indexed: true,
     priority: 0.5,
   },

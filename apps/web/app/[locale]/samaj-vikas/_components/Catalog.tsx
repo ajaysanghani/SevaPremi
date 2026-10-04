@@ -11,6 +11,7 @@ import {
   type LucideIcon,
 } from 'lucide-react';
 import { SWAVIKAS_CATEGORIES } from '@/lib/samaj-vikas/programs';
+import { LEARNING_TRACKS } from '@/lib/samaj-vikas/learning-tracks';
 
 // One Lucide icon per editorial category. Keyed by category slug so
 // reordering / adding categories in the catalog stays declarative — if
@@ -24,6 +25,12 @@ const CATEGORY_ICON: Record<string, LucideIcon> = {
   'sustainable-living-and-environment': Leaf,
   'civic-leadership-and-volunteering': Users,
   'money-and-livelihoods': Wallet,
+};
+
+// Programme categories that overlap a learning track link to its anchor.
+const RELATED_TRACK: Record<string, string> = {
+  'mental-wellbeing': 'health-and-wellbeing',
+  'sustainable-living-and-environment': 'sustainable-living-and-infrastructure',
 };
 
 /**
@@ -47,6 +54,7 @@ export async function SamajVikasCatalog({
     <div className="grid grid-cols-1 gap-6">
       {visible.map((category) => {
         const Icon = CATEGORY_ICON[category.slug] ?? BookOpen;
+        const track = LEARNING_TRACKS.find((c) => c.slug === RELATED_TRACK[category.slug]);
         return (
           <section
             key={category.slug}
@@ -105,6 +113,16 @@ export async function SamajVikasCatalog({
             <p className="mt-4 text-xs text-gray-500">
               {t('programsPlanned', { count: category.programs.length })}
             </p>
+            {track ? (
+              <p className="mt-2 text-sm">
+                <a
+                  href={`#${track.slug}`}
+                  className="font-medium text-emerald-800 underline underline-offset-4"
+                >
+                  See the {track.label_en} learning track
+                </a>
+              </p>
+            ) : null}
           </section>
         );
       })}

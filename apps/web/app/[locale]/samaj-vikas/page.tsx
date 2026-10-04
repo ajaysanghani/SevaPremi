@@ -1,11 +1,14 @@
 import type { Metadata } from 'next';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { JsonLd } from '@/components/json-ld';
-import { alternatesFor, canonicalUrl } from '@/lib/seo/canonical';
+import { canonicalUrl } from '@/lib/seo/canonical';
+import { pageMetadata } from '@/lib/seo/page';
 import { PERSONA_KEYS } from '@sevapremi/validators';
 import { WaitlistLinks } from '@/components/waitlist-links';
 import { SWAVIKAS_CATEGORIES, programCount } from '@/lib/samaj-vikas/programs';
+import { LEARNING_TRACKS } from '@/lib/samaj-vikas/learning-tracks';
 import { SamajVikasCatalog } from './_components/Catalog';
+import { LearningTracks } from './_components/LearningTracks';
 import { FilterRail, type FilterGroup } from '@/components/filter-rail';
 
 // Samaj Vikas — the platform's life-skills learning shelf. Every persona
@@ -24,11 +27,12 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'comingSoon.swaVikas' });
-  return {
-    title: t('seoTitle'),
+  return pageMetadata({
+    locale,
+    path: '/samaj-vikas',
+    title: 'Samaj Vikas: life-skills programmes and learning tracks',
     description: t('seoDescription'),
-    alternates: alternatesFor(locale, '/samaj-vikas'),
-  };
+  });
 }
 
 export default async function SamajVikasPage({
@@ -74,6 +78,18 @@ export default async function SamajVikasPage({
           description: t('seoDescription'),
           url: canonicalUrl(locale, '/samaj-vikas'),
           isPartOf: { '@type': 'WebSite', name: 'SevaPremi' },
+          hasPart: {
+            '@type': 'ItemList',
+            name: 'Samaj Vikas learning tracks',
+            url: `${canonicalUrl(locale, '/samaj-vikas')}#learning-tracks`,
+            numberOfItems: LEARNING_TRACKS.length,
+            itemListElement: LEARNING_TRACKS.map((track, i) => ({
+              '@type': 'ListItem',
+              position: i + 1,
+              name: track.label_en,
+              url: `${canonicalUrl(locale, '/samaj-vikas')}#${track.slug}`,
+            })),
+          },
         }}
       />
       {/* ── Header ─────────────────────────────────────────────── */}
@@ -87,6 +103,15 @@ export default async function SamajVikasPage({
             count: totalPrograms,
             categories: SWAVIKAS_CATEGORIES.length,
           })}
+        </p>
+        <p className="mt-2 text-sm text-gray-700">
+          Looking for a topic rather than a course?{' '}
+          <a
+            href="#learning-tracks"
+            className="font-medium text-emerald-800 underline underline-offset-4"
+          >
+            Browse 200 topics in the learning tracks
+          </a>
         </p>
       </header>
 
@@ -105,6 +130,8 @@ export default async function SamajVikasPage({
           </div>
         </div>
       </div>
+
+      <LearningTracks />
 
       {/* ── Waitlist CTA ───────────────────────────────────────── */}
       <section
