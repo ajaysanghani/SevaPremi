@@ -11,7 +11,8 @@ export type FeatureAction =
   | { kind: 'internal'; label: string; href: string }
   | { kind: 'whatsapp'; label: string; message: string }
   | { kind: 'email'; label: string; subject: string; body?: string }
-  | { kind: 'community'; label: string };
+  | { kind: 'community'; label: string }
+  | { kind: 'tel'; label: string; number: string };
 
 export type FeatureItem = {
   title: string;

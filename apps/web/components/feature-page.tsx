@@ -83,6 +83,13 @@ function ActionLink({ action, primary }: { action: FeatureAction; primary: boole
           {action.label}
         </a>
       );
+    case 'tel':
+      return (
+        <a href={`tel:${action.number}`} className={cn(className, 'ph-no-capture')}>
+          <Phone className="h-4 w-4" aria-hidden="true" />
+          {action.label}
+        </a>
+      );
     case 'email':
       return (
         <a href={mailto(action.subject, action.body)} className={className}>
