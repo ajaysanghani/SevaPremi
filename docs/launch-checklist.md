@@ -22,5 +22,5 @@ Dashboard-only items:
 - **Cloudflare:** DNS-only (grey cloud) for `sevapremi.com` + `www`, or SSL/TLS mode Full (strict).
 - **Vercel Firewall:** Bot Protection on, plus one rate-limit rule.
 - **Vercel Deployment Protection:** on for previews.
-- **Google Search Console:** verify the domain, submit the sitemap, request indexing for `/smart-human`, `/smart-manav`, `/smart-manoos`, `/smart-manas` and `/kids-zero-mobile-phone`.
+- **Google Search Console:** verify the domain, submit the sitemap, request indexing for `/smart-human`, `/smart-manav`, `/smart-manoos`, `/smart-manas` and `/mobile-mukti-under18`.
 - **PostHog:** confirm events arrive from `www.sevapremi.com`.

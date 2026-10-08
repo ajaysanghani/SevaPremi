@@ -3,7 +3,7 @@ import { ROLE_COPY, kidsZeroMobilePhone as c } from './content';
 
 /**
  * The campaign's tone is a product decision, not a style preference — so it is
- * pinned here. Everything a visitor reads on /kids-zero-mobile-phone lives in
+ * pinned here. Everything a visitor reads on /mobile-mukti-under18 lives in
  * content.ts, which makes these checks exhaustive by construction.
  */
 
@@ -56,7 +56,7 @@ const strings = collectStrings({ content: c, roles: ROLE_COPY });
 const prose = strings.filter((s) => !s.path.endsWith('.href') && !s.path.includes('.href'));
 const hrefs = strings.filter((s) => s.path.endsWith('href'));
 
-describe('kids-zero-mobile-phone content', () => {
+describe('mobile-mukti-under18 content', () => {
   it('has no empty or whitespace-only strings', () => {
     const empty = strings.filter((s) => s.value.trim().length === 0).map((s) => s.path);
     expect(empty).toEqual([]);

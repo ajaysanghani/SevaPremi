@@ -42,7 +42,7 @@ export const content: FeaturePageContent = {
         {
           title: 'Families',
           body: 'Change habits at home, from waste to screen time, and bring the street along.',
-          href: '/kids-zero-mobile-phone',
+          href: '/mobile-mukti-under18',
         },
         {
           title: 'Subject experts',

@@ -2,7 +2,7 @@ import { z } from 'zod';
 
 /**
  * Smart Human — the "Kids Zero Mobile Phone" campaign landing
- * (`/kids-zero-mobile-phone`).
+ * (`/mobile-mukti-under18`).
  *
  * The page stores nothing: the compose block validates locally and hands the
  * message to WhatsApp (or a mailto: fallback). There is no table, no server

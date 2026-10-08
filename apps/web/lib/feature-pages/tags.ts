@@ -140,7 +140,7 @@ export const content: FeaturePageContent = {
       },
       {
         label: 'Zero Mobile Phone for Kids',
-        href: '/kids-zero-mobile-phone',
+        href: '/mobile-mukti-under18',
         body: 'A live campaign tagged #children and #schools.',
       },
     ],

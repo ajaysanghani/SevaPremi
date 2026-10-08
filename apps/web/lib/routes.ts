@@ -53,7 +53,7 @@ const CORE_PAGES: LivePage[] = [
     priority: 0.8,
   },
   {
-    path: '/kids-zero-mobile-phone',
+    path: '/mobile-mukti-under18',
     title: 'Zero Mobile Phone for Kids',
     description:
       'A campaign for parents, schools and communities to keep young children phone-free.',

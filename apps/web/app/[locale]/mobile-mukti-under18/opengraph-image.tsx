@@ -79,7 +79,7 @@ export default function OgImage() {
           fontSize: 24,
         }}
       >
-        <span style={{ display: 'flex' }}>sevapremi.com/kids-zero-mobile-phone</span>
+        <span style={{ display: 'flex' }}>sevapremi.com/mobile-mukti-under18</span>
         <span style={{ display: 'flex' }}>Parents · Educators · Community leaders</span>
       </div>
     </div>,

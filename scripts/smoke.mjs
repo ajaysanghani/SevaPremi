@@ -219,6 +219,10 @@ const CHECKS = [
   ['/en/coming-soon/problems', to('/problems')],
   ['/inspiration/x', to('/stories')],
   ['/trending', to('/problems')],
+  ['/mobile-mukti-under18', LIVE],
+  ['/kids-zero-mobile-phone', to('/mobile-mukti-under18')],
+  ['/en/kids-zero-mobile-phone', to('/mobile-mukti-under18')],
+  ['/kids-zero-mobile-phone/opengraph-image', to('/mobile-mukti-under18/opengraph-image')],
   ['/coming-soon', BLOCKED],
   ['/coming-soon/no-such-feature', BLOCKED],
   // Metadata + kept API
@@ -226,7 +230,7 @@ const CHECKS = [
   ['/sitemap.xml', LIVE],
   ['/manifest.webmanifest', LIVE],
   ['/opengraph-image', LIVE],
-  ['/kids-zero-mobile-phone/opengraph-image', LIVE],
+  ['/mobile-mukti-under18/opengraph-image', LIVE],
   ['/api/health', LIVE],
   // Legacy aliases from the old next.config redirects
   ['/events', REDIRECT],

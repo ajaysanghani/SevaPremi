@@ -53,7 +53,7 @@ export const smartManas = {
   ageNotice: {
     text: '18 થી ઓછી ઉંમર? આ પાનું તમારા માટે નથી.',
     linkLabel: 'કિડ્સ ઝીરો મોબાઇલ ફોન જુઓ',
-    href: '/kids-zero-mobile-phone',
+    href: '/mobile-mukti-under18',
   },
 
   toc: {
@@ -800,7 +800,7 @@ export const smartManas = {
           body: 'આ પાનું તમારા માટે નથી. કિડ્સ ઝીરો મોબાઇલ ફોન તમારા માટે છે: પોતાના ફોન વિના, એક ભરપૂર દિવસ.',
         },
       ],
-      link: { href: '/kids-zero-mobile-phone', label: '18 થી નાના? કિડ્સ ઝીરો મોબાઇલ ફોન' },
+      link: { href: '/mobile-mukti-under18', label: '18 થી નાના? કિડ્સ ઝીરો મોબાઇલ ફોન' },
     },
     {
       n: 33,

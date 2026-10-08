@@ -16,9 +16,9 @@ describe('FeaturedSolution content', () => {
     expect(adult?.href).toBe('/smart-human');
   });
 
-  it('the kids card links to /kids-zero-mobile-phone', () => {
+  it('the kids card links to /mobile-mukti-under18', () => {
     const kids = FEATURED_SOLUTION_CARDS.find((c) => c.key === 'kids');
-    expect(kids?.href).toBe('/kids-zero-mobile-phone');
+    expect(kids?.href).toBe('/mobile-mukti-under18');
   });
 
   it('the adult card carries HI/MR/GU language links with matching lang attributes', () => {

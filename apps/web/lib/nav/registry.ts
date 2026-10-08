@@ -19,7 +19,7 @@ export const NAV_TOP_BAR: NavEntry[] = [
   {
     id: 'kids-zero-mobile-phone',
     label: 'Zero Phone Kids',
-    href: '/kids-zero-mobile-phone',
+    href: '/mobile-mukti-under18',
     iconKey: 'smartphone',
   },
   { id: 'explore', label: 'Explore', href: '/explore', iconKey: 'compass' },
@@ -55,7 +55,7 @@ export const FOOTER_GROUPS: FooterColumn[] = [
       { kind: 'internal', label: 'Smart Human · हिंदी', href: '/smart-manav' },
       { kind: 'internal', label: 'Smart Human · मराठी', href: '/smart-manoos' },
       { kind: 'internal', label: 'Smart Human · ગુજરાતી', href: '/smart-manas' },
-      { kind: 'internal', label: 'Zero Phone Kids', href: '/kids-zero-mobile-phone' },
+      { kind: 'internal', label: 'Zero Phone Kids', href: '/mobile-mukti-under18' },
     ],
   },
   {

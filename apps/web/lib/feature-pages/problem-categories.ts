@@ -85,7 +85,7 @@ export const content: FeaturePageContent = {
       ],
       links: [
         { label: 'Smart Human', href: '/smart-human' },
-        { label: 'Zero Mobile Phone for Kids', href: '/kids-zero-mobile-phone' },
+        { label: 'Zero Mobile Phone for Kids', href: '/mobile-mukti-under18' },
       ],
     },
     {
@@ -129,7 +129,7 @@ export const content: FeaturePageContent = {
     links: [
       {
         label: 'Zero Mobile Phone for Kids',
-        href: '/kids-zero-mobile-phone',
+        href: '/mobile-mukti-under18',
         body: 'A live campaign in the digital well-being category you can join now.',
       },
       {

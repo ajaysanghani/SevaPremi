@@ -66,6 +66,9 @@ const LEGACY_TO_LIVE: [source: string, destination: string][] = [
   ['/coming-soon/jeevan-shala', '/samaj-vikas'],
   ['/coming-soon/swa-vikas', '/samaj-vikas'],
   ['/coming-soon/seva-yatra', '/seva-yatra'],
+  // Kids Zero Mobile Phone renamed to Mobile Mukti Under 18 (sub-paths cover the OG image).
+  ['/kids-zero-mobile-phone', '/mobile-mukti-under18'],
+  ['/kids-zero-mobile-phone/:path+', '/mobile-mukti-under18/:path+'],
   // Retired per-entity OG images: fall back to the site card.
   ['/api/og/join', '/opengraph-image'],
   ['/api/og/milan-event/:slug', '/opengraph-image'],

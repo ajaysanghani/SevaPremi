@@ -13,7 +13,7 @@ export const content: FeaturePageContent = {
   promise:
     'Some fixes are too good to stay in one place. A Mission takes a blueprint that has worked, and helps hundreds of Action Circles apply it across a city, a state or the country, with shared training, shared funding and shared results.',
   ctas: [
-    { kind: 'internal', label: 'See the live mission', href: '/kids-zero-mobile-phone' },
+    { kind: 'internal', label: 'See the live mission', href: '/mobile-mukti-under18' },
     {
       kind: 'email',
       label: 'Back a mission',
@@ -58,7 +58,7 @@ export const content: FeaturePageContent = {
           badge: 'Live',
           title: 'Zero Mobile Phone for Kids',
           body: 'A campaign for parents, schools and communities to keep young children phone-free, together. You can join it today.',
-          href: '/kids-zero-mobile-phone',
+          href: '/mobile-mukti-under18',
         },
       ],
     },
@@ -114,7 +114,7 @@ export const content: FeaturePageContent = {
     links: [
       {
         label: 'Zero Mobile Phone for Kids',
-        href: '/kids-zero-mobile-phone',
+        href: '/mobile-mukti-under18',
         body: 'The live mission. Join as a parent or school.',
       },
       {

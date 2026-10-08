@@ -46,7 +46,7 @@ export const smartManav = {
   ageNotice: {
     text: '18 से कम उम्र? यह पेज आपके लिए नहीं है।',
     linkLabel: 'किड्स ज़ीरो मोबाइल फ़ोन देखें',
-    href: '/kids-zero-mobile-phone',
+    href: '/mobile-mukti-under18',
   },
 
   toc: {
@@ -792,7 +792,7 @@ export const smartManav = {
           body: 'यह पेज आपके लिए नहीं है। किड्स ज़ीरो मोबाइल फ़ोन आपके लिए है: अपने फ़ोन के बिना, एक भरपूर दिन।',
         },
       ],
-      link: { href: '/kids-zero-mobile-phone', label: '18 से कम? किड्स ज़ीरो मोबाइल फ़ोन' },
+      link: { href: '/mobile-mukti-under18', label: '18 से कम? किड्स ज़ीरो मोबाइल फ़ोन' },
     },
     {
       n: 33,

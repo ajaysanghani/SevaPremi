@@ -6,7 +6,7 @@
  * i18n is postponed (docs/i18n-postponed.md), so copy lives here rather than
  * in a next-intl catalog. No DB reads: every href below is a known, seeded
  * slug (blueprints live on Live since P4.16; /smart-human and
- * /kids-zero-mobile-phone are static routes).
+ * /mobile-mukti-under18 are static routes).
  *
  * Language links only exist for the 18+ side — Slice D (HI/MR/GU on the kids
  * page) is deferred, so the under-18 card carries none (founder, 26 Sep 2026).
@@ -56,6 +56,6 @@ export const FEATURED_SOLUTION_CARDS: AudienceCard[] = [
       'Co-create the plan for your family',
     ],
     ctaLabel: 'Join the programme',
-    href: '/kids-zero-mobile-phone',
+    href: '/mobile-mukti-under18',
   },
 ];

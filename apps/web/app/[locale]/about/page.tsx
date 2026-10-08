@@ -88,7 +88,7 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
           Smart Human
         </Link>
         <Link
-          href="/kids-zero-mobile-phone"
+          href="/mobile-mukti-under18"
           className={buttonVariants({ variant: 'outline', tone: 'primary' })}
         >
           Zero Mobile Phone for Kids

@@ -52,7 +52,7 @@ export const smartManoos = {
   ageNotice: {
     text: '18 पेक्षा कमी वय? हे पान तुमच्यासाठी नाही.',
     linkLabel: 'किड्स झिरो मोबाइल फोन पाहा',
-    href: '/kids-zero-mobile-phone',
+    href: '/mobile-mukti-under18',
   },
 
   toc: {
@@ -803,7 +803,7 @@ export const smartManoos = {
           body: 'हे पान तुमच्यासाठी नाही. किड्स झिरो मोबाइल फोन तुमच्यासाठी आहे: स्वतःच्या फोनशिवाय, एक भरगच्च दिवस.',
         },
       ],
-      link: { href: '/kids-zero-mobile-phone', label: '18 पेक्षा लहान? किड्स झिरो मोबाइल फोन' },
+      link: { href: '/mobile-mukti-under18', label: '18 पेक्षा लहान? किड्स झिरो मोबाइल फोन' },
     },
     {
       n: 33,

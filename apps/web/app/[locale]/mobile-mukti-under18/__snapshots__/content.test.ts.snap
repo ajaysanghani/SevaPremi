@@ -1,6 +1,6 @@
 // Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`kids-zero-mobile-phone content > keeps the role → CTA label map stable 1`] = `
+exports[`mobile-mukti-under18 content > keeps the role → CTA label map stable 1`] = `
 {
   "community_leader": {
     "primary": "Host a workshop in my village",

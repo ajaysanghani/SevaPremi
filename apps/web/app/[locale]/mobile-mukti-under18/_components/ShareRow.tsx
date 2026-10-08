@@ -9,7 +9,7 @@ import { kidsZeroMobilePhone as c } from '../content';
 import { shareLink, shareText } from '../compose-message';
 import { useShareClicked } from './analytics';
 
-const QR_SRC = '/campaigns/kids-zero-mobile-phone/qr.png';
+const QR_SRC = '/campaigns/mobile-mukti-under18/qr.png';
 
 /**
  * Four ways to pass the page on: WhatsApp with parent-shaped copy, the device's

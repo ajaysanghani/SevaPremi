@@ -3,7 +3,7 @@ import { CONTACT_EMAIL, WHATSAPP_COMMUNITY_URL, WHATSAPP_CONTACT_DISPLAY } from 
 
 /**
  * Typed, editable copy for the Smart Human campaign landing
- * (`/kids-zero-mobile-phone`).
+ * (`/mobile-mukti-under18`).
  *
  * i18n is postponed (CLAUDE.md / docs/i18n-postponed.md), so every string on
  * the page lives here rather than in a next-intl catalog or in JSX — a Marathi
@@ -50,7 +50,7 @@ export type RoleCopy = {
   coach: string;
 };
 
-export const SMART_HUMAN_PATH = '/kids-zero-mobile-phone';
+export const SMART_HUMAN_PATH = '/mobile-mukti-under18';
 
 export const ROLE_COPY: RoleCopy[] = [
   {
@@ -101,7 +101,7 @@ export const ROLE_COPY: RoleCopy[] = [
 ];
 
 export const kidsZeroMobilePhone = {
-  slug: 'kids-zero-mobile-phone',
+  slug: 'mobile-mukti-under18',
   path: SMART_HUMAN_PATH,
   personas: ['leader', 'expert', 'connector', 'sevapremi'] as PersonaKey[],
 
@@ -544,7 +544,7 @@ export const kidsZeroMobilePhone = {
     copiedLabel: 'Link copied',
     qrTitle: 'Scan to open on another phone',
     qrLead: 'Useful in a meeting, on a noticeboard, or at the back of a classroom.',
-    qrAlt: 'QR code that opens sevapremi.com/kids-zero-mobile-phone',
+    qrAlt: 'QR code that opens sevapremi.com/mobile-mukti-under18',
     /** Written to a parent, not about a campaign. */
     message:
       'Something I thought you would want to see: a phone-free childhood programme being built with parents, teachers and villages. No app, nothing being sold — they are asking parents what should be in it.',
