@@ -17,8 +17,8 @@ export type NavEntry = {
 export const NAV_TOP_BAR: NavEntry[] = [
   { id: 'smart-human', label: 'Smart Human', href: '/smart-human', iconKey: 'sparkles' },
   {
-    id: 'kids-zero-mobile-phone',
-    label: 'Zero Phone Kids',
+    id: 'mobile-mukti-under18',
+    label: 'Mobile Mukti',
     href: '/mobile-mukti-under18',
     iconKey: 'smartphone',
   },
@@ -55,7 +55,7 @@ export const FOOTER_GROUPS: FooterColumn[] = [
       { kind: 'internal', label: 'Smart Human · हिंदी', href: '/smart-manav' },
       { kind: 'internal', label: 'Smart Human · मराठी', href: '/smart-manoos' },
       { kind: 'internal', label: 'Smart Human · ગુજરાતી', href: '/smart-manas' },
-      { kind: 'internal', label: 'Zero Phone Kids', href: '/mobile-mukti-under18' },
+      { kind: 'internal', label: 'Mobile Mukti Under 18', href: '/mobile-mukti-under18' },
     ],
   },
   {

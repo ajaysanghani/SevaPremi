@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react';
 import { ArrowRight, MessageCircle } from 'lucide-react';
 import { buttonVariants, cn } from '@sevapremi/ui';
-import { kidsZeroMobilePhone as c } from '../content';
+import { mobileMuktiUnder18 as c } from '../content';
 import { useRole } from './RoleContext';
 import { useCtaClicked } from './analytics';
 import { scrollToId } from './RoleCta';

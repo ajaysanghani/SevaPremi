@@ -1,7 +1,7 @@
 import { z } from 'zod';
 
 /**
- * Smart Human — the "Kids Zero Mobile Phone" campaign landing
+ * Smart Human — the "Mobile Mukti Under 18" campaign landing
  * (`/mobile-mukti-under18`).
  *
  * The page stores nothing: the compose block validates locally and hands the

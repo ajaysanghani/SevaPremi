@@ -2,7 +2,7 @@ import type { PersonaKey, SmartHumanRole } from '@sevapremi/validators';
 import { CONTACT_EMAIL, WHATSAPP_COMMUNITY_URL, WHATSAPP_CONTACT_DISPLAY } from '@/lib/constants';
 
 /**
- * Typed, editable copy for the Smart Human campaign landing
+ * Typed, editable copy for the Mobile Mukti Under 18 campaign landing
  * (`/mobile-mukti-under18`).
  *
  * i18n is postponed (CLAUDE.md / docs/i18n-postponed.md), so every string on
@@ -50,7 +50,7 @@ export type RoleCopy = {
   coach: string;
 };
 
-export const SMART_HUMAN_PATH = '/mobile-mukti-under18';
+export const MOBILE_MUKTI_PATH = '/mobile-mukti-under18';
 
 export const ROLE_COPY: RoleCopy[] = [
   {
@@ -100,26 +100,27 @@ export const ROLE_COPY: RoleCopy[] = [
   },
 ];
 
-export const kidsZeroMobilePhone = {
+export const mobileMuktiUnder18 = {
   slug: 'mobile-mukti-under18',
-  path: SMART_HUMAN_PATH,
+  path: MOBILE_MUKTI_PATH,
   personas: ['leader', 'expert', 'connector', 'sevapremi'] as PersonaKey[],
 
   seo: {
-    title: 'Kids Zero Mobile Phone — Help Build a Phone-Free Childhood | SevaPremi',
+    title: 'Mobile Mukti Under 18 — Help Build a Phone-Free Childhood | SevaPremi',
     description:
-      'Help build a practical phone-free home programme for children below 18. Join the Smart Human co-creation workshop and receive the blueprint when it launches.',
+      'Help build a practical phone-free home programme for children below 18. Join the Mobile Mukti Under 18 co-creation workshop and receive the blueprint when it launches.',
     keywords: [
       'phone free childhood',
       'children and smartphones',
       'parenting workshop India',
       'rural Maharashtra',
-      'Smart Human',
+      'Mobile Mukti Under 18',
+      'mobile mukti',
       'screen free activities for children',
       'parent community',
       'SevaPremi',
     ],
-    ogAlt: 'Smart Human — what if your child did not need a smartphone?',
+    ogAlt: 'Mobile Mukti Under 18 — what if your child did not need a smartphone?',
   },
 
   roleChooser: {
@@ -129,7 +130,7 @@ export const kidsZeroMobilePhone = {
 
   // ── 1. Hero ──────────────────────────────────────────────────────────
   hero: {
-    eyebrow: 'Smart Human · An invitation to co-create',
+    eyebrow: 'Mobile Mukti Under 18 · An invitation to co-create',
     headline: 'What if your child didn’t need a smartphone?',
     subheadline:
       'Let us build a childhood where children play, learn, create, connect and explore the real world, without needing a personal entertainment screen.',
@@ -409,7 +410,7 @@ export const kidsZeroMobilePhone = {
     ],
     workshop: {
       eyebrow: 'The offer',
-      title: 'Smart Human Co-Creation Workshop',
+      title: 'Mobile Mukti Under 18 Co-Creation Workshop',
       meta: [
         { label: 'Length', value: '90 to 120 minutes' },
         { label: 'Who is in the room', value: 'Parents, educators, youth and community leaders' },
@@ -436,20 +437,20 @@ export const kidsZeroMobilePhone = {
       title: 'Help us build the solution',
       lead: 'Fill this in and it opens WhatsApp with your message ready to send. Nothing is saved on this page.',
       submitLabel: 'Send on WhatsApp',
-      messageHeading: 'Smart Human — co-creation workshop',
+      messageHeading: 'Mobile Mukti Under 18 — co-creation workshop',
       noteLabel: 'Anything you want to add',
       notePlaceholder: 'One line: what you want to build, ask or offer.',
-      emailSubject: 'Smart Human — co-creation workshop',
+      emailSubject: 'Mobile Mukti Under 18 — co-creation workshop',
     },
     suggestion: {
       id: 'suggest',
       title: 'Send your suggestion',
       lead: 'Same thing, shorter. Tell us the one change you would make.',
       submitLabel: 'Send on WhatsApp',
-      messageHeading: 'Smart Human — a suggestion',
+      messageHeading: 'Mobile Mukti Under 18 — a suggestion',
       noteLabel: 'Your suggestion',
       notePlaceholder: 'Your suggestion in one or two lines.',
-      emailSubject: 'Smart Human — a suggestion',
+      emailSubject: 'Mobile Mukti Under 18 — a suggestion',
     },
     fields: {
       name: 'Your name',
@@ -474,7 +475,7 @@ export const kidsZeroMobilePhone = {
     title: 'What you get for taking part',
     lead: 'Nothing is being sold here. Everything below is shared with the people who help build it.',
     items: [
-      'Early access to the Smart Human programme when it opens.',
+      'Early access to the Mobile Mukti Under 18 programme when it opens.',
       'The Phone-Free Home Blueprint — a practical guide for families.',
       'A parent conversation guide for the talk that starts it all.',
       'The 7-Day Phone-Free Home Challenge.',
@@ -591,10 +592,10 @@ export const kidsZeroMobilePhone = {
   },
 
   footer: {
-    line: 'Smart Human is an initiative being developed with the SevaPremi community. People. Possibilities. Participation.',
+    line: 'Mobile Mukti Under 18 is an initiative being developed with the SevaPremi community. People. Possibilities. Participation.',
     adultGuide: ADULT_GUIDE,
     links: [
-      { label: 'Smart Human', href: '/smart-human' },
+      { label: 'Smart Human (18+)', href: '/smart-human' },
       { label: 'About SevaPremi', href: '/about' },
       { label: 'Suggest an idea', href: '#suggest' },
       { label: 'Join WhatsApp', href: WHATSAPP_COMMUNITY_URL },
@@ -605,4 +606,4 @@ export const kidsZeroMobilePhone = {
   printLabel: 'Print as a handout',
 };
 
-export type KidsZeroMobilePhoneContent = typeof kidsZeroMobilePhone;
+export type MobileMuktiUnder18Content = typeof mobileMuktiUnder18;

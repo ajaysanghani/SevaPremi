@@ -28,7 +28,7 @@ export const content: FeaturePageContent = {
       id: 'who',
       title: 'Who members are',
       body: [
-        'Anyone who lives, works or studies in India, or cares about a place in India from abroad, can be a member. Children take part with their families, through gatherings such as Sneh Milan and campaigns such as Zero Mobile Phone for Kids.',
+        'Anyone who lives, works or studies in India, or cares about a place in India from abroad, can be a member. Children take part with their families, through gatherings such as Sneh Milan and campaigns such as Mobile Mukti Under 18.',
         'Members are not a type of expert or official. They are the neighbours who show up.',
       ],
     },

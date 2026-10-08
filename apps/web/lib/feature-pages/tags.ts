@@ -139,7 +139,7 @@ export const content: FeaturePageContent = {
         body: 'A #volunteer-led, #low-cost way to get to know your street.',
       },
       {
-        label: 'Zero Mobile Phone for Kids',
+        label: 'Mobile Mukti Under 18',
         href: '/mobile-mukti-under18',
         body: 'A live campaign tagged #children and #schools.',
       },

@@ -3,7 +3,7 @@
 import { buttonVariants, cn } from '@sevapremi/ui';
 import { Link } from '@/i18n/routing';
 
-export default function KidsZeroMobilePhoneError({ reset }: { error: Error; reset: () => void }) {
+export default function MobileMuktiUnder18Error({ reset }: { error: Error; reset: () => void }) {
   return (
     <div className="bg-surface text-ink flex min-h-[60vh] flex-col items-center justify-center gap-5 px-4 text-center">
       <p className="text-ink-muted text-lg">This page could not be loaded.</p>

@@ -1,7 +1,7 @@
 import { ImageResponse } from 'next/og';
 
 export const runtime = 'edge';
-export const alt = 'Smart Human — what if your child did not need a smartphone?';
+export const alt = 'Mobile Mukti Under 18 — what if your child did not need a smartphone?';
 export const size = { width: 1200, height: 630 };
 export const contentType = 'image/png';
 
@@ -48,7 +48,7 @@ export default function OgImage() {
             borderRadius: 999,
           }}
         >
-          Smart Human
+          Mobile Mukti Under 18
         </span>
       </div>
 

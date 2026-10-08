@@ -6,7 +6,7 @@ export const content: FeaturePageContent = {
   seo: {
     title: 'Missions: when one locality’s fix should become every locality’s',
     description:
-      'SevaPremi Missions scale a proven Solution Blueprint across many localities, starting with Zero Mobile Phone for Kids. How missions are governed, and how CSR and donors back them.',
+      'SevaPremi Missions scale a proven Solution Blueprint across many localities, starting with Mobile Mukti Under 18. How missions are governed, and how CSR and donors back them.',
   },
   indexed: true,
   h1: 'When one locality’s fix should become every locality’s fix.',
@@ -56,7 +56,7 @@ export const content: FeaturePageContent = {
       items: [
         {
           badge: 'Live',
-          title: 'Zero Mobile Phone for Kids',
+          title: 'Mobile Mukti Under 18',
           body: 'A campaign for parents, schools and communities to keep young children phone-free, together. You can join it today.',
           href: '/mobile-mukti-under18',
         },
@@ -108,12 +108,12 @@ export const content: FeaturePageContent = {
   ],
   today: {
     answer: [
-      'One mission is live. Zero Mobile Phone for Kids runs today and you can join it as a parent, school or community.',
+      'One mission is live. Mobile Mukti Under 18 runs today and you can join it as a parent, school or community.',
       'The wider missions system, with circles, funding and shared results online, is not built yet. If you want to back or propose a mission, email us.',
     ],
     links: [
       {
-        label: 'Zero Mobile Phone for Kids',
+        label: 'Mobile Mukti Under 18',
         href: '/mobile-mukti-under18',
         body: 'The live mission. Join as a parent or school.',
       },

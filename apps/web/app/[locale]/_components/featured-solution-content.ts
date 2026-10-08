@@ -49,7 +49,7 @@ export const FEATURED_SOLUTION_CARDS: AudienceCard[] = [
   {
     key: 'kids',
     eyebrow: 'Below 18',
-    title: 'Kids Zero Mobile Phone',
+    title: 'Mobile Mukti Under 18',
     bullets: [
       'A richer day, not an emptier one',
       'The whole village decides together',

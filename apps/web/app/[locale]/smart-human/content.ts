@@ -74,7 +74,7 @@ export const smartHuman = {
 
   ageNotice: {
     text: "Under 18? This page isn't for you.",
-    linkLabel: 'See Kids Zero Mobile Phone',
+    linkLabel: 'See Mobile Mukti Under 18',
     href: '/mobile-mukti-under18',
   },
 
@@ -822,10 +822,10 @@ export const smartHuman = {
         },
         {
           title: 'Under 18?',
-          body: 'This page is not for you. Kids Zero Mobile Phone is: a richer day, without a phone of your own.',
+          body: 'This page is not for you. Mobile Mukti Under 18 is: a richer day, without a phone of your own.',
         },
       ],
-      link: { href: '/mobile-mukti-under18', label: 'Under 18? Kids Zero Mobile Phone' },
+      link: { href: '/mobile-mukti-under18', label: 'Under 18? Go to Mobile Mukti Under 18' },
     },
     {
       n: 33,

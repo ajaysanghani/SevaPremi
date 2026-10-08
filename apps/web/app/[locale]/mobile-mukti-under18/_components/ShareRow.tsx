@@ -5,7 +5,7 @@ import Image from 'next/image';
 import { MessageCircle, Share2 } from 'lucide-react';
 import { buttonVariants, cn } from '@sevapremi/ui';
 import { CopyButton } from '@/components/CopyButton';
-import { kidsZeroMobilePhone as c } from '../content';
+import { mobileMuktiUnder18 as c } from '../content';
 import { shareLink, shareText } from '../compose-message';
 import { useShareClicked } from './analytics';
 

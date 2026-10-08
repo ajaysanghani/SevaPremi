@@ -37,8 +37,10 @@ describe('composeMessage', () => {
   });
 
   it('heads the message with the block it was sent from', () => {
-    expect(composeMessage(base, 'workshop')).toContain('Smart Human — co-creation workshop');
-    expect(composeMessage(base, 'suggestion')).toContain('Smart Human — a suggestion');
+    expect(composeMessage(base, 'workshop')).toContain(
+      'Mobile Mukti Under 18 — co-creation workshop',
+    );
+    expect(composeMessage(base, 'suggestion')).toContain('Mobile Mukti Under 18 — a suggestion');
   });
 
   it('drops the free-text block when nothing was typed', () => {

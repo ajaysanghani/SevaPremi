@@ -75,7 +75,7 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
         <h2 className="font-display text-ink pt-4 text-xl font-bold">Where we are starting</h2>
         <p>
           Our first programmes take on a problem in every home: the phone. Smart Human is a free
-          talk for adults, in English, Hindi, Marathi and Gujarati. Zero Mobile Phone for Kids
+          talk for adults, in English, Hindi, Marathi and Gujarati. Mobile Mukti Under 18
           helps parents, schools and communities keep young children phone-free — together.
         </p>
       </div>
@@ -91,7 +91,7 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
           href="/mobile-mukti-under18"
           className={buttonVariants({ variant: 'outline', tone: 'primary' })}
         >
-          Zero Mobile Phone for Kids
+          Mobile Mukti Under 18
         </Link>
       </div>
 

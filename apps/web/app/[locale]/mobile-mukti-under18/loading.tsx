@@ -1,4 +1,4 @@
-export default function KidsZeroMobilePhoneLoading() {
+export default function MobileMuktiUnder18Loading() {
   return (
     <div className="bg-surface">
       <div className="mx-auto w-full max-w-6xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">

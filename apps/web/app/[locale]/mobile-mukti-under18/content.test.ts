@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { ROLE_COPY, kidsZeroMobilePhone as c } from './content';
+import { ROLE_COPY, mobileMuktiUnder18 as c } from './content';
 
 /**
  * The campaign's tone is a product decision, not a style preference — so it is
@@ -176,8 +176,8 @@ describe('mobile-mukti-under18 content', () => {
 
   it('uses the SEO title and description the plan settled on', () => {
     expect(c.seo.title).toBe(
-      'Kids Zero Mobile Phone — Help Build a Phone-Free Childhood | SevaPremi',
+      'Mobile Mukti Under 18 — Help Build a Phone-Free Childhood | SevaPremi',
     );
-    expect(c.seo.description).toContain('Smart Human co-creation workshop');
+    expect(c.seo.description).toContain('Mobile Mukti Under 18 co-creation workshop');
   });
 });

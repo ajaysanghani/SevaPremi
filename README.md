@@ -1,6 +1,6 @@
 # SevaPremi Lite
 
-The static, database-free version of [sevapremi.com](https://www.sevapremi.com): the Smart Human talk (EN / HI / MR / GU), Zero Mobile Phone for Kids, and the SevaPremi brand pages.
+The static, database-free version of [sevapremi.com](https://www.sevapremi.com): the Smart Human talk (EN / HI / MR / GU), Mobile Mukti Under 18, and the SevaPremi brand pages.
 
 - Rules for contributors and agents: [CLAUDE.md](CLAUDE.md)
 - Plan: [.claude/plans/lite-plan.md](.claude/plans/lite-plan.md)

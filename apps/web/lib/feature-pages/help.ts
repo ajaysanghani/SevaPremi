@@ -105,7 +105,7 @@ export const content: FeaturePageContent = {
         },
         {
           title: 'Funder or CSR team',
-          body: 'See how funders back proven fixes, starting with Zero Mobile Phone for Kids.',
+          body: 'See how funders back proven fixes, starting with Mobile Mukti Under 18.',
           href: '/stakeholders/csr',
         },
       ],

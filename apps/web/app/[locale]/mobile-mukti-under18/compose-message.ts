@@ -1,5 +1,5 @@
 import type { SmartHumanComposeInput, SmartHumanIntent } from '@sevapremi/validators';
-import { ROLE_COPY, SMART_HUMAN_PATH, kidsZeroMobilePhone } from './content';
+import { ROLE_COPY, MOBILE_MUKTI_PATH, mobileMuktiUnder18 } from './content';
 import { SITE_URL, canonicalUrl } from '@/lib/seo/canonical';
 
 /**
@@ -17,13 +17,13 @@ export const roleLabel = (key: SmartHumanComposeInput['role']): string =>
   ROLE_COPY.find((r) => r.key === key)?.messageRole ?? ROLE_COPY[0]!.messageRole;
 
 /** The canonical page URL, written into every message so replies have context. */
-export const PAGE_URL = `${SITE_URL}${SMART_HUMAN_PATH}`;
+export const PAGE_URL = `${SITE_URL}${MOBILE_MUKTI_PATH}`;
 
 export function composeMessage(
   values: SmartHumanComposeInput,
   intent: SmartHumanIntent = 'workshop',
 ): string {
-  const block = kidsZeroMobilePhone.compose[intent];
+  const block = mobileMuktiUnder18.compose[intent];
   const note = values.message.trim();
 
   const lines = [
@@ -43,9 +43,9 @@ export function composeMessage(
 
 /** The link a visitor shares with one parent — copy plus a tagged page URL. */
 export function shareText(ref: 'whatsapp' | 'copy' | 'qr'): string {
-  return `${kidsZeroMobilePhone.share.message}\n\n${shareLink(ref)}`;
+  return `${mobileMuktiUnder18.share.message}\n\n${shareLink(ref)}`;
 }
 
 export function shareLink(ref: 'whatsapp' | 'copy' | 'qr'): string {
-  return `${canonicalUrl('en', SMART_HUMAN_PATH)}?ref=${ref}`;
+  return `${canonicalUrl('en', MOBILE_MUKTI_PATH)}?ref=${ref}`;
 }

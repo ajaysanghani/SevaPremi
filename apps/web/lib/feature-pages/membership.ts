@@ -66,7 +66,7 @@ export const content: FeaturePageContent = {
         'Joining or starting Action Circles and Local Circles.',
         'Attending open Sneh Milans.',
         'Reading every blueprint, story and help page.',
-        'The Smart Human talk, Zero Mobile Phone for Kids and the 10-Person Pledge.',
+        'The Smart Human talk, Mobile Mukti Under 18 and the 10-Person Pledge.',
       ],
     },
   ],

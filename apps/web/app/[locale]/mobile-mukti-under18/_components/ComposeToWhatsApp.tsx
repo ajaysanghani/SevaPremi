@@ -13,7 +13,7 @@ import {
 import { buttonVariants, cn } from '@sevapremi/ui';
 import { CopyButton } from '@/components/CopyButton';
 import { CONTACT_EMAIL, waContactUrl } from '@/lib/constants';
-import { ROLE_COPY, kidsZeroMobilePhone as c } from '../content';
+import { ROLE_COPY, mobileMuktiUnder18 as c } from '../content';
 import { composeMessage } from '../compose-message';
 import { useRole } from './RoleContext';
 import { useCtaClicked } from './analytics';

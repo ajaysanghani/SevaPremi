@@ -40,7 +40,7 @@ import { Card, SectionHeader, cn } from '@sevapremi/ui';
 import { Link } from '@/i18n/routing';
 import { SITE_URL, alternatesFor, canonicalUrl } from '@/lib/seo/canonical';
 import { WHATSAPP_CONTACT_DISPLAY } from '@/lib/constants';
-import { SMART_HUMAN_PATH, kidsZeroMobilePhone as c, type Step } from './content';
+import { MOBILE_MUKTI_PATH, mobileMuktiUnder18 as c, type Step } from './content';
 import { ComposeToWhatsApp } from './_components/ComposeToWhatsApp';
 import { LandingViewedTracker } from './_components/LandingViewedTracker';
 import { PrintButton } from './_components/PrintButton';
@@ -91,7 +91,7 @@ const PROSE = 'mx-auto w-full max-w-prose px-4 sm:px-6';
 const BODY = 'text-lg leading-relaxed';
 
 /** The route's own 1200×630 card, on the canonical (un-prefixed) path. */
-const ogImage = (locale: string) => `${canonicalUrl(locale, SMART_HUMAN_PATH)}/opengraph-image`;
+const ogImage = (locale: string) => `${canonicalUrl(locale, MOBILE_MUKTI_PATH)}/opengraph-image`;
 
 export async function generateMetadata({
   params,
@@ -105,11 +105,11 @@ export async function generateMetadata({
     title: { absolute: c.seo.title },
     description: c.seo.description,
     keywords: c.seo.keywords,
-    alternates: alternatesFor(locale, SMART_HUMAN_PATH),
+    alternates: alternatesFor(locale, MOBILE_MUKTI_PATH),
     openGraph: {
       title: c.seo.title,
       description: c.seo.description,
-      url: canonicalUrl(locale, SMART_HUMAN_PATH),
+      url: canonicalUrl(locale, MOBILE_MUKTI_PATH),
       type: 'website',
       siteName: 'SevaPremi',
       locale,
@@ -231,7 +231,7 @@ function Section({
   );
 }
 
-export default async function KidsZeroMobilePhonePage({
+export default async function MobileMuktiUnder18Page({
   params,
 }: {
   params: Promise<{ locale: string }>;
@@ -239,7 +239,7 @@ export default async function KidsZeroMobilePhonePage({
   const { locale } = await params;
   setRequestLocale(locale);
 
-  const url = canonicalUrl(locale, SMART_HUMAN_PATH);
+  const url = canonicalUrl(locale, MOBILE_MUKTI_PATH);
   const organization = {
     '@type': 'Organization',
     '@id': `${SITE_URL}#organization`,
@@ -258,7 +258,7 @@ export default async function KidsZeroMobilePhonePage({
       inLanguage: 'en-IN',
       isPartOf: { '@type': 'WebSite', '@id': `${SITE_URL}#website`, url: SITE_URL },
       publisher: organization,
-      about: { '@type': 'Thing', name: 'Smart Human — a phone-free childhood programme' },
+      about: { '@type': 'Thing', name: 'Mobile Mukti Under 18 — a phone-free childhood programme' },
     },
     {
       '@context': 'https://schema.org',
@@ -911,7 +911,7 @@ export default async function KidsZeroMobilePhonePage({
               className="mt-4 flex flex-col items-center print:hidden"
             />
             <p className="text-ink-muted mt-4 hidden text-sm print:block">
-              {WHATSAPP_CONTACT_DISPLAY} · {`${SITE_URL}${SMART_HUMAN_PATH}`}
+              {WHATSAPP_CONTACT_DISPLAY} · {`${SITE_URL}${MOBILE_MUKTI_PATH}`}
             </p>
           </div>
         </section>

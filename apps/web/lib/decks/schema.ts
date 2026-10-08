@@ -158,7 +158,7 @@ export type DeckPage = {
 
   /**
    * Shown directly under the hero: this page is for adults (18+), and
-   * under-18s are sent to the Kids Zero Mobile Phone page instead (P4.23).
+   * under-18s are sent to the Mobile Mukti Under 18 page instead (P4.23).
    */
   ageNotice?: { text: string; linkLabel: string; href: '/mobile-mukti-under18' };
 

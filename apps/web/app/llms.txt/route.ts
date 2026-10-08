@@ -12,7 +12,7 @@ const links = LIVE_PAGES.filter((p) => p.indexed)
 
 const body = `# SevaPremi
 
-> SevaPremi is an Indian community problem-solving movement. Its first programmes take on the phone: Smart Human, a free talk for adults (English, Hindi, Marathi, Gujarati), and Zero Mobile Phone for Kids, a campaign for parents, schools and communities.
+> SevaPremi is an Indian community problem-solving movement. Its first programmes take on the phone: Smart Human, a free talk for adults (English, Hindi, Marathi, Gujarati), and Mobile Mukti Under 18, a campaign for parents, schools and communities.
 
 ## Pages
 ${links}

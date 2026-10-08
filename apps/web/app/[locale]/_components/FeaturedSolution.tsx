@@ -10,7 +10,7 @@ import {
  * ISR/cookie dependency — so it adds no LCP cost.
  *
  * Two audience cards route the visitor to the right side of the Smart Human /
- * Kids Zero Mobile Phone split (docs/community + P4.23 plan). The under-18
+ * Mobile Mukti Under 18 split (docs/community + P4.23 plan). The under-18
  * card carries no language links: Slice D (HI/MR/GU on the kids page) is
  * deferred.
  */

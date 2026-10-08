@@ -88,7 +88,7 @@ export const content: FeaturePageContent = {
     ],
     links: [
       {
-        label: 'Zero Mobile Phone for Kids',
+        label: 'Mobile Mukti Under 18',
         href: '/mobile-mukti-under18',
         body: 'The live campaign whose stories will be among the first.',
       },

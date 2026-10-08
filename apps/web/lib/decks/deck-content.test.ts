@@ -126,7 +126,7 @@ describe('deck content — every language', () => {
   });
 
   it.each(byLang(ALL_DECKS))(
-    '%s: an 18+ page — the under-18 notice sends children to Kids Zero Mobile Phone',
+    '%s: an 18+ page — the under-18 notice sends children to Mobile Mukti Under 18',
     (_, deck) => {
       expect(deck.ageNotice?.href).toBe('/mobile-mukti-under18');
       expect(deck.ageNotice?.text).toContain('18');

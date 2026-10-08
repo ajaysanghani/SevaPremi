@@ -19,7 +19,7 @@ const CORE_PAGES: LivePage[] = [
   {
     path: '/',
     title: 'SevaPremi',
-    description: 'Home — the Smart Human talk and the Zero Mobile Phone for Kids campaign.',
+    description: 'Home — the Smart Human talk and the Mobile Mukti Under 18 campaign.',
     indexed: true,
     priority: 1,
   },
@@ -54,7 +54,7 @@ const CORE_PAGES: LivePage[] = [
   },
   {
     path: '/mobile-mukti-under18',
-    title: 'Zero Mobile Phone for Kids',
+    title: 'Mobile Mukti Under 18',
     description:
       'A campaign for parents, schools and communities to keep young children phone-free.',
     indexed: true,

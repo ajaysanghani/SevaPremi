@@ -81,11 +81,11 @@ export const content: FeaturePageContent = {
       id: 'digital-well-being',
       title: 'Digital well-being',
       body: [
-        'Sub-categories: children and phones, screen addiction in adults, online fraud and scams. Typical solvers: parents, schools, counsellors and cyber-crime cells. This is where SevaPremi started, with Smart Human and Zero Mobile Phone for Kids.',
+        'Sub-categories: children and phones, screen addiction in adults, online fraud and scams. Typical solvers: parents, schools, counsellors and cyber-crime cells. This is where SevaPremi started, with Smart Human and Mobile Mukti Under 18.',
       ],
       links: [
         { label: 'Smart Human', href: '/smart-human' },
-        { label: 'Zero Mobile Phone for Kids', href: '/mobile-mukti-under18' },
+        { label: 'Mobile Mukti Under 18', href: '/mobile-mukti-under18' },
       ],
     },
     {
@@ -128,7 +128,7 @@ export const content: FeaturePageContent = {
     ],
     links: [
       {
-        label: 'Zero Mobile Phone for Kids',
+        label: 'Mobile Mukti Under 18',
         href: '/mobile-mukti-under18',
         body: 'A live campaign in the digital well-being category you can join now.',
       },

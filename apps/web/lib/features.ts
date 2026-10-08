@@ -189,7 +189,7 @@ export const FEATURES: Feature[] = [
     path: '/missions',
     title: 'Missions',
     summary:
-      'When one locality’s fix should become every locality’s fix: how missions scale a proven blueprint, starting with Zero Mobile Phone for Kids.',
+      'When one locality’s fix should become every locality’s fix: how missions scale a proven blueprint, starting with Mobile Mukti Under 18.',
     personas: ['sevapremi', 'leader', 'expert', 'connector'],
     status: 'concept',
     indexed: true,

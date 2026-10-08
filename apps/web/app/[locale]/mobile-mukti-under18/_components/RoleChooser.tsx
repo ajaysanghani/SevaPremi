@@ -2,7 +2,7 @@
 
 import { Check } from 'lucide-react';
 import { cn } from '@sevapremi/ui';
-import { ROLE_COPY, kidsZeroMobilePhone as c } from '../content';
+import { ROLE_COPY, mobileMuktiUnder18 as c } from '../content';
 import { useRole } from './RoleContext';
 
 /**
