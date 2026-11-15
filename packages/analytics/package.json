@@ -13,11 +13,11 @@
     "lint": "echo 'no lint in analytics yet'"
   },
   "dependencies": {
-    "posthog-js": "^1.371.2"
+    "posthog-js": "^1.450.0"
   },
   "devDependencies": {
     "@types/react": "19.0.2",
-    "next": "15.5.18",
+    "next": "15.5.28",
     "typescript": "^5.7.2"
   },
   "peerDependencies": {
