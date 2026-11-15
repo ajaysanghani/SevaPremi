@@ -1,14 +1,18 @@
 import { ImageResponse } from 'next/og';
+import { routing } from '@/i18n/routing';
+import { ogLogoSrc } from '@/lib/og-logo';
 
-export const runtime = 'edge';
 export const alt = 'Why join SevaPremi — co-create India’s future, one locality at a time';
 export const size = { width: 1200, height: 630 };
 export const contentType = 'image/png';
 
-const APP_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.sevapremi.com';
-const LOGO_URL = `${APP_URL}/brand/sevapremi-logo.png`;
+// Prerendered at build time, one per locale.
+export function generateStaticParams() {
+  return routing.locales.map((locale) => ({ locale }));
+}
 
 export default async function OgImage() {
+  const logoSrc = await ogLogoSrc();
   return new ImageResponse(
     <div
       style={{
@@ -25,7 +29,7 @@ export default async function OgImage() {
       <div style={{ display: 'flex', alignItems: 'center' }}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src={LOGO_URL}
+          src={logoSrc}
           alt="SevaPremi"
           width={240}
           height={72}

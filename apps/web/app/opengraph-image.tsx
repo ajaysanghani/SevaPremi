@@ -1,14 +1,12 @@
 import { ImageResponse } from 'next/og';
+import { ogLogoSrc } from '@/lib/og-logo';
 
-export const runtime = 'edge';
 export const alt = 'SevaPremi — Together, let us co-create India’s future. One locality at a time.';
 export const size = { width: 1200, height: 630 };
 export const contentType = 'image/png';
 
-const APP_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.sevapremi.com';
-const LOGO_URL = `${APP_URL}/brand/sevapremi-logo.png`;
-
 export default async function OgImage() {
+  const logoSrc = await ogLogoSrc();
   return new ImageResponse(
     <div
       style={{
@@ -25,7 +23,7 @@ export default async function OgImage() {
       <div style={{ display: 'flex', alignItems: 'center' }}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src={LOGO_URL}
+          src={logoSrc}
           alt="SevaPremi"
           width={280}
           height={84}

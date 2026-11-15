@@ -72,6 +72,10 @@ const LEGACY_TO_LIVE: [source: string, destination: string][] = [
   // Retired per-entity OG images: fall back to the site card.
   ['/api/og/join', '/opengraph-image'],
   ['/api/og/milan-event/:slug', '/opengraph-image'],
+  ['/api/og/category/:slug', '/opengraph-image'],
+  ['/api/og/locality/:slug', '/opengraph-image'],
+  ['/api/og/profile/:slug', '/opengraph-image'],
+  ['/api/og/tag/:slug', '/opengraph-image'],
 ];
 
 const legacyRedirects = LEGACY_TO_LIVE.flatMap(([source, destination]) => [
@@ -88,6 +92,13 @@ const nextConfig: NextConfig = {
   // middleware.ts strips trailing slashes after blocking probe paths.
   skipTrailingSlashRedirect: true,
   typedRoutes: true,
+  images: {
+    // Only local images are optimised; cap the variants a caller can request.
+    formats: ['image/webp'],
+    qualities: [75],
+    deviceSizes: [360, 640, 828, 1080, 1200, 1920],
+    minimumCacheTTL: 2678400,
+  },
   async headers() {
     return [
       {

@@ -1,9 +1,14 @@
 import { ImageResponse } from 'next/og';
-import { getStakeholder } from '@/app/[locale]/stakeholders/content';
+import { getStakeholder, STAKEHOLDER_SLUGS } from '@/app/[locale]/stakeholders/content';
 import type { Accent } from '@/app/[locale]/stakeholders/content/_schema';
 
-// Default (Node.js / Fluid Compute) runtime — ImageResponse works without edge.
-export const runtime = 'nodejs';
+// Rendered once per known kind at build time; unknown kinds 404 without running code.
+export const dynamic = 'force-static';
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return STAKEHOLDER_SLUGS.map((kind) => ({ kind }));
+}
 
 // Accent → hex (ImageResponse uses inline styles, not Tailwind tokens). Mirrors
 // the design-system accents in apps/web/app/globals.css.
