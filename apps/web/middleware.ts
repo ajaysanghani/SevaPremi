@@ -29,7 +29,8 @@ export function middleware(request: NextRequest) {
 
   // skipTrailingSlashRedirect is on so probes 404 before this redirect.
   if (pathname.length > 1 && pathname.endsWith('/')) {
-    const url = request.nextUrl.clone();
+    // A plain URL: NextURL remembers the original trailing slash and re-adds it.
+    const url = new URL(request.url);
     url.pathname = pathname.replace(/\/+$/, '') || '/';
     return NextResponse.redirect(url, 308);
   }
@@ -49,6 +50,9 @@ export function middleware(request: NextRequest) {
 }
 
 export const config = {
-  // Everything except Next internals; probe paths with dots must reach the gate.
-  matcher: ['/((?!_next/static|_next/image|_vercel).*)'],
+  // Everything except Next internals and static asset types, which need no gate and
+  // would otherwise bill one invocation each. Probe paths (.php, .env, …) still reach it.
+  matcher: [
+    '/((?!_next/static|_next/image|_vercel|.*\\.(?:png|jpg|jpeg|webp|avif|svg|ico|gif|woff2?|webmanifest)$).*)',
+  ],
 };

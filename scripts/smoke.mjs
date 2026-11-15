@@ -223,6 +223,8 @@ const CHECKS = [
   ['/kids-zero-mobile-phone', to('/mobile-mukti-under18')],
   ['/en/kids-zero-mobile-phone', to('/mobile-mukti-under18')],
   ['/kids-zero-mobile-phone/opengraph-image', to('/mobile-mukti-under18/opengraph-image')],
+  ['/smart-human/', to('/smart-human')],
+  ['/api/og/stakeholder/no-such-kind', BLOCKED],
   ['/coming-soon', BLOCKED],
   ['/coming-soon/no-such-feature', BLOCKED],
   // Metadata + kept API
