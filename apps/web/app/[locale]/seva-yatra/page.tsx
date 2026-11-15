@@ -6,16 +6,12 @@ import { PERSONA_KEYS } from '@sevapremi/validators';
 import { WaitlistLinks } from '@/components/waitlist-links';
 import { SEVA_YATRA_CATEGORIES, yatraCount } from '@/lib/seva-yatra/taxonomy';
 import { SevaYatraTaxonomy } from './_components/Taxonomy';
-import { FilterRail, type FilterGroup } from '@/components/filter-rail';
+import { FilterRail } from '@/components/filter-rail';
 
 // SevaYatra is the platform's "trip-as-learning" bet. Every persona can
 // take a yatra (or send one), so the route declares the full set per
 // hard rule 11.
 export const personas = PERSONA_KEYS;
-
-// Build once, revalidate daily — taxonomy changes editorially, not
-// transactionally. A day of staleness is fine.
-export const revalidate = 86400;
 
 export async function generateMetadata({
   params,
@@ -33,36 +29,19 @@ export async function generateMetadata({
 
 export default async function SevaYatraPage({
   params,
-  searchParams,
 }: {
   params: Promise<{ locale: string }>;
-  searchParams: Promise<{ kind?: string }>;
 }) {
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: 'comingSoon.sevaYatra' });
   const total = yatraCount();
 
-  const filters = await searchParams;
-  const validSlugs = new Set(SEVA_YATRA_CATEGORIES.map((c) => c.slug));
-  const activeKind = filters.kind && validSlugs.has(filters.kind) ? filters.kind : undefined;
-
-  const filterGroups: FilterGroup[] = [
-    {
-      id: 'kind',
-      label: 'Category',
-      mode: 'single',
-      queryKey: 'kind',
-      options: SEVA_YATRA_CATEGORIES.map((c) => ({
-        slug: c.slug,
-        label: c.label_en,
-        count: c.topics.length,
-      })),
-      active: activeKind,
-      allLabel: 'All',
-      totalCount: total,
-    },
-  ];
+  const jumpOptions = SEVA_YATRA_CATEGORIES.map((c) => ({
+    slug: c.slug,
+    label: c.label_en,
+    count: c.topics.length,
+  }));
 
   return (
     <main className="bg-gradient-to-b from-emerald-50/60 via-white to-white pb-20">
@@ -89,16 +68,10 @@ export default async function SevaYatraPage({
 
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col gap-6 lg:flex-row">
-          <FilterRail
-            basePath="/seva-yatra"
-            groups={filterGroups}
-            ariaLabel="Filter SevaYatra by category"
-            heading="Filters"
-            mobileSummary="Filters"
-          />
+          <FilterRail options={jumpOptions} ariaLabel="SevaYatra categories" />
 
           <div className="min-w-0 flex-1">
-            <SevaYatraTaxonomy locale={locale} activeKind={activeKind} />
+            <SevaYatraTaxonomy locale={locale} />
           </div>
         </div>
       </div>

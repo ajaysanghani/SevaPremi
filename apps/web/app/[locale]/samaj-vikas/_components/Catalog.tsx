@@ -39,17 +39,9 @@ const RELATED_TRACK: Record<string, string> = {
  * grid of 3–4 program cards. Pure read — no client interactivity, no
  * data fetching.
  */
-export async function SamajVikasCatalog({
-  locale,
-  activeKind,
-}: {
-  locale: string;
-  activeKind?: string;
-}) {
+export async function SamajVikasCatalog({ locale }: { locale: string }) {
   const t = await getTranslations({ locale, namespace: 'comingSoon.swaVikas' });
-  const visible = activeKind
-    ? SWAVIKAS_CATEGORIES.filter((c) => c.slug === activeKind)
-    : SWAVIKAS_CATEGORIES;
+  const visible = SWAVIKAS_CATEGORIES;
   return (
     <div className="grid grid-cols-1 gap-6">
       {visible.map((category) => {
@@ -59,7 +51,7 @@ export async function SamajVikasCatalog({
           <section
             key={category.slug}
             id={category.slug}
-            className="rounded-2xl border border-gray-100 bg-white p-6 shadow-sm sm:p-8"
+            className="scroll-mt-24 rounded-2xl border border-gray-100 bg-white p-6 shadow-sm sm:p-8"
           >
             <div className="flex items-start gap-4">
               <span

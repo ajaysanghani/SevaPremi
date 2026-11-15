@@ -9,16 +9,12 @@ import { SWAVIKAS_CATEGORIES, programCount } from '@/lib/samaj-vikas/programs';
 import { LEARNING_TRACKS } from '@/lib/samaj-vikas/learning-tracks';
 import { SamajVikasCatalog } from './_components/Catalog';
 import { LearningTracks } from './_components/LearningTracks';
-import { FilterRail, type FilterGroup } from '@/components/filter-rail';
+import { FilterRail } from '@/components/filter-rail';
 
 // Samaj Vikas — the platform's life-skills learning shelf. Every persona
 // is a learner here (parent, citizen, donor, expert all show up), so the
 // route declares the full persona set per hard rule 11.
 export const personas = PERSONA_KEYS;
-
-// Catalog is editorial content; daily revalidate matches the Sahayog Bazaar /
-// SevaYatra pattern and keeps the page cheap.
-export const revalidate = 86400;
 
 export async function generateMetadata({
   params,
@@ -37,36 +33,19 @@ export async function generateMetadata({
 
 export default async function SamajVikasPage({
   params,
-  searchParams,
 }: {
   params: Promise<{ locale: string }>;
-  searchParams: Promise<{ kind?: string }>;
 }) {
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: 'comingSoon.swaVikas' });
   const totalPrograms = programCount();
 
-  const filters = await searchParams;
-  const validSlugs = new Set(SWAVIKAS_CATEGORIES.map((c) => c.slug));
-  const activeKind = filters.kind && validSlugs.has(filters.kind) ? filters.kind : undefined;
-
-  const filterGroups: FilterGroup[] = [
-    {
-      id: 'kind',
-      label: 'Category',
-      mode: 'single',
-      queryKey: 'kind',
-      options: SWAVIKAS_CATEGORIES.map((c) => ({
-        slug: c.slug,
-        label: c.label_en,
-        count: c.programs.length,
-      })),
-      active: activeKind,
-      allLabel: 'All',
-      totalCount: totalPrograms,
-    },
-  ];
+  const jumpOptions = SWAVIKAS_CATEGORIES.map((c) => ({
+    slug: c.slug,
+    label: c.label_en,
+    count: c.programs.length,
+  }));
 
   return (
     <main className="bg-gradient-to-b from-emerald-50/60 via-white to-white pb-20">
@@ -117,16 +96,10 @@ export default async function SamajVikasPage({
 
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col gap-6 lg:flex-row">
-          <FilterRail
-            basePath="/samaj-vikas"
-            groups={filterGroups}
-            ariaLabel="Filter Samaj Vikas by category"
-            heading="Filters"
-            mobileSummary="Filters"
-          />
+          <FilterRail options={jumpOptions} ariaLabel="Samaj Vikas categories" />
 
           <div className="min-w-0 flex-1">
-            <SamajVikasCatalog locale={locale} activeKind={activeKind} />
+            <SamajVikasCatalog locale={locale} />
           </div>
         </div>
       </div>

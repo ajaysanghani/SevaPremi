@@ -33,17 +33,9 @@ const CATEGORY_ICON: Record<string, LucideIcon> = {
  * Each yatra is a static chip; in a future PR (P3.x) the chip will
  * deep-link to /yatra/<category>/<topic>.
  */
-export async function SevaYatraTaxonomy({
-  locale,
-  activeKind,
-}: {
-  locale: string;
-  activeKind?: string;
-}) {
+export async function SevaYatraTaxonomy({ locale }: { locale: string }) {
   const t = await getTranslations({ locale, namespace: 'comingSoon.sevaYatra' });
-  const visible = activeKind
-    ? SEVA_YATRA_CATEGORIES.filter((c) => c.slug === activeKind)
-    : SEVA_YATRA_CATEGORIES;
+  const visible = SEVA_YATRA_CATEGORIES;
   return (
     <div className="grid grid-cols-1 gap-6">
       {visible.map((category) => {
@@ -52,7 +44,7 @@ export async function SevaYatraTaxonomy({
           <section
             key={category.slug}
             id={category.slug}
-            className="rounded-2xl border border-gray-100 bg-white p-6 shadow-sm sm:p-8"
+            className="scroll-mt-24 rounded-2xl border border-gray-100 bg-white p-6 shadow-sm sm:p-8"
           >
             <div className="flex items-start gap-4">
               <span
