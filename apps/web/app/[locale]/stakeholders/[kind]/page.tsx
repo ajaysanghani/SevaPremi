@@ -15,6 +15,7 @@ import { BenefitGrid } from '../_components/benefit-grid';
 import { FlowStrip } from '../_components/flow-strip';
 import { StakeholderCta } from '../_components/stakeholder-cta';
 import { ACCENT_RING, ACCENT_SOFT } from '../_components/accent';
+import { jsonLdHtml } from '@/components/json-ld';
 
 // Fully static: every stakeholder type is generated at build, unknown ones 404.
 // This page lives at /stakeholders/<type>; individual org profiles for that type
@@ -127,7 +128,7 @@ export default async function StakeholderPage({
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(ldjson) }}
+        dangerouslySetInnerHTML={{ __html: jsonLdHtml(ldjson) }}
       />
       <main className="bg-surface">
         <StakeholderHero data={data} />

@@ -6,6 +6,7 @@ import { buildOg } from '@/lib/seo/og';
 import { DEFAULT_OG_IMAGE } from '@/lib/seo/page';
 import { CHARTER } from './_content/charter-content';
 import { CharterCta } from './_components/charter-cta';
+import { jsonLdHtml } from '@/components/json-ld';
 
 // The Charter speaks to everyone the platform serves.
 export const personas = PERSONA_KEYS;
@@ -70,7 +71,7 @@ export default async function CharterPage({ params }: { params: Promise<{ locale
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: jsonLdHtml(jsonLd) }}
       />
 
       <div className="bg-sevapremi-khadi text-sevapremi-indigoDeep min-h-screen">

@@ -6,6 +6,7 @@ import { SITE_URL, alternatesFor } from '@/lib/seo/canonical';
 import { FeaturedSolution } from './_components/FeaturedSolution';
 import { WhatsappBlock } from './_components/WhatsappBlock';
 import { HomeViewedTracker } from './_components/HomeViewedTracker';
+import { jsonLdHtml } from '@/components/json-ld';
 
 // The home page serves every persona — it routes each visitor to one of the
 // two live programmes.
@@ -66,7 +67,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: jsonLdHtml(jsonLd) }}
       />
 
       <HomeViewedTracker locale={locale} />

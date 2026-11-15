@@ -38,6 +38,7 @@ import { FaqAccordion } from './_components/FaqAccordion';
 import { ViewportTracker } from './_components/ViewportTracker';
 import { StickyApplyBar } from './_components/StickyApplyBar';
 import { LandingViewedTracker } from './_components/LandingViewedTracker';
+import { jsonLdHtml } from '@/components/json-ld';
 
 export const personas: PersonaKey[] = ['leader', 'connector', 'sevapremi'];
 
@@ -124,7 +125,7 @@ export default async function SaathiFellowshipPage({
     <div className="bg-white text-gray-900">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: jsonLdHtml(jsonLd) }}
       />
       <LandingViewedTracker locale={locale} />
 

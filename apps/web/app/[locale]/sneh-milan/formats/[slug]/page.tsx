@@ -9,6 +9,7 @@ import { SITE_URL, canonicalUrl } from '@/lib/seo/canonical';
 import { pageMetadata } from '@/lib/seo/page';
 import { SNEH_MILAN_FORMATS, snehMilanFormatBySlug } from '@/lib/sneh-milan';
 import { FormatIcon } from '../../_components/format-icon';
+import { jsonLdHtml } from '@/components/json-ld';
 
 export const personas = ['citizen', 'connector', 'activist', 'beneficiary'] as const;
 
@@ -58,7 +59,7 @@ export default async function SnehMilanFormatPage({
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: jsonLdHtml(jsonLd) }}
       />
       <div className="mx-auto max-w-3xl px-6 py-10">
         <Link

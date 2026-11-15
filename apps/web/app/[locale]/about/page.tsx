@@ -7,6 +7,7 @@ import { Link } from '@/i18n/routing';
 import { CONTACT_EMAIL, WHATSAPP_CONTACT_DISPLAY, WHATSAPP_CONTACT_URL } from '@/lib/constants';
 import { SITE_URL, alternatesFor, canonicalUrl } from '@/lib/seo/canonical';
 import { DEFAULT_OG_IMAGE } from '@/lib/seo/page';
+import { jsonLdHtml } from '@/components/json-ld';
 
 export const personas = PERSONA_KEYS;
 
@@ -52,7 +53,7 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
     <article className="mx-auto max-w-3xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: jsonLdHtml(jsonLd) }}
       />
       <p className="text-brand-700 text-xs font-semibold uppercase tracking-[0.14em]">About</p>
       <h1 className="font-display text-ink mt-2 text-3xl font-bold tracking-tight sm:text-4xl">

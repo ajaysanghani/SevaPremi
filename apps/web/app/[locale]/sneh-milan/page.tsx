@@ -8,6 +8,7 @@ import { SITE_URL, canonicalUrl } from '@/lib/seo/canonical';
 import { pageMetadata } from '@/lib/seo/page';
 import { SNEH_MILAN_FORMATS } from '@/lib/sneh-milan';
 import { FormatIcon } from './_components/format-icon';
+import { jsonLdHtml } from '@/components/json-ld';
 
 // Events serve people who go (citizen), rally neighbours (connector), join causes
 // (activist), or are the people the meetup is for (beneficiary).
@@ -51,7 +52,7 @@ export default async function SnehMilanPage({ params }: { params: Promise<{ loca
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: jsonLdHtml(jsonLd) }}
       />
       <div className="mx-auto max-w-7xl px-6 py-10">
         <header className="max-w-2xl">

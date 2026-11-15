@@ -50,6 +50,7 @@ import { RoleCta, TrackedExternalCta } from './_components/RoleCta';
 import { RoleProvider } from './_components/RoleContext';
 import { ShareRow } from './_components/ShareRow';
 import { StickyBar } from './_components/StickyBar';
+import { jsonLdHtml } from '@/components/json-ld';
 
 // Personas this route serves — drives Smart Visibility / persona-aware UX (rule 11).
 export const personas: PersonaKey[] = c.personas;
@@ -278,7 +279,7 @@ export default async function MobileMuktiUnder18Page({
       <div className="print-handout bg-surface text-ink">
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+          dangerouslySetInnerHTML={{ __html: jsonLdHtml(jsonLd) }}
         />
         <LandingViewedTracker locale={locale} />
 

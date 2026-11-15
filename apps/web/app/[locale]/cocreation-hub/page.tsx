@@ -59,6 +59,7 @@ import { FaqAccordion } from './_components/FaqAccordion';
 import { LandingViewedTracker } from './_components/LandingViewedTracker';
 import { StickyApplyBar } from './_components/StickyApplyBar';
 import { TrackedCta } from './_components/TrackedCta';
+import { jsonLdHtml } from '@/components/json-ld';
 
 // Personas this route serves — drives Smart Visibility / persona-aware UX (rule 11).
 export const personas: PersonaKey[] = ['leader', 'connector', 'expert'];
@@ -174,11 +175,11 @@ export default async function CoCreationHubPage({
     <div className="text-sevapremi-indigoDeep bg-white">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdPage) }}
+        dangerouslySetInnerHTML={{ __html: jsonLdHtml(jsonLdPage) }}
       />
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdFaq) }}
+        dangerouslySetInnerHTML={{ __html: jsonLdHtml(jsonLdFaq) }}
       />
       <LandingViewedTracker locale={locale} />
 

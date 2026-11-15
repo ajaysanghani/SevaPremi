@@ -36,6 +36,7 @@ import { mentorLanding } from './content';
 import { LandingViewedTracker } from './_components/LandingViewedTracker';
 import { StickyApplyBar } from './_components/StickyApplyBar';
 import { TrackedCta } from './_components/TrackedCta';
+import { jsonLdHtml } from '@/components/json-ld';
 
 // Personas this route serves — drives Smart Visibility / persona-aware UX (rule 11).
 export const personas: PersonaKey[] = ['expert', 'leader', 'connector'];
@@ -138,7 +139,7 @@ export default async function BeASevaMentorPage({
     <div className="bg-sevapremi-khadi text-sevapremi-indigoDeep">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: jsonLdHtml(jsonLd) }}
       />
       <LandingViewedTracker locale={locale} />
 

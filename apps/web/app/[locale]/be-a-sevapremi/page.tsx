@@ -14,6 +14,7 @@ import {
 } from 'lucide-react';
 import { Link, type Locale } from '@/i18n/routing';
 import { JoinCta } from './_components/join-cta';
+import { jsonLdHtml } from '@/components/json-ld';
 
 export const personas = PERSONA_KEYS;
 
@@ -117,7 +118,7 @@ export default async function BeASevaPremiPage({
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(ldjson) }}
+        dangerouslySetInnerHTML={{ __html: jsonLdHtml(ldjson) }}
       />
       <main className="bg-sevapremi-khadi text-sevapremi-indigoDeep relative min-h-screen pb-32 md:pb-20">
         <div className="mx-auto w-full max-w-3xl px-5 pt-10 sm:pt-16 md:px-6">

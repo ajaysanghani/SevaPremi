@@ -8,6 +8,7 @@ import { Link, type Locale } from '@/i18n/routing';
 import { STAKEHOLDERS } from './content';
 import { Icon } from './_components/icon';
 import { ACCENT_SOFT } from './_components/accent';
+import { jsonLdHtml } from '@/components/json-ld';
 
 export const personas = PERSONA_KEYS;
 
@@ -90,7 +91,7 @@ export default async function StakeholderIndexPage({
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(ldjson) }}
+        dangerouslySetInnerHTML={{ __html: jsonLdHtml(ldjson) }}
       />
       <main className="bg-surface">
         <section className="border-border bg-surface-sunken border-b">

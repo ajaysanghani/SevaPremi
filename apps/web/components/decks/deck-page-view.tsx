@@ -8,6 +8,7 @@ import { DeckSectionView, SHELL, TEXT_LINK } from './deck-section';
 import { LanguageSwitcher } from './language-switcher';
 import { PageViewedTracker } from './deck-analytics';
 import { TrackedCopyButton, TrackedExternalLink } from './tracked-links';
+import { jsonLdHtml } from '@/components/json-ld';
 
 type DeckPageViewProps = {
   deck: DeckPage;
@@ -39,7 +40,7 @@ export function DeckPageView({ deck, locale, className }: DeckPageViewProps) {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(translatedPageJsonLd(deckSeo(deck), locale)),
+          __html: jsonLdHtml(translatedPageJsonLd(deckSeo(deck), locale)),
         }}
       />
       <PageViewedTracker {...track} />

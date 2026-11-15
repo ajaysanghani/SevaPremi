@@ -5,6 +5,7 @@ import { canonicalUrl } from '@/lib/seo/canonical';
 import { pageMetadata } from '@/lib/seo/page';
 import { FeatureMandala } from '../_components/FeatureMandala';
 import { ModuleGuide, EXPLORE_GROUPS } from './_components/ModuleGuide';
+import { jsonLdHtml } from '@/components/json-ld';
 
 // The whole-platform map serves every persona (hard rule 11) — it's the
 // "show me everything" surface a first-time visitor lands on.
@@ -49,7 +50,7 @@ export default async function ExplorePage({ params }: { params: Promise<{ locale
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: jsonLdHtml(jsonLd) }}
       />
       <FeatureMandala locale={locale} headingLevel="h1" />
       <ModuleGuide />

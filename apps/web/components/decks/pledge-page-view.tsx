@@ -8,6 +8,7 @@ import { PROSE } from './deck-section';
 import { PageViewedTracker } from './deck-analytics';
 import { LanguageSwitcher } from './language-switcher';
 import { TrackedCopyButton, TrackedExternalLink } from './tracked-links';
+import { jsonLdHtml } from '@/components/json-ld';
 
 const NUMBER_CHIP =
   'bg-sevapremi-indigoDeep/10 text-sevapremi-indigoDeep font-display flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-sm font-bold';
@@ -27,7 +28,7 @@ export function PledgePageView({ page, locale, className }: PledgePageViewProps)
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(translatedPageJsonLd(pledgeSeo(page), locale)),
+          __html: jsonLdHtml(translatedPageJsonLd(pledgeSeo(page), locale)),
         }}
       />
       <PageViewedTracker {...track} />
