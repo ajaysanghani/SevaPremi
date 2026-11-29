@@ -2842,5 +2842,23 @@
       "joined": "{count} जुड़े",
       "points": "{points} पॉइंट अर्जित"
     }
+  },
+  "ecosystem": {
+    "heading": "The SaSarjan ecosystem",
+    "nav": "SaSarjan ecosystem",
+    "directoryHeading": "Explore the SaSarjan Ecosystem",
+    "about": "About the ecosystem",
+    "current": "You are here",
+    "opensInNewTab": "(opens in a new tab)",
+    "exploreWebsite": "Explore website",
+    "exploreInitiatives": "Explore Our Ecosystem",
+    "focusAreas": "Focus areas",
+    "moreFocusAreas": "{count} more",
+    "frameworkBadge": "Overarching framework",
+    "onThisPage": "On this page",
+    "dimensionTags": "Development dimensions",
+    "contributingInitiatives": "Initiatives",
+    "noDedicatedInitiative": "No dedicated initiative yet.",
+    "pathwayInitiatives": "Explore"
   }
 }

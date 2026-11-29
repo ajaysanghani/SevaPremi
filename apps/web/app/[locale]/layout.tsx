@@ -3,11 +3,13 @@ import type { ReactNode } from 'react';
 import { Fraunces, Inter } from 'next/font/google';
 import { NextIntlClientProvider } from 'next-intl';
 import { getMessages, setRequestLocale } from 'next-intl/server';
+import { SharedFooter } from '@sasarjan/web-core';
 import { notFound } from 'next/navigation';
 import { isRtl, hasTranslations } from '@sevapremi/i18n';
-import { routing, type Locale } from '@/i18n/routing';
+import { Link, routing, type Locale } from '@/i18n/routing';
 import { AppShell } from '@/components/app-shell';
 import { SITE_URL, canonicalUrl } from '@/lib/seo/canonical';
+import { getEcosystemSite } from '@/lib/ecosystem-site';
 import { PostHogProvider } from '@sevapremi/analytics';
 
 const inter = Inter({
@@ -79,6 +81,7 @@ export default async function LocaleLayout({
 
   setRequestLocale(locale);
   const messages = await getMessages();
+  const ecosystemSite = await getEcosystemSite(locale);
 
   return (
     <html
@@ -90,7 +93,16 @@ export default async function LocaleLayout({
       <body className="bg-[rgb(var(--background))] text-[rgb(var(--foreground))] antialiased">
         <PostHogProvider>
           <NextIntlClientProvider locale={locale} messages={messages}>
-            <AppShell>{children}</AppShell>
+            <AppShell
+              ecosystemBand={
+                <SharedFooter variant="band" site={ecosystemSite} linkComponent={Link} />
+              }
+              ecosystemBandCondensed={
+                <SharedFooter variant="band" site={ecosystemSite} linkComponent={Link} condensed />
+              }
+            >
+              {children}
+            </AppShell>
           </NextIntlClientProvider>
         </PostHogProvider>
       </body>

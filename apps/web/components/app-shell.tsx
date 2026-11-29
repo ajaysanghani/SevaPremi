@@ -6,8 +6,25 @@ import { SiteFooter } from './site-footer';
 import { MobileBottomBar } from './mobile-bottom-bar';
 import { ThemeProvider } from './theme-provider';
 import { APP_CONTENT_ROOT_ID } from './dialog-shell';
+import { usePathname } from '@/i18n/routing';
 
-export function AppShell({ children }: { children: ReactNode }) {
+/**
+ * The ecosystem bands are server-rendered in the locale layout (the package config is server-only).
+ * Both are passed because only this client shell knows the path: /ecosystem already shows the
+ * tagline, so it gets the condensed band.
+ */
+export function AppShell({
+  children,
+  ecosystemBand,
+  ecosystemBandCondensed,
+}: {
+  children: ReactNode;
+  ecosystemBand: ReactNode;
+  ecosystemBandCondensed: ReactNode;
+}) {
+  const pathname = usePathname();
+  const band = pathname === '/ecosystem' ? ecosystemBandCondensed : ecosystemBand;
+
   return (
     <ThemeProvider>
       <div id={APP_CONTENT_ROOT_ID} className="flex min-h-screen flex-col">
@@ -27,7 +44,7 @@ export function AppShell({ children }: { children: ReactNode }) {
         >
           <div className="mx-auto flex w-full max-w-[1536px] flex-1 flex-col">
             <div className="flex-1">{children}</div>
-            <SiteFooter />
+            <SiteFooter ecosystemBand={band} />
           </div>
         </main>
 

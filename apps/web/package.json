@@ -13,6 +13,7 @@
   },
   "dependencies": {
     "@hookform/resolvers": "^5.2.2",
+    "@sasarjan/web-core": "0.3.1",
     "@sevapremi/analytics": "workspace:*",
     "@sevapremi/i18n": "workspace:*",
     "@sevapremi/ui": "workspace:*",

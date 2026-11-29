@@ -205,6 +205,8 @@ const CHECKS = [
   // Lite-only pages
   ['/sneh-milan/formats/open-mic', LIVE],
   ['/stakeholders/csr', LIVE],
+  ['/ecosystem', LIVE],
+  ['/en/ecosystem', to('/ecosystem')],
   ...FEATURE_PAGES.map((path) => [path, LIVE]),
   // Feature redirects land on the final page in one hop; live base paths never loop.
   ['/problems/x', to('/problems')],

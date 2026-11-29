@@ -67,6 +67,14 @@ const CORE_PAGES: LivePage[] = [
     indexed: true,
     priority: 0.5,
   },
+  {
+    path: '/ecosystem',
+    title: 'The SaSarjan Ecosystem',
+    description:
+      'The seven SaSarjan initiatives, SevaPremi among them, and how they work together.',
+    indexed: true,
+    priority: 0.5,
+  },
   { path: '/privacy', title: 'Privacy', description: 'Privacy policy.', indexed: false },
   { path: '/terms', title: 'Terms', description: 'Terms of use.', indexed: false },
 ];
