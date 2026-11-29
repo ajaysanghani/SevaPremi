@@ -57,6 +57,19 @@
   --foreground: var(--ink);
   --muted: 245 245 247;
   --muted-foreground: var(--ink-muted);
+
+  /* @sasarjan/web-core (footer band + /ecosystem), mapped to the semantic tokens above. */
+  --swc-text: rgb(var(--ink));
+  --swc-muted: rgb(var(--ink-muted));
+  --swc-accent: rgb(var(--primary));
+  --swc-accent-text: rgb(var(--primary-foreground));
+  --swc-focus: rgb(var(--ring));
+  --swc-border: rgb(var(--border));
+  --swc-surface: rgb(var(--surface-sunken));
+  --swc-footer-bg: transparent;
+  --swc-max-width: 72rem; /* the footer's max-w-6xl */
+  --swc-gutter: 1.5rem; /* the footer's px-6 */
+  --swc-scroll-margin: calc(var(--header-h) + 1rem);
 }
 
 @media (min-width: 768px) {

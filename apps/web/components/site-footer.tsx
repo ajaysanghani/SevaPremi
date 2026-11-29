@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react';
 import Image from 'next/image';
 import { useTranslations } from 'next-intl';
 import { ExternalLink, Mail } from 'lucide-react';
@@ -63,7 +64,7 @@ function FooterColumnView({ column }: { column: FooterColumn }) {
   );
 }
 
-export function SiteFooter() {
+export function SiteFooter({ ecosystemBand }: { ecosystemBand?: ReactNode }) {
   const t = useTranslations();
   const year = new Date().getFullYear();
 
@@ -95,6 +96,10 @@ export function SiteFooter() {
           ))}
         </div>
       </div>
+
+      {ecosystemBand ? (
+        <div className="border-t border-[rgb(var(--border))]">{ecosystemBand}</div>
+      ) : null}
 
       <div className="border-t border-[rgb(var(--border))]">
         <div className="mx-auto flex max-w-6xl flex-col gap-3 px-6 py-5 sm:flex-row sm:items-center sm:justify-between">
