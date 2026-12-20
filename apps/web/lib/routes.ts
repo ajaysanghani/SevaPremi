@@ -19,9 +19,18 @@ const CORE_PAGES: LivePage[] = [
   {
     path: '/',
     title: 'SevaPremi',
-    description: 'Home — the Smart Human talk and the Mobile Mukti Under 18 campaign.',
+    description:
+      'Home — Mission to Movement, the Smart Human talk and the Mobile Mukti Under 18 campaign.',
     indexed: true,
     priority: 1,
+  },
+  {
+    path: '/mission-to-movement',
+    title: 'Mission to Movement',
+    description:
+      'A practical framework for turning an idea into a mission people join: seven foundations, four stages and a ₹99 workbook.',
+    indexed: true,
+    priority: 0.9,
   },
   {
     path: '/smart-human',
@@ -252,7 +261,7 @@ export function isAllowedPath(bare: string): boolean {
   return ALLOWED_SEGMENTS.has(bare.split('/')[1] ?? '');
 }
 
-const KEPT_API = /^\/api\/(og|health)(\/|$)/;
+const KEPT_API = /^\/api\/((og|health)(\/|$)|mission\/(submit|order|verify|webhook|download)$)/;
 
 const BLOCKED = [
   /^\/(admin|auth|verify)(\/|$)/i,
@@ -263,7 +272,7 @@ const BLOCKED = [
   /\.(php\d?|asp|aspx|jsp|cgi|pl|sql|bak|old|swp|ini|conf|log|yml|yaml|sh)$/i,
 ];
 
-/** Admin/auth/API (except og + health) and common scanner probes. */
+/** Admin/auth/API (except og, health and the mission endpoints) and common scanner probes. */
 export function isBlockedPath(bare: string): boolean {
   if (bare.startsWith('/api/') || bare === '/api') return !KEPT_API.test(bare);
   return BLOCKED.some((re) => re.test(bare));

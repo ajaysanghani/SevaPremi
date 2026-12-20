@@ -4,12 +4,13 @@ import { PERSONA_KEYS } from '@sevapremi/validators';
 import { CONTACT_EMAIL, WHATSAPP_CONTACT_DISPLAY } from '@/lib/constants';
 import { SITE_URL, alternatesFor } from '@/lib/seo/canonical';
 import { FeaturedSolution } from './_components/FeaturedSolution';
+import { MissionHighlight } from './_components/MissionHighlight';
 import { WhatsappBlock } from './_components/WhatsappBlock';
 import { HomeViewedTracker } from './_components/HomeViewedTracker';
 import { jsonLdHtml } from '@/components/json-ld';
 
 // The home page serves every persona — it routes each visitor to one of the
-// two live programmes.
+// live programmes.
 export const personas = PERSONA_KEYS;
 
 export async function generateMetadata({
@@ -65,10 +66,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: jsonLdHtml(jsonLd) }}
-      />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdHtml(jsonLd) }} />
 
       <HomeViewedTracker locale={locale} />
 
@@ -89,6 +87,8 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
           </p>
         </div>
       </section>
+
+      <MissionHighlight locale={locale} />
 
       <FeaturedSolution locale={locale} />
 
