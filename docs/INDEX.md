@@ -15,6 +15,8 @@
 
 Build sequence: **P3.0 Foundations → P3.1 Membership → P3.2 Programs → P3.3 Action → P3.4 Commerce → P3.5 Governance.**
 
+**Live with payments:** [mission-to-movement.md](mission-to-movement.md) covers setup and daily admin for the mission form and the ₹99 Starter Kit.
+
 ### Foundations (cross-cutting infra)
 
 | Doc                                                                              | Purpose                                                                                  |
