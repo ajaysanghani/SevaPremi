@@ -59,3 +59,4 @@ export * from './v2/taxonomy-add';
 export * from './meter';
 export * from './sahayog-bazaar';
 export * from './smart-human';
+export * from './mission';
