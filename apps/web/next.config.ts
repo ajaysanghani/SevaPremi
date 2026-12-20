@@ -11,18 +11,22 @@ const isDev = process.env.NODE_ENV !== 'production';
 // PostHog ingest + asset hosts (us.i.posthog.com, us-assets.i.posthog.com, …).
 const POSTHOG = 'https://*.posthog.com';
 
+// Razorpay Standard Checkout on /mission-to-movement. Site-wide because a client-side
+// navigation keeps the first page's policy.
+const RAZORPAY = 'https://checkout.razorpay.com https://api.razorpay.com';
+
 const csp = [
   "default-src 'self'",
-  `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ''} ${POSTHOG}`,
+  `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ''} ${POSTHOG} https://checkout.razorpay.com`,
   "style-src 'self' 'unsafe-inline'",
   "img-src 'self' data: blob:",
   // next/font self-hosts every font under /_next/static.
   "font-src 'self' data:",
-  `connect-src 'self' ${POSTHOG}`,
-  "frame-src 'none'",
+  `connect-src 'self' ${POSTHOG} ${RAZORPAY} https://lumberjack.razorpay.com`,
+  `frame-src ${RAZORPAY}`,
   "frame-ancestors 'none'",
   "base-uri 'self'",
-  "form-action 'self'",
+  "form-action 'self' https://api.razorpay.com",
   "object-src 'none'",
   ...(isDev ? [] : ['upgrade-insecure-requests']),
 ].join('; ');
@@ -34,7 +38,8 @@ const securityHeaders = [
   { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
   {
     key: 'Permissions-Policy',
-    value: 'camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()',
+    value:
+      'camera=(), microphone=(), geolocation=(), payment=(self "https://checkout.razorpay.com" "https://api.razorpay.com"), usb=(), interest-cohort=()',
   },
   {
     key: 'Strict-Transport-Security',
@@ -80,9 +85,7 @@ const LEGACY_TO_LIVE: [source: string, destination: string][] = [
 
 const legacyRedirects = LEGACY_TO_LIVE.flatMap(([source, destination]) => [
   { source, destination, permanent: true },
-  ...(source.startsWith('/api/')
-    ? []
-    : [{ source: `/en${source}`, destination, permanent: true }]),
+  ...(source.startsWith('/api/') ? [] : [{ source: `/en${source}`, destination, permanent: true }]),
 ]);
 
 const nextConfig: NextConfig = {

@@ -4,7 +4,7 @@ import { CONTACT_EMAIL, WHATSAPP_COMMUNITY_URL } from '@/lib/constants';
  * Icon keys map to a lucide-react icon in the component file. Keeping the
  * key here (rather than the icon itself) keeps this module serialisable.
  */
-export type IconKey = 'home' | 'sparkles' | 'smartphone' | 'compass' | 'info';
+export type IconKey = 'home' | 'flag' | 'sparkles' | 'smartphone' | 'compass' | 'info';
 
 export type NavEntry = {
   id: string;
@@ -15,6 +15,12 @@ export type NavEntry = {
 
 /** Top bar — live pages only. */
 export const NAV_TOP_BAR: NavEntry[] = [
+  {
+    id: 'mission-to-movement',
+    label: 'Mission to Movement',
+    href: '/mission-to-movement',
+    iconKey: 'flag',
+  },
   { id: 'smart-human', label: 'Smart Human', href: '/smart-human', iconKey: 'sparkles' },
   {
     id: 'mobile-mukti-under18',
@@ -29,10 +35,13 @@ export const NAV_TOP_BAR: NavEntry[] = [
 /** The header's call to action, beside the nav. */
 export const NAV_JOIN = { label: 'Join', href: '/join' } as const;
 
-/** Mobile bottom-bar tabs — every tab is a plain link. */
+/**
+ * Mobile bottom-bar tabs — every tab is a plain link. Mission to Movement stays in the top
+ * strip only: a sixth tab would not fit its label at 360px.
+ */
 export const BOTTOM_TABS: NavEntry[] = [
   { id: 'home', label: 'Home', href: '/', iconKey: 'home' },
-  ...NAV_TOP_BAR,
+  ...NAV_TOP_BAR.filter((entry) => entry.id !== 'mission-to-movement'),
 ];
 
 export type FooterLink =
@@ -51,6 +60,7 @@ export const FOOTER_GROUPS: FooterColumn[] = [
     id: 'programs',
     title: 'Programs',
     links: [
+      { kind: 'internal', label: 'Mission to Movement', href: '/mission-to-movement' },
       { kind: 'internal', label: 'Smart Human', href: '/smart-human' },
       { kind: 'internal', label: 'Smart Human · हिंदी', href: '/smart-manav' },
       { kind: 'internal', label: 'Smart Human · मराठी', href: '/smart-manoos' },

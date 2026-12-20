@@ -203,6 +203,11 @@ const CHECKS = [
     (path) => [`/en${path}`, REDIRECT],
   ),
   // Lite-only pages
+  ['/mission-to-movement', LIVE],
+  ['/mission-to-movement/opengraph-image', LIVE],
+  ['/en/mission-to-movement', to('/mission-to-movement')],
+  ['/api/mission', BLOCKED],
+  ['/api/mission/other', BLOCKED],
   ['/sneh-milan/formats/open-mic', LIVE],
   ['/stakeholders/csr', LIVE],
   ['/ecosystem', LIVE],

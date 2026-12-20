@@ -48,6 +48,10 @@ export default async function TermsPage({ params }: { params: Promise<{ locale: 
         <p>{t('placeholder.intro')}</p>
         <h2 className="mt-8 text-xl font-semibold">{t('placeholder.section1Title')}</h2>
         <p>{t('placeholder.section1Body')}</p>
+        <h2 id="mission-to-movement" className="mt-8 scroll-mt-28 text-xl font-semibold">
+          {t('placeholder.missionTitle')}
+        </h2>
+        <p>{t('placeholder.missionBody')}</p>
         <h2 className="mt-8 text-xl font-semibold">{t('placeholder.section2Title')}</h2>
         <p>{t('placeholder.section2Body')}</p>
         <h2 className="mt-8 text-xl font-semibold">{t('placeholder.section3Title')}</h2>

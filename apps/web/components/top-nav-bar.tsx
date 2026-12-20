@@ -1,11 +1,12 @@
 'use client';
 
-import { Compass, Home, Info, Smartphone, Sparkles, type LucideIcon } from 'lucide-react';
+import { Compass, Flag, Home, Info, Smartphone, Sparkles, type LucideIcon } from 'lucide-react';
 import { Link, usePathname } from '@/i18n/routing';
 import { NAV_TOP_BAR, type IconKey, type NavEntry } from '@/lib/nav/registry';
 
 export const NAV_ICONS: Record<IconKey, LucideIcon> = {
   home: Home,
+  flag: Flag,
   sparkles: Sparkles,
   smartphone: Smartphone,
   compass: Compass,

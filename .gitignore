@@ -71,3 +71,6 @@ next-env.d.ts
 packages/db/src/seed/raw/*.dead-urls.csv
 
 .vercel
+
+# Paid Starter Kit source and PDF (this repo is public)
+/private/
