@@ -32,9 +32,9 @@ export default async function OgImage() {
         <img
           src={logoSrc}
           alt="SevaPremi"
-          width={240}
+          width={281}
           height={72}
-          style={{ height: 72, width: 'auto', filter: 'brightness(0) invert(1)' }}
+          style={{ height: 72, width: 281, filter: 'brightness(0) invert(1)' }}
         />
       </div>
 

@@ -76,13 +76,18 @@ export function SiteFooter({ ecosystemBand }: { ecosystemBand?: ReactNode }) {
       <FooterJoinStrip />
       <div className="mx-auto max-w-6xl px-6 py-12">
         <div className="mb-10 flex flex-col items-start gap-3 border-b border-[rgb(var(--border))] pb-8">
-          <Image
-            src="/brand/sevapremi-logo.png"
-            alt="SevaPremi"
-            width={400}
-            height={100}
-            className="h-9 w-auto"
-          />
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+            <Image
+              src="/brand/sevapremi.svg"
+              alt="SevaPremi"
+              width={156}
+              height={40}
+              className="h-10 w-auto"
+            />
+            <span lang="hi" className="text-lg font-semibold text-[rgb(var(--foreground))]">
+              सेवाप्रेमी
+            </span>
+          </div>
           <p className="font-display text-lg font-bold text-[rgb(var(--foreground))] sm:text-xl">
             {t('footer.title')}
           </p>

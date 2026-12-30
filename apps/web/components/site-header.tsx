@@ -29,12 +29,12 @@ export function SiteHeader() {
       <div className="flex h-12 items-center gap-2 px-3 md:h-14">
         <Link href="/" aria-label="SevaPremi home" className="shrink-0">
           <Image
-            src="/brand/sevapremi-logo.png"
+            src="/brand/sevapremi.svg"
             alt="SevaPremi"
-            width={400}
-            height={100}
+            width={156}
+            height={40}
             priority
-            className="h-8 w-auto md:h-9"
+            className="h-8 w-auto md:h-10"
           />
         </Link>
 

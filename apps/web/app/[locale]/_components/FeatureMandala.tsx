@@ -544,7 +544,7 @@ export function FeatureMandala({
               strokeWidth={1.5}
             />
             <image
-              href="/brand/sevapremi-logo.png"
+              href="/brand/sevapremi.svg"
               x={CX - 60}
               y={CY - 28}
               width="120"

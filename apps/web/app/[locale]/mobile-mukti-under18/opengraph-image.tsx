@@ -37,9 +37,9 @@ export default async function OgImage() {
         <img
           src={logoSrc}
           alt="SevaPremi"
-          width={220}
+          width={257}
           height={66}
-          style={{ height: 66, width: 'auto' }}
+          style={{ height: 66, width: 257 }}
         />
         <span
           style={{
