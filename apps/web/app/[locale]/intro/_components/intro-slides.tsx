@@ -324,10 +324,10 @@ function CoverSlide() {
       <Image
         src="/brand/sevapremi.svg"
         alt="SevaPremi"
-        width={156}
-        height={40}
+        width={383}
+        height={100}
         priority
-        className="h-10 w-auto sm:h-12 md:h-16"
+        className="h-14 w-auto sm:h-16 md:h-20"
       />
       <div className="mt-8 max-w-3xl">
         <span className="text-brand-700 text-[11px] font-semibold uppercase tracking-[0.18em]">

@@ -39,8 +39,8 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
         logo: {
           '@type': 'ImageObject',
           url: `${SITE_URL}/brand/sevapremi.png`,
-          width: 936,
-          height: 240,
+          width: 1839,
+          height: 480,
         },
         description:
           'SevaPremi unites citizens, change leaders, experts, NGOs, government and businesses to solve local problems across India.',

@@ -44,9 +44,9 @@
   /*
    * Header height — owned by the fixed site-header (logo row + mobile nav
    * strip). Consumed by app-shell's main padding so the offset is no longer a
-   * magic number. Mobile = row 1 + nav strip; md+ collapses to a single row.
+   * magic number. Below lg = row 1 + nav strip; lg+ collapses to a single row.
    */
-  --header-h: 6.25rem;
+  --header-h: 7rem;
 
   /*
    * Legacy aliases — kept so unconverted shell code (rgb(var(--background)) …)
@@ -72,17 +72,17 @@
   --swc-scroll-margin: calc(var(--header-h) + 1rem);
 }
 
-@media (min-width: 768px) {
+@media (min-width: 1024px) {
   :root {
-    --header-h: 3.5rem;
+    --header-h: 4.5rem;
   }
 }
 
 /* C2: when the mobile nav strip is hidden (scroll-down), shrink the header
-   offset to Row 1 only. Scoped to mobile so desktop md+ is never affected. */
-@media (max-width: 767px) {
+   offset to Row 1 only. Scoped below lg so desktop is never affected. */
+@media (max-width: 1023px) {
   html[data-nav-hidden] {
-    --header-h: 3rem;
+    --header-h: 3.75rem;
   }
 }
 

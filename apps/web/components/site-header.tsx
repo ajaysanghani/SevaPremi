@@ -14,7 +14,7 @@ export function SiteHeader() {
   const scrollDir = useScrollDirection();
   const navHidden = scrollDir === 'down';
 
-  // Toggle data-nav-hidden on <html> so the CSS @media rule (max-width: 767px)
+  // Toggle data-nav-hidden on <html> so the CSS @media rule (max-width: 1023px)
   // can collapse --header-h to Row 1 only without touching the desktop value.
   useEffect(() => {
     if (navHidden) {
@@ -26,23 +26,24 @@ export function SiteHeader() {
 
   return (
     <header className="fixed inset-x-0 top-0 z-50 border-b border-[rgb(var(--border))] bg-[rgb(var(--background))]">
-      <div className="flex h-12 items-center gap-2 px-3 md:h-14">
+      <div className="flex h-[3.75rem] items-center gap-2 px-3 lg:h-[4.5rem]">
         <Link href="/" aria-label="SevaPremi home" className="shrink-0">
           <Image
             src="/brand/sevapremi.svg"
             alt="SevaPremi"
-            width={156}
-            height={40}
+            width={383}
+            height={100}
             priority
-            className="h-8 w-auto md:h-10"
+            // 52px on phones, or as tall as fits beside the two buttons
+            className="h-[min(52px,calc((100vw-158px)/3.83))] w-auto lg:h-[60px]"
           />
         </Link>
 
-        <div className="hidden flex-1 md:flex">
+        <div className="hidden flex-1 lg:flex">
           <TopNavBar />
         </div>
 
-        <div className="flex-1 md:hidden" />
+        <div className="flex-1 lg:hidden" />
 
         <a
           href={WHATSAPP_CONTACT_URL}
@@ -65,11 +66,11 @@ export function SiteHeader() {
         </Link>
       </div>
 
-      {/* Row 2 — nav strip on mobile only. Slides away on scroll-down. */}
+      {/* Row 2 — nav strip on phones and tablets only. Slides away on scroll-down. */}
       <div
         aria-hidden={navHidden}
         className={cn(
-          'overflow-hidden md:hidden',
+          'overflow-hidden lg:hidden',
           'ease-in-out motion-safe:transition-[max-height] motion-safe:duration-200',
           navHidden ? 'max-h-0' : 'max-h-14',
         )}
