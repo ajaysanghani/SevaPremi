@@ -25,9 +25,9 @@ export default async function OgImage() {
         <img
           src={logoSrc}
           alt="SevaPremi"
-          width={421}
+          width={419}
           height={110}
-          style={{ height: 110, width: 421, filter: 'brightness(0) invert(1)' }}
+          style={{ height: 110, width: 419, filter: 'brightness(0) invert(1)' }}
         />
       </div>
 

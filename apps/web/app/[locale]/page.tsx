@@ -39,7 +39,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
         logo: {
           '@type': 'ImageObject',
           url: `${SITE_URL}/brand/sevapremi.png`,
-          width: 1839,
+          width: 1830,
           height: 480,
         },
         description:

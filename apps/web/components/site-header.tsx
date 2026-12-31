@@ -31,11 +31,11 @@ export function SiteHeader() {
           <Image
             src="/brand/sevapremi.svg"
             alt="SevaPremi"
-            width={383}
+            width={381}
             height={100}
             priority
             // 52px on phones, or as tall as fits beside the two buttons
-            className="h-[min(52px,calc((100vw-158px)/3.83))] w-auto lg:h-[60px]"
+            className="h-[min(52px,calc((100vw-158px)/3.82))] w-auto lg:h-[60px]"
           />
         </Link>
 

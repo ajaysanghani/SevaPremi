@@ -80,7 +80,7 @@ export function SiteFooter({ ecosystemBand }: { ecosystemBand?: ReactNode }) {
             <Image
               src="/brand/sevapremi.svg"
               alt="SevaPremi"
-              width={383}
+              width={381}
               height={100}
               className="h-[60px] w-auto"
             />
