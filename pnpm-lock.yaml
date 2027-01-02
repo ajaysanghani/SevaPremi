@@ -52,8 +52,8 @@ importers:
         specifier: ^5.2.2
         version: 5.2.2(react-hook-form@7.73.1(react@19.0.0))
       '@sasarjan/web-core':
-        specifier: 0.3.1
-        version: 0.3.1(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
+        specifier: 0.6.0
+        version: 0.6.0(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
       '@sevapremi/analytics':
         specifier: workspace:*
         version: link:../../packages/analytics
@@ -954,8 +954,8 @@ packages:
   '@rushstack/eslint-patch@1.16.1':
     resolution: {integrity: sha512-TvZbIpeKqGQQ7X0zSCvPH9riMSFQFSggnfBjFZ1mEoILW+UuXCKwOoPcgjMwiUtRqFZ8jWhPJc4um14vC6I4ag==}
 
-  '@sasarjan/web-core@0.3.1':
-    resolution: {integrity: sha512-jcY4LlhWnSe4rG11yMAFUmn0VhuA2qX+6uV9G1/viydbeJF/pdL03L5R6E6GKRue9S86nnN1/AjKsxj1Wsqmww==}
+  '@sasarjan/web-core@0.6.0':
+    resolution: {integrity: sha512-A1c5slnxWyWpxKLT4Q59tf7LoTwZ8sin9zyQTM+rtcNoZS4Rt+O6ilzXfKyCWfhT7mLnYepdIslOdUlMd9RPfA==}
     engines: {node: '>=20.9'}
     peerDependencies:
       react: ^18.3.0 || ^19.0.0
@@ -3518,7 +3518,7 @@ snapshots:
 
   '@rushstack/eslint-patch@1.16.1': {}
 
-  '@sasarjan/web-core@0.3.1(react-dom@19.0.0(react@19.0.0))(react@19.0.0)':
+  '@sasarjan/web-core@0.6.0(react-dom@19.0.0(react@19.0.0))(react@19.0.0)':
     dependencies:
       react: 19.0.0
       react-dom: 19.0.0(react@19.0.0)

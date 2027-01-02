@@ -32,25 +32,19 @@ export const JOIN_MOVEMENT_COPY: Record<PageLanguage, { lead: string; message: s
 export function FooterJoinStripView({ lang }: { lang: PageLanguage }) {
   const copy = JOIN_MOVEMENT_COPY[lang];
   return (
-    <div
+    <a
       lang={lang}
-      className="border-b border-[rgb(var(--border))] bg-[rgb(var(--surface-sunken))]"
+      href={waContactUrl(copy.message)}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="inline-flex min-h-[44px] items-center gap-2 font-semibold"
     >
-      <div className="mx-auto flex max-w-6xl justify-center px-6 py-3">
-        <a
-          href={waContactUrl(copy.message)}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="focus-visible:outline-sevapremi-saffronRule inline-flex min-h-[44px] items-center gap-2.5 rounded-full px-3 text-sm font-semibold text-[rgb(var(--foreground))] underline-offset-4 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
-        >
-          <MessageCircle className="text-whatsapp h-5 w-5 shrink-0" aria-hidden="true" />
-          <span>
-            {copy.lead} — WhatsApp{' '}
-            <span className="whitespace-nowrap tabular-nums">{WHATSAPP_CONTACT_LOCAL_DISPLAY}</span>
-          </span>
-        </a>
-      </div>
-    </div>
+      <MessageCircle className="text-whatsapp h-5 w-5 shrink-0" aria-hidden="true" />
+      <span>
+        {copy.lead} — WhatsApp{' '}
+        <span className="whitespace-nowrap tabular-nums">{WHATSAPP_CONTACT_LOCAL_DISPLAY}</span>
+      </span>
+    </a>
   );
 }
 

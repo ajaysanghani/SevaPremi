@@ -3,11 +3,11 @@ import type { ReactNode } from 'react';
 import { Fraunces, Inter } from 'next/font/google';
 import { NextIntlClientProvider } from 'next-intl';
 import { getMessages, setRequestLocale } from 'next-intl/server';
-import { SharedFooter } from '@sasarjan/web-core';
 import { notFound } from 'next/navigation';
 import { isRtl, hasTranslations } from '@sevapremi/i18n';
-import { Link, routing, type Locale } from '@/i18n/routing';
+import { routing, type Locale } from '@/i18n/routing';
 import { AppShell } from '@/components/app-shell';
+import { SiteFooter } from '@/components/site-footer';
 import { SITE_URL, canonicalUrl } from '@/lib/seo/canonical';
 import { getEcosystemSite } from '@/lib/ecosystem-site';
 import { PostHogProvider } from '@sevapremi/analytics';
@@ -94,12 +94,8 @@ export default async function LocaleLayout({
         <PostHogProvider>
           <NextIntlClientProvider locale={locale} messages={messages}>
             <AppShell
-              ecosystemBand={
-                <SharedFooter variant="band" site={ecosystemSite} linkComponent={Link} />
-              }
-              ecosystemBandCondensed={
-                <SharedFooter variant="band" site={ecosystemSite} linkComponent={Link} condensed />
-              }
+              footer={<SiteFooter site={ecosystemSite} />}
+              footerCondensed={<SiteFooter site={ecosystemSite} condensed />}
             >
               {children}
             </AppShell>

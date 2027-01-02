@@ -2,28 +2,26 @@
 
 import type { ReactNode } from 'react';
 import { SiteHeader } from './site-header';
-import { SiteFooter } from './site-footer';
 import { MobileBottomBar } from './mobile-bottom-bar';
 import { ThemeProvider } from './theme-provider';
 import { APP_CONTENT_ROOT_ID } from './dialog-shell';
 import { usePathname } from '@/i18n/routing';
 
 /**
- * The ecosystem bands are server-rendered in the locale layout (the package config is server-only).
- * Both are passed because only this client shell knows the path: /ecosystem already shows the
- * tagline, so it gets the condensed band.
+ * The footers are server-rendered in the locale layout (the package config is server-only).
+ * Both are passed because only this client shell knows the path: /ecosystem gets the condensed
+ * footer, which leaves out the link to that same page.
  */
 export function AppShell({
   children,
-  ecosystemBand,
-  ecosystemBandCondensed,
+  footer,
+  footerCondensed,
 }: {
   children: ReactNode;
-  ecosystemBand: ReactNode;
-  ecosystemBandCondensed: ReactNode;
+  footer: ReactNode;
+  footerCondensed: ReactNode;
 }) {
   const pathname = usePathname();
-  const band = pathname === '/ecosystem' ? ecosystemBandCondensed : ecosystemBand;
 
   return (
     <ThemeProvider>
@@ -40,13 +38,14 @@ export function AppShell({
         <main
           id="main-content"
           tabIndex={-1}
-          className="flex flex-1 flex-col pb-14 pt-[var(--header-h)] motion-safe:transition-[padding-top] motion-safe:duration-200 md:pb-0"
+          className="flex flex-1 flex-col pt-[var(--header-h)] motion-safe:transition-[padding-top] motion-safe:duration-200"
         >
           <div className="mx-auto flex w-full max-w-[1536px] flex-1 flex-col">
             <div className="flex-1">{children}</div>
-            <SiteFooter ecosystemBand={band} />
           </div>
         </main>
+
+        {pathname === '/ecosystem' ? footerCondensed : footer}
 
         <MobileBottomBar />
       </div>

@@ -6,9 +6,11 @@ import { site } from '@/site.config';
 /** The shared site config with its interface labels taken from the `ecosystem` message catalog. */
 export async function getEcosystemSite(locale: string): Promise<SiteConfig> {
   const t = await getTranslations({ locale, namespace: 'ecosystem' });
+  const config: SiteConfig = site;
   return {
-    ...site,
+    ...config,
     labels: {
+      ...config.labels,
       ecosystemHeading: t('heading'),
       ecosystemNav: t('nav'),
       directoryHeading: t('directoryHeading'),

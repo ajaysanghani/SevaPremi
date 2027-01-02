@@ -1,4 +1,5 @@
-import { CONTACT_EMAIL, WHATSAPP_COMMUNITY_URL } from '@/lib/constants';
+import type { LinkGroup, LinkItem } from '@sasarjan/web-core';
+import { WHATSAPP_COMMUNITY_URL } from '@/lib/constants';
 
 /**
  * Icon keys map to a lucide-react icon in the component file. Keeping the
@@ -44,103 +45,86 @@ export const BOTTOM_TABS: NavEntry[] = [
   ...NAV_TOP_BAR.filter((entry) => entry.id !== 'mission-to-movement'),
 ];
 
-export type FooterLink =
-  | { kind: 'internal'; label: string; href: string }
-  | { kind: 'external'; label: string; href: string }
-  | { kind: 'mailto'; address: string };
+/** Footer links beside the logo, six at most. */
+export const FOOTER_MAIN_LINKS: LinkItem[] = [
+  { label: 'Problem Directory', href: '/problems' },
+  { label: 'Crisis Helplines', href: '/crisis' },
+  { label: 'Action Circles', href: '/action-circles' },
+  { label: 'Join SevaPremi', href: '/join' },
+];
 
-export type FooterColumn = {
-  id: string;
-  title: string;
-  links: FooterLink[];
-};
-
-export const FOOTER_GROUPS: FooterColumn[] = [
+/** Footer links under "More". One that is also beside the logo shows only there. */
+export const FOOTER_GROUPS: LinkGroup[] = [
   {
-    id: 'programs',
-    title: 'Programs',
+    heading: 'Programs',
     links: [
-      { kind: 'internal', label: 'Mission to Movement', href: '/mission-to-movement' },
-      { kind: 'internal', label: 'Smart Human', href: '/smart-human' },
-      { kind: 'internal', label: 'Smart Human · हिंदी', href: '/smart-manav' },
-      { kind: 'internal', label: 'Smart Human · मराठी', href: '/smart-manoos' },
-      { kind: 'internal', label: 'Smart Human · ગુજરાતી', href: '/smart-manas' },
-      { kind: 'internal', label: 'Mobile Mukti Under 18', href: '/mobile-mukti-under18' },
+      { label: 'Mission to Movement', href: '/mission-to-movement' },
+      { label: 'Smart Human', href: '/smart-human' },
+      { label: 'Smart Human · हिंदी', href: '/smart-manav' },
+      { label: 'Smart Human · मराठी', href: '/smart-manoos' },
+      { label: 'Smart Human · ગુજરાતી', href: '/smart-manas' },
+      { label: 'Mobile Mukti Under 18', href: '/mobile-mukti-under18' },
     ],
   },
   {
-    id: 'solve',
-    title: 'Solve',
+    heading: 'Solve',
     links: [
-      { kind: 'internal', label: 'Problem Directory', href: '/problems' },
-      { kind: 'internal', label: 'Problem Categories', href: '/problem-categories' },
-      { kind: 'internal', label: 'Tags', href: '/tags' },
-      { kind: 'internal', label: 'Share an Idea', href: '/ideas' },
-      { kind: 'internal', label: 'Solution Marketplace', href: '/solution-marketplace' },
-      { kind: 'internal', label: 'Solution Blueprints', href: '/solution-blueprints' },
-      { kind: 'internal', label: 'Solution Experts', href: '/solution-experts' },
-      { kind: 'internal', label: 'Solution Innovators', href: '/solution-innovators' },
-      { kind: 'internal', label: 'Subject Experts', href: '/experts' },
+      { label: 'Problem Directory', href: '/problems' },
+      { label: 'Problem Categories', href: '/problem-categories' },
+      { label: 'Tags', href: '/tags' },
+      { label: 'Share an Idea', href: '/ideas' },
+      { label: 'Solution Marketplace', href: '/solution-marketplace' },
+      { label: 'Solution Blueprints', href: '/solution-blueprints' },
+      { label: 'Solution Experts', href: '/solution-experts' },
+      { label: 'Solution Innovators', href: '/solution-innovators' },
+      { label: 'Subject Experts', href: '/experts' },
     ],
   },
   {
-    id: 'community',
-    title: 'Community',
+    heading: 'Community',
     links: [
-      { kind: 'internal', label: 'Members', href: '/members' },
-      { kind: 'internal', label: 'Organizations', href: '/organizations' },
-      { kind: 'internal', label: 'Solvers', href: '/solvers' },
-      { kind: 'internal', label: 'Localities', href: '/localities' },
-      { kind: 'internal', label: 'Action Circles', href: '/action-circles' },
-      { kind: 'internal', label: 'Local Circles', href: '/local-circles' },
-      { kind: 'internal', label: 'Missions', href: '/missions' },
-      { kind: 'internal', label: 'Impact Stories', href: '/stories' },
-      { kind: 'internal', label: 'Impact', href: '/impact' },
-      { kind: 'internal', label: 'Sahayog Bazaar', href: '/sahayog-bazaar' },
-      { kind: 'internal', label: 'Crisis Helplines', href: '/crisis' },
+      { label: 'Members', href: '/members' },
+      { label: 'Organizations', href: '/organizations' },
+      { label: 'Solvers', href: '/solvers' },
+      { label: 'Localities', href: '/localities' },
+      { label: 'Action Circles', href: '/action-circles' },
+      { label: 'Local Circles', href: '/local-circles' },
+      { label: 'Missions', href: '/missions' },
+      { label: 'Impact Stories', href: '/stories' },
+      { label: 'Impact', href: '/impact' },
+      { label: 'Sahayog Bazaar', href: '/sahayog-bazaar' },
+      { label: 'Crisis Helplines', href: '/crisis' },
     ],
   },
   {
-    id: 'get-involved',
-    title: 'Get involved',
+    heading: 'Get involved',
     links: [
-      { kind: 'internal', label: 'Join SevaPremi', href: '/join' },
-      { kind: 'internal', label: 'Membership', href: '/membership' },
-      { kind: 'internal', label: 'Be a SevaPremi', href: '/be-a-sevapremi' },
-      { kind: 'internal', label: 'Saathi Fellowship', href: '/be-a-sevapremi-saathi' },
-      { kind: 'internal', label: 'Become a SevaMentor', href: '/be-a-seva-mentor' },
-      { kind: 'internal', label: 'Start a CoCreation Hub', href: '/cocreation-hub' },
-      { kind: 'internal', label: 'Find your role', href: '/stakeholders' },
+      { label: 'Join SevaPremi', href: '/join' },
+      { label: 'Membership', href: '/membership' },
+      { label: 'Be a SevaPremi', href: '/be-a-sevapremi' },
+      { label: 'Saathi Fellowship', href: '/be-a-sevapremi-saathi' },
+      { label: 'Become a SevaMentor', href: '/be-a-seva-mentor' },
+      { label: 'Start a CoCreation Hub', href: '/cocreation-hub' },
+      { label: 'Find your role', href: '/stakeholders' },
     ],
   },
   {
-    id: 'discover',
-    title: 'Discover',
+    heading: 'Discover',
     links: [
-      { kind: 'internal', label: 'Explore SevaPremi', href: '/explore' },
-      { kind: 'internal', label: 'Sneh Milan', href: '/sneh-milan' },
-      { kind: 'internal', label: 'Samaj Vikas', href: '/samaj-vikas' },
-      { kind: 'internal', label: 'Seva Yatra', href: '/seva-yatra' },
-      { kind: 'internal', label: 'Charter', href: '/charter' },
-      { kind: 'internal', label: '10-Person Pledge', href: '/pledge' },
+      { label: 'Explore SevaPremi', href: '/explore' },
+      { label: 'Sneh Milan', href: '/sneh-milan' },
+      { label: 'Samaj Vikas', href: '/samaj-vikas' },
+      { label: 'Seva Yatra', href: '/seva-yatra' },
+      { label: 'Charter', href: '/charter' },
+      { label: '10-Person Pledge', href: '/pledge' },
     ],
   },
   {
-    id: 'about',
-    title: 'About',
+    heading: 'About',
     links: [
-      { kind: 'internal', label: 'About SevaPremi', href: '/about' },
-      { kind: 'internal', label: 'Help Centre', href: '/help' },
-      { kind: 'external', label: 'WhatsApp community', href: WHATSAPP_COMMUNITY_URL },
-      { kind: 'mailto', address: CONTACT_EMAIL },
-    ],
-  },
-  {
-    id: 'legal',
-    title: 'Legal',
-    links: [
-      { kind: 'internal', label: 'Privacy', href: '/privacy' },
-      { kind: 'internal', label: 'Terms', href: '/terms' },
+      { label: 'About SevaPremi', href: '/about' },
+      { label: 'Help Centre', href: '/help' },
+      { label: 'SevaPremi WhatsApp community', href: WHATSAPP_COMMUNITY_URL },
     ],
   },
 ];
